@@ -3,6 +3,7 @@
 All notable changes to the Misbah Inc. website are recorded here.
 Format: `## 2026-11-30
 
+- Seerah Fatimi: every part now has the picture the channel posted with it (`images/tg-series/`); the series had been on the default card. Baqiyyatullah Is Best for You: Names 64 and 66 have their own pictures, and Name 66's is the series cover; the other five names were posted without one.
 - Caught up with the Telegram channels (posts of 6–30 Nov, all four languages). The channel scans in `tools/wix_import/work/tg/` were re-made from 20 Aug.
   - Biography of Lady Khadijah: Parts 9–12 (Chapter Two, Part 3; Chapter Three). From Part 9 the posts open with ⭐️ instead of 🌸, and Chapter Three has no "Part N" line, so its parts are named by their 📖 line (`build_khadijah.py`).
   - Ziyarat of Umm al-Muminin: Parts 7–8.

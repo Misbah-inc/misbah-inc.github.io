@@ -12,6 +12,8 @@ footer, reaction counts, the emoji that open lines. A vowelled Arabic line is a 
 📚 / 📖 lines are citations. Part N is the same post in every language; a part a channel never posted has no page in that language.
 The titles series re-posted five verses in a longer form in November: those parts use the newer post, and the short video posts
 (Aug – mid-Sep) are left out. A series without a picture of its own uses the site's default card.
+A part whose post came with its own picture (the photo message just before the text, saved as images/tg-series/<slug>-<n>.jpg)
+gets that picture; the other parts show the series cover.
 Series names and descriptions are my wording (unreviewed).
 usage: python3 build_tg_series.py [slug ...] [--dry]     then build_sitemap.py, build_taxo.py, check_site.py
 """
@@ -38,7 +40,7 @@ SER = {
            {'en': 24035, 'fa': 23222, 'ar': 750, 'ur': 798}, {'en': 24045, 'fa': 23232, 'ar': 761, 'ur': 808}, {'en': 24051, 'fa': 23238, 'ar': 767, 'ur': 816},
            {'en': 24057, 'fa': 23244, 'ar': 773, 'ur': 822}]),
  'seerah-fatimi': dict(
-    pic=None, head='mark:🏵',
+    pic='images/tg-series/seerah-fatimi-1.jpg', head='mark:🏵',
     name={'en': 'Seerah Fatimi', 'ar': 'السيرة الفاطمية', 'fa': 'سیره فاطمی', 'ur': 'سیرتِ فاطمی'},
     desc={'en': 'Short readings on the station of Lady Fatimah al-Zahra (p): her names, her place in the Qur’an and her relation to the Wilayah.',
           'ar': 'قراءات قصيرة في مقام السيدة فاطمة الزهراء (ع): أسماؤها، ومكانتها في القرآن، وصلتها بالولاية.',
@@ -78,7 +80,7 @@ SER = {
            {'en': 23886, 'fa': 23089, 'ar': 621, 'ur': 665}, {'en': 23887, 'fa': 23090, 'ar': 622, 'ur': 666}, {'en': 23950, 'fa': 23140, 'ar': 672, 'ur': 717},
            {'en': 24010, 'fa': 23199, 'ar': 729, 'ur': 777}, {'en': 24069, 'fa': 23256, 'ar': 785, 'ur': 834}, {'en': 24070, 'fa': 23257, 'ar': 786, 'ur': 835}]),
  'baqiyyatullah-is-best-for-you': dict(
-    pic=None, head='none',
+    pic='images/tg-series/baqiyyatullah-is-best-for-you-4.jpg', head='none',
     name={'en': 'Baqiyyatullah Is Best for You: The Names and Titles of Imam al-Mahdi (ajtf)', 'ar': 'بقيّة الله خير لكم: أسماء بقيّة الله (عج) وألقابه',
           'fa': 'بقیة الله خیر لکم: اسامی و القاب حضرت بقیة الله (عج)', 'ur': 'بقیۃ اللہ تمہارے لیے بہتر ہے: حضرت بقیۃ اللہ (عج) کے اسماء و القاب'},
     desc={'en': 'Verses of the Qur’an read, through the narrations, as names and titles of Imam al-Mahdi (ajtf), one verse at a time.',
@@ -168,11 +170,14 @@ def body(a):
 BA.body_html = body
 
 
-def covers(slug, pic):
-    """One picture per series (portrait post picture on a blurred fill, or the site's default card): banner, og and thumb per language."""
-    im = Image.open(ROOT + (pic or 'images/og-default.jpg')).convert('RGB')
+def own_pic(slug, n): return ROOT + f'images/tg-series/{slug}-{n}.jpg'
+
+
+def covers(slug, pic, part=None):
+    """The series picture (or the site's default card) — or one part's own picture — on a blurred fill: banner, og and thumb per language."""
+    im = Image.open(own_pic(slug, part) if part else ROOT + (pic or 'images/og-default.jpg')).convert('RGB')
     for l in LANGS4:
-        s = f'{slug}-cover-{l}'
+        s = f'{slug}-{part}-{l}' if part else f'{slug}-cover-{l}'
         for stem, (W, H) in ((f'{s}.jpg', (1200, 630)), (f'og-{s}.jpg', (1200, 630)), (f'thumb-{s}.jpg', (480, 270))):
             bg = im.resize((W, round(W * im.height / im.width)), Image.LANCZOS)
             y = max(0, (bg.height - H) // 2)
@@ -185,7 +190,8 @@ def fix_cover(path, slug, lang):
     s = open(path, encoding='utf-8').read()
     cov = f'{slug}-cover-{lang}'
     for pre in ('og-', 'thumb-', ''):
-        s = re.sub(r'/images/articles/' + pre + re.escape(slug) + r'-\d+-' + lang + r'\.jpg', f'/images/articles/{pre}{cov}.jpg', s)
+        s = re.sub(r'/images/articles/' + pre + re.escape(slug) + r'-(\d+)-' + lang + r'\.jpg',
+                   lambda m: m.group(0) if os.path.exists(own_pic(slug, m.group(1))) else f'/images/articles/{pre}{cov}.jpg', s)
     open(path, 'w', encoding='utf-8').write(s)
 
 
@@ -219,6 +225,8 @@ def build(slug, cfg, dry=False):
         for (l, n), a in sorted(arts.items(), key=lambda kv: (kv[0][1], kv[0][0])): print(n, l, a['title'][:90])
         return
     covers(slug, cfg['pic'])
+    for n in range(1, len(cfg['parts']) + 1):
+        if os.path.exists(own_pic(slug, n)): covers(slug, None, n)
     nums = sorted({n for (_, n) in arts})
     month = TX.ITEMS[slug][0]
     for (l, n), a in arts.items():
