@@ -19,13 +19,13 @@ LANGS4 = ['en', 'ar', 'fa', 'ur']
 SER = 'al-kawthar'
 D = ROOT + 'images/articles/'
 P = json.load(open(HERE + 'work/tg/kawthar-new.json', encoding='utf-8'))
-ORD = {'en': {3: 'Part 3', 4: 'Part 4', 5: 'Part 5', 6: 'Part 6', 7: 'Part 7'}, 'ar': {3: 'القسم الثالث', 4: 'القسم الرابع', 5: 'القسم الخامس', 6: 'القسم السادس', 7: 'القسم السابع'},
-       'fa': {3: 'بخش سوم', 4: 'بخش چهارم', 5: 'بخش پنجم', 6: 'بخش ششم', 7: 'بخش هفتم'}, 'ur': {3: 'حصہ سوم', 4: 'حصہ چہارم', 5: 'حصہ پنجم', 6: 'حصہ ششم', 7: 'حصہ ہفتم'}}
+ORD = {'en': {3: 'Part 3', 4: 'Part 4', 5: 'Part 5', 6: 'Part 6', 7: 'Part 7', 8: 'Part 8', 9: 'Part 9'}, 'ar': {3: 'القسم الثالث', 4: 'القسم الرابع', 5: 'القسم الخامس', 6: 'القسم السادس', 7: 'القسم السابع', 8: 'القسم الثامن', 9: 'القسم التاسع'},
+       'fa': {3: 'بخش سوم', 4: 'بخش چهارم', 5: 'بخش پنجم', 6: 'بخش ششم', 7: 'بخش هفتم', 8: 'بخش هشتم', 9: 'بخش نهم'}, 'ur': {3: 'حصہ سوم', 4: 'حصہ چہارم', 5: 'حصہ پنجم', 6: 'حصہ ششم', 7: 'حصہ ہفتم', 8: 'حصہ ہشتم', 9: 'حصہ نہم'}}
 UI = {'en': 'Sources', 'ar': 'المصادر', 'fa': 'منابع', 'ur': 'حوالہ جات'}
 DIV = re.compile(r'^[\s━▪️🥀➖─\-–—_•·✦❁🌸]*$')
 EMO = '🌸📖🖋💡📜✨🍏🌿🔹🏰❤️👑🕊📚💫🌹🔸▪️⚜️🔲'
 FATIMA = re.compile(r'Lady Fatima al-Zahra|السيدة فاطمة الزهراء|حضرت فاطمه زهرا|حضرت فاطمہ زہرا|فاطمة الزهراء|Fatima al-Zahra')
-PARTLINE = re.compile(r'^(Part|الجزء|القسم|بخش|قسمت|حصہ|حصه)\s*[\d٠-٩۰-۹]*\s*(الأول|الثاني|الثالث|الرابع|الخامس|السادس|اول|دوم|سوم|چهارم|چہارم|پنجم|ششم|چھٹا|السابع|هفتم|ہفتم|ساتواں)?$')
+PARTLINE = re.compile(r'^(Part|الجزء|القسم|بخش|قسمت|حصہ|حصه)\s*[\d٠-٩۰-۹]*\s*(الأول|الثاني|الثالث|الرابع|الخامس|السادس|اول|دوم|سوم|چهارم|چہارم|پنجم|ششم|چھٹا|السابع|هفتم|ہفتم|ساتواں|الثامن|هشتم|ہشتم|التاسع|نهم|نہم)?$')
 ZAHRA = re.compile(r'الزهراء|الزَّهْرَاء|زهرا|زہرا|Zahra'); RIDA = re.compile(r'الرضا|رضا|Ridha|Rida')
 ARL = re.compile(r'[ء-يٮ-ە]'); LAT = re.compile(r'[A-Za-z]')
 ESC = lambda t: html.escape(t, quote=False)
@@ -59,7 +59,7 @@ def parse(text, lang):
             was_adj, adj = adj, False
             t = re.sub(r'^[\s' + EMO + r']+', '', l).strip()
             if not in_src and re.match(r'^[¹²³⁴⁵⁶⁷⁸⁹⁰]+\s*[.\-]?\s*\S', t): in_src = True
-            if re.match(r'^(Resources|Sources|المصادر|مصادر|منابع|مآخذ|حوالہ جات|حوالے)\s*:?\s*$', t): in_src = True; continue
+            if re.match(r'^(Resources|Sources|References|المصادر|مصادر|منابع|مآخذ|حوالہ جات|حوالے)\s*:?\s*$', t): in_src = True; continue
             if in_src: sources.append(re.sub(r'^[•📚📗\s]+', '', t)); continue
             if not t: continue
             prev = blocks[-1][0] if blocks else ''

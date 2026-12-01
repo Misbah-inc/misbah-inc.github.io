@@ -29,9 +29,9 @@ NAMES = {
 POSTS = {
  'lady-khadijah-poems': {'fa': [22600, 22618, 22660, 22683, 22714, 22772, 22819, 22883, 22929, 22990, None, 23070, 23125], 'en': [23357, 23374, 23416, 23440, 23477, 23536, 23585, 23667, 23720, 23782, None, 23866, 23935],
                          'ar': [153, 171, 212, 237, 267, 323, 366, 423, 466, 524, None, 602, 657], 'ur': [167, 185, 228, 251, 281, 345, 395, 459, 505, 567, None, 646, 702]},
- 'lady-khadijah-biography': {'fa': [22731, 22790, 22838, 22894, 22943, 23013, 23092, 23143], 'en': [23493, 23552, 23605, 23681, 23734, 23807, 23889, 23953],
-                             'ar': [283, 338, 383, 433, 479, 546, 624, 675], 'ur': [298, 361, 414, 469, 518, 590, 668, 719]},
- 'lady-khadijah-ziyarat': {'fa': [22747, 22806, 22859, 22912, 23108, 23163], 'en': [23511, 23569, 23631, 23701, 23907, 23973], 'ar': [298, 351, 400, 449, 638, 692], 'ur': [314, 377, 432, 486, 683, 739]},
+ 'lady-khadijah-biography': {'fa': [22731, 22790, 22838, 22894, 22943, 23013, 23092, 23143, 23203, 23263, 23308, 23317], 'en': [23493, 23552, 23605, 23681, 23734, 23807, 23889, 23953, 24014, 24079, 24121, 24130],
+                             'ar': [283, 338, 383, 433, 479, 546, 624, 675, 733, 792, 838, 847], 'ur': [298, 361, 414, 469, 518, 590, 668, 719, 781, 841, 886, 895]},
+ 'lady-khadijah-ziyarat': {'fa': [22747, 22806, 22859, 22912, 23108, 23163, 23224, 23271], 'en': [23511, 23569, 23631, 23701, 23907, 23973, 24037, 24085], 'ar': [298, 351, 400, 449, 638, 692, 752, 798], 'ur': [314, 377, 432, 486, 683, 739, 800, 847]},
 }
 SERIES_TAGS = {'lady-khadijah-poems': ['lady-khadijah', 'holy-prophet'], 'lady-khadijah-biography': ['lady-khadijah'], 'lady-khadijah-ziyarat': ['lady-khadijah', 'ziyarat']}
 SERIES_DESC = {
@@ -88,17 +88,18 @@ def continuation(lang, n):
 
 def parse(texts):
     """texts: [main post text, continuation text...] -> dict(title, subs, blocks)"""
-    title, subs, blocks = '', [], []
+    title, subs, blocks, lead = '', [], [], ''
     for ti, text in enumerate(texts):
         lines = clean_lines(text)
         i = 0
         # header: hashtags, dividers, then 🌸 title 🌸 and its subtitle lines up to the next divider
         while i < len(lines) and (not lines[i] or is_tag_line(lines[i]) or DIV.match(lines[i])): i += 1
-        if ti == 0 and i < len(lines) and '🌸' in lines[i]:
-            title = BULLETS.sub('', lines[i]).replace('🌸', '').strip(); i += 1
+        if ti == 0 and i < len(lines) and ('🌸' in lines[i] or lines[i].startswith('⭐')):     # ⭐️ instead of 🌸 from biography Part 9
+            title = BULLETS.sub('', lines[i]).replace('🌸', '').replace('⭐️', '').replace('⭐', '').strip(); i += 1
             while i < len(lines) and lines[i] and not DIV.match(lines[i]):
                 subs.append(re.sub(r'^[●•\s]+', '', lines[i]).strip()); i += 1
         refs = False; buf = []
+        if ti == 0: lead = next((BULLETS.sub('', l).strip() for l in lines[i:] if l and not DIV.match(l) and not is_tag_line(l) and l.startswith('📖')), '')
         def flush():
             nonlocal buf
             if buf:
@@ -121,7 +122,7 @@ def parse(texts):
                 flush(); blocks.append(('ar', l)); continue
             buf.append(l); flush() if raw[:1] in '💫🌹✨⚜️▶️✳️🔹🌳●🖋' else None
         flush()
-    return dict(title=title, subs=subs, blocks=blocks)
+    return dict(title=title, subs=subs, blocks=blocks, lead=lead)
 
 
 def h1_of(ser, d, lang, n):
@@ -129,6 +130,7 @@ def h1_of(ser, d, lang, n):
     The 🌸 title of a biography post is just the series name repeated, so there the chapter lines are the heading."""
     title, subs = d['title'], d['subs']
     if ser == 'lady-khadijah-biography':
+        if len(subs) == 1 and d.get('lead'): return f"{subs[0]} — {d['lead']}"     # Chapter Three on: no "Part N" line, the 📖 line names the part
         return ' — '.join(subs) if subs else title
     if ser == 'lady-khadijah-poems':
         label = title.split(' — ')[-1].strip() if ' — ' in title else title

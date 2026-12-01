@@ -1244,11 +1244,15 @@
   "month": 3,
   "langs": [
    "en",
-   "fa"
+   "ar",
+   "fa",
+   "ur"
   ],
   "titles": {
    "en": "Sermon of Muttaqin, Part 4 — They restrain their eye from which Allah has made unlawful",
-   "fa": "خطبه متقین، بخش ۴ — چشمان خود را از آنچه خدا بر آن‌ها حرام کرده فرو می‌گیرند و نظر را کوتاه می‌کنند"
+   "fa": "خطبه متقین، بخش ۴ — چشمان خود را از آنچه خدا بر آن‌ها حرام کرده فرو می‌گیرند و نظر را کوتاه می‌کنند",
+   "ar": "خطبة المتقين، القسم ٤ — غَضُّوا أَبْصَارَهُمْ عَمَّا حَرَّمَ اللهُ عَلَيْهِمْ",
+   "ur": "خطبۂ متقین، حصہ ۴ — وہ اپنی نگاہوں کو اُن چیزوں سے جھکا لیتے ہیں جنہیں اللہ تعالیٰ نے اُن پر حرام قرار دیا ہے"
   },
   "tags": [
    "Imam Ali (p)"
@@ -1259,13 +1263,21 @@
    ],
    "fa": [
     "Imam Ali (p)"
+   ],
+   "ar": [
+    "Imam Ali (p)"
+   ],
+   "ur": [
+    "Imam Ali (p)"
    ]
   },
   "published": "2026-07-15",
   "img": true,
   "descs": {
    "en": "Part 4 of the Sermon of Muttaqin: the God-conscious lower their gaze from what Allah forbade, and the story of the seminary student who became Mir Damad.",
-   "fa": "بخش ۴ خطبه متقین: متقین چشمان خود را از آنچه خدا حرام کرده فرو می‌گیرند. داستان محمدباقر استرآبادی (میرداماد) و دختر شاه عباس."
+   "fa": "بخش ۴ خطبه متقین: متقین چشمان خود را از آنچه خدا حرام کرده فرو می‌گیرند. داستان محمدباقر استرآبادی (میرداماد) و دختر شاه عباس.",
+   "ar": "القسم ٤ من خطبة المتقين: غضّوا أبصارهم عمّا حرّم الله عليهم. قصة محمد باقر الأسترآبادي (مير داماد) وابنة الشاه عباس.",
+   "ur": "حصہ ۴ خطبۂ متقین: متقین حرام چیزوں سے اپنی نگاہیں جھکا لیتے ہیں۔ محمد باقر استرآبادی (میر داماد) اور شاہ عباس کی بیٹی کا واقعہ۔"
   }
  },
  "khutbat-al-muttaqin/5": {
@@ -1273,10 +1285,16 @@
   "series": "khutbat-al-muttaqin",
   "month": 3,
   "langs": [
-   "en"
+   "en",
+   "ar",
+   "fa",
+   "ur"
   ],
   "titles": {
-   "en": "Sermon of Muttaqin, Part 5 — They devote their hearing to knowledge that benefits them"
+   "en": "Sermon of Muttaqin, Part 5 — They devote their hearing to knowledge that benefits them",
+   "ar": "خطبة المتقين، القسم ٥ — وَ وَقَفُوا أَسْمَاعَهُمْ عَلَى الْعِلْمِ النَّافِعِ لَهُمْ",
+   "fa": "خطبه متقین، بخش ۵ — گوش‌های خود را تنها وقف علمی کرده‌اند که برای آن‌ها نافع باشد",
+   "ur": "خطبۂ متقین، حصہ ۵ — انہوں نے اپنے کان صرف اُس علم کے لیے وقف کر دیے ہیں جو اُن کے لیے نفع بخش ہو"
   },
   "tags": [
    "Imam Ali (p)"
@@ -1284,12 +1302,24 @@
   "tags_l": {
    "en": [
     "Imam Ali (p)"
+   ],
+   "ar": [
+    "Imam Ali (p)"
+   ],
+   "fa": [
+    "Imam Ali (p)"
+   ],
+   "ur": [
+    "Imam Ali (p)"
    ]
   },
   "published": "2026-07-17",
   "img": true,
   "descs": {
-   "en": "Part 5 of the Sermon of Muttaqin: the God-conscious devote their hearing to beneficial knowledge, with accounts of Allamah Majlisi, the Gateway to the Imams."
+   "en": "Part 5 of the Sermon of Muttaqin: the God-conscious devote their hearing to beneficial knowledge, with accounts of Allamah Majlisi, the Gateway to the Imams.",
+   "ar": "القسم ٥ من خطبة المتقين: وقفوا أسماعهم على العلم النافع. رؤيا العلّامة المجلسي، «باب الأئمة»، وأثر علمه النافع.",
+   "fa": "بخش ۵ خطبه متقین: متقین گوش خود را وقف علم نافع کرده‌اند. رؤیای مجلس علما و علامه مجلسی، «باب الائمه».",
+   "ur": "حصہ ۵ خطبۂ متقین: متقین اپنے کان نفع بخش علم کے لیے وقف کرتے ہیں۔ علامہ مجلسی، «باب الائمہ»، اور ان کے علمِ نافع کا اثر۔"
   }
  },
  "khutbat-al-muttaqin/6": {
@@ -1297,10 +1327,16 @@
   "series": "khutbat-al-muttaqin",
   "month": 3,
   "langs": [
-   "en"
+   "en",
+   "ar",
+   "fa",
+   "ur"
   ],
   "titles": {
-   "en": "Sermon of Muttaqin, Part 6 — They remain the same during trials and hardships as times of comfort and ease"
+   "en": "Sermon of Muttaqin, Part 6 — They remain the same during trials and hardships as times of comfort and ease",
+   "ar": "خطبة المتقين، القسم ٦ — نَزَلَتْ أَنْفُسُهُمْ مِنْهُمْ فِي الْبَلَاء، كَالَّتِي نَزَلَتْ فِي الرَّخَاءِ",
+   "fa": "خطبه متقین، بخش ۶ — اهل تقوا در هنگام گرفتاری و حوادث، چون هنگام آسودگی هستند",
+   "ur": "خطبۂ متقین، حصہ ۶ — اہلِ تقویٰ مصیبتوں اور مشکلات کے وقت بھی اسی طرح ہوتے ہیں جیسے راحت اور آسودگی کے وقت"
   },
   "tags": [
    "Imam Ali (p)"
@@ -1308,12 +1344,24 @@
   "tags_l": {
    "en": [
     "Imam Ali (p)"
+   ],
+   "ar": [
+    "Imam Ali (p)"
+   ],
+   "fa": [
+    "Imam Ali (p)"
+   ],
+   "ur": [
+    "Imam Ali (p)"
    ]
   },
   "published": "2026-07-22",
   "img": true,
   "descs": {
-   "en": "Part 6 of the Sermon of Muttaqin: the God-conscious stay the same in hardship and in ease, as Abu Dharr showed when he refused Uthman's two hundred dinars."
+   "en": "Part 6 of the Sermon of Muttaqin: the God-conscious stay the same in hardship and in ease, as Abu Dharr showed when he refused Uthman's two hundred dinars.",
+   "ar": "القسم ٦ من خطبة المتقين: المتقون في البلاء كما في الرخاء. أبو ذر يردّ مئتي دينار بعث بها عثمان، قانعًا بولاية علي (ع).",
+   "fa": "بخش ۶ خطبه متقین: اهل تقوا در گرفتاری چون هنگام آسودگی‌اند. ابوذر دویست دینار عثمان را پس فرستاد و به ولایت علی (ع) بی‌نیاز بود.",
+   "ur": "حصہ ۶ خطبۂ متقین: اہلِ تقویٰ مصیبت میں بھی راحت کی طرح رہتے ہیں۔ ابوذر نے عثمان کے دو سو دینار لوٹا دیے، ولایتِ علی (ع) پر قناعت کی۔"
   }
  },
  "khutbat-al-muttaqin/7": {
@@ -2756,7 +2804,7 @@
   },
   "tags": [],
   "tags_l": {},
-  "published": "2026-11-04",
+  "published": "2026-11-28",
   "img": true,
   "descs": {
    "en": "The life of Lady Khadijah al-Kubra (p), chapter by chapter: her lineage, her family, her marriage to the Prophet (p) and her station.",
@@ -2911,7 +2959,7 @@
   },
   "tags": [],
   "tags_l": {},
-  "published": "2026-11-06",
+  "published": "2026-11-20",
   "img": true,
   "descs": {
    "en": "A weekly commentary on the Ziyarat of Lady Khadijah al-Kubra, Ummul Muminin (p), phrase by phrase.",
@@ -3828,25 +3876,33 @@
  "al-kawthar/part-7": {
   "langs": [
    "en",
-   "fa"
+   "ar",
+   "fa",
+   "ur"
   ],
   "slug": "al-kawthar/part-7",
   "series": "al-kawthar",
   "month": 0,
   "titles": {
    "en": "The Series of Al-Kawthar — Part 7",
-   "fa": "سلسله مباحث کوثر — بخش هفتم"
+   "ar": "سلسلة مباحث الكوثر — القسم السابع",
+   "fa": "سلسله مباحث کوثر — بخش هفتم",
+   "ur": "سلسلۂ مباحثِ کوثر — حصہ ہفتم"
   },
   "tags": [],
   "tags_l": {
    "en": [],
-   "fa": []
+   "ar": [],
+   "fa": [],
+   "ur": []
   },
-  "published": "2026-11-06",
+  "published": "2026-11-08",
   "img": true,
   "descs": {
    "en": "In the previous discussion, we explained that the role model of Imam al-Mahdi, may Allah hasten his reappearance, is Lady Sayyidah Fatimah al-Zahra, and that…",
-   "fa": "در مبحثِ گذشته بیان شد که الگویِ حضرت مهدی عجل الله تعالی فرجه الشریف، حضرت فاطمۀ زهرا علیها السلام است، و حضرت فاطمه حجتِ خدا بر اهلِ بیت علیهم السلام می…"
+   "ar": "بسم الله الرحمن الرحيم بينا في المبحث السابق أن أسوة الإمام المهدي عجل الله تعالى فرجه الشريف هي السيدة فاطمة الزهراء عليها السلام. ومن البدع التي أحدثت في زمن…",
+   "fa": "در مبحثِ گذشته بیان شد که الگویِ حضرت مهدی عجل الله تعالی فرجه الشریف، حضرت فاطمۀ زهرا علیها السلام است، و حضرت فاطمه حجتِ خدا بر اهلِ بیت علیهم السلام می…",
+   "ur": "بسم الله الرحمن الرحیم گزشتہ گفتگو میں بیان کیا گیا تھا کہ امام مہدی عجل اللہ تعالیٰ فرجہ الشریف کے لیے اسوہ اور نمونۂ عمل سیدہ فاطمہ زہرا سلام اللہ علیہا ہیں…"
   }
  },
  "behind-that-door/1": {
@@ -4027,13 +4083,2086 @@
   },
   "tags": [],
   "tags_l": {},
-  "published": "2026-11-04",
+  "published": "2026-11-09",
   "img": true,
   "descs": {
    "en": "A Fatimiyya series from the Misbah channels in Jumada al-Ula on the sufferings of Lady Fatimah al-Zahra (p), told through the narrations.",
    "ar": "سلسلة فاطمية من قنوات مصباح في شهر جمادى الأولى عن مصائب السيدة فاطمة الزهراء (ع)، من خلال الروايات.",
    "fa": "مجموعه‌ای فاطمی از کانال‌های مصباح در ماه جمادی‌الاول درباره‌ی مصائب حضرت فاطمه زهرا (س)، از زبان روایات.",
    "ur": "ماہِ جمادی الاول میں مصباح چینلز کا فاطمی سلسلہ، حضرت فاطمہ زہرا (س) کے مصائب کے بارے میں، روایات کی روشنی میں۔"
+  }
+ },
+ "lady-khadijah-biography/9": {
+  "slug": "lady-khadijah-biography/9",
+  "series": "lady-khadijah-biography",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter Two: Her Birth and Titles — Part Three",
+   "ar": "الفصل الثاني: ولادتها وألقابها — الجزء الثالث",
+   "fa": "فصل دوم: ولادت و القاب ایشان — قسمت سوم",
+   "ur": "دوسرا باب: ولادت اور القاب — حصہ سوم"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-11",
+  "img": true,
+  "descs": {
+   "en": "2) Al-Siddiqah (The Truthful) In a passage of the ziyarat of the Noble Prophet (Salla Allahu alayhi wa aalih), where greetings are sent to his pure wives, Lady…",
+   "ar": "2) الصديقة وقد وردت هذه اللفظة في القرآن الكريم مرة واحدة، وكانت في حق السيدة مريم عليها السلام.(2) 3) المباركة",
+   "fa": "2)- صدیقه در فرازی از زیارتنامه ی پیامبر اکرم صلی الله علیه و آله به هنگام درود بر زوجات طاهرات، از حضرت خانم خدیجه کبری سلام الله علیها به عنوان ❝الصديقة❞…",
+   "ur": "2) صدیقہ یہ لفظ قرآن میں صرف ایک بار آیا ہے اور وہ بھی حضرت مریم سلام اللہ علیہا کے بارے میں۔(2) حضرت امام صادق علیہ السلام نے اس کا مفہوم \"معصوم\" بیان فرمایا…"
+  }
+ },
+ "lady-khadijah-biography/10": {
+  "slug": "lady-khadijah-biography/10",
+  "series": "lady-khadijah-biography",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter Three: Her Commercial Activities — The Wealthiest Woman of Her Time (Part 1/3)",
+   "ar": "الفصل الثالث: نشاطاتها التجارية — أغنى امرأة في زمانها (الجزء 1 من 3)",
+   "fa": "فصل سوم: فعالیت‌های تجاری — ثروتمندترین زن روزگار (بخش 1 از 3)",
+   "ur": "تیسرا باب: تجارتی سرگرمیاں — زمانے کی سب سے دولت مند خاتون (حصہ 1 از 3)"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-19",
+  "img": true,
+  "descs": {
+   "en": "The Wealthiest Woman of Her Time (Part 1/3) Most of the people of Makkah were engaged in trade, and honour and power in that city belonged to those who had…",
+   "ar": "أغنى امرأة في زمانها (الجزء 1 من 3) أغنى امرأة في زمانها (الجزء 1 من 3) كان أغلب أهل مكة يشتغلون بالتجارة، وكانت العزة والقدرة في تلك المدينة لمن يملك الثروة…",
+   "fa": "ثروتمندترین زن روزگار (بخش 1 از 3) غالب مردم شهر مکه، به حرفه تجارت اشتغال داشتند، و عزت و قدرت در آن شهر، از آن کسانی بود که ثروت و مکنت داشتند، گر چه در…",
+   "ur": "زمانے کی سب سے دولت مند خاتون (حصہ 1 از 3) مکہ کے اکثر لوگ تجارت کے پیشے سے وابستہ تھے، اور اس شہر میں عزت و اقتدار انہی کا تھا جن کے پاس دولت و مال تھا، خواہ…"
+  }
+ },
+ "lady-khadijah-biography/11": {
+  "slug": "lady-khadijah-biography/11",
+  "series": "lady-khadijah-biography",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter Three: Her Commercial Activities — Hiring Agents",
+   "ar": "الفصل الثالث: نشاطاتها التجارية — استخدام الوكلاء",
+   "fa": "فصل سوم: فعالیت‌های تجاری — استخدام کارگزاران",
+   "ur": "تیسرا باب: تجارتی سرگرمیاں — کارندوں کی تقرری"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-26",
+  "img": true,
+  "descs": {
+   "en": "Hiring Agents Lady Khadijah al-Kubra (Salam Allah alayha) was a merchant woman of honour and wealth. She would hire men and give them capital to trade on a…",
+   "ar": "استخدام الوكلاء استخدام الوكلاء كانت السيدة خديجة الكبرى عليها السلام سيدة تاجرة ذات شرف وثروة. وكانت تستأجر الرجال وتعطيهم رأس المال ليتاجروا بالمضاربة. وقد…",
+   "fa": "استخدام کارگزاران حضرت خانم خدیجه کبری سلام الله علیها بانویی تاجر و با شرف و ثروتمند بود. وی مردان را به اجاره می گرفت و به آنها سرمایه می داد که به مضاربه…",
+   "ur": "کارندوں کی تقرری حضرت خدیجہ کبریٰ سلام اللہ علیہا ایک تاجر، باشرف اور مالدار خاتون تھیں۔ وہ مردوں کو اجرت پر رکھتیں اور انہیں سرمایہ دیتیں تاکہ وہ مضاربہ کے…"
+  }
+ },
+ "lady-khadijah-biography/12": {
+  "slug": "lady-khadijah-biography/12",
+  "series": "lady-khadijah-biography",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter Three: Her Commercial Activities — Agents in the Market of Busra and the Story of the Monk Abu Muwayhib",
+   "ar": "الفصل الثالث: نشاطاتها التجارية — استخدام الوكلاء في سوق بصرى وقصة الراهب أبي مويهب",
+   "fa": "فصل سوم: فعالیت‌های تجاری — استخدام کارگزاران در بازار بصری و داستان ابومویهب راهب",
+   "ur": "تیسرا باب: تجارتی سرگرمیاں — بازارِ بصریٰ میں کارندوں کی تقرری اور ابومویہب راہب کا واقعہ"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-28",
+  "img": true,
+  "descs": {
+   "en": "Agents in the Market of Busra and the Story of the Monk Abu Muwayhib Bakr ibn Abdullah al-Ashja'i narrates from his forefathers: In the year when the Noble…",
+   "ar": "استخدام الوكلاء في سوق بصرى وقصة الراهب أبي مويهب من أنتما؟ قالا: تاجران من أهل الحرم من قريش. سأل: من أي بطن من قريش؟ فأجاباه.",
+   "fa": "استخدام کارگزاران در بازار بصری و داستان ابومویهب راهب بکر بن عبدالله اشجعی از پدرانش نقل می‌کند: در آن سالی که پیامبر اکرم صلی الله علیه و آله به شام رفت، عبد…",
+   "ur": "آپ کون لوگ ہیں؟ اس نے پوچھا: قریش کے کس قبیلے سے؟ انہوں نے اسے بتا دیا۔ اس نے پھر پوچھا: کیا آپ کے علاوہ قریش کا کوئی اور بھی آیا ہے؟ انہوں نے کہا: جی ہاں، بنی…"
+  }
+ },
+ "lady-khadijah-ziyarat/7": {
+  "slug": "lady-khadijah-ziyarat/7",
+  "series": "lady-khadijah-ziyarat",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Explanation of the Ziyarat of Ummul Muminin (p) — Part 7",
+   "ar": "شرح زيارة السيدة أم المؤمنين (خديجة الكبرى، ع) — القسم ٧",
+   "fa": "شرح زیارت حضرت ام‌المؤمنین (س) — بخش ۷",
+   "ur": "شرحِ زیارتِ حضرت ام المومنین (س) — حصہ ۷"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-13",
+  "img": true,
+  "descs": {
+   "en": "Explanation of the Ziyarat of Umm al-Muminin (peace be upon Her) 🌙 The passage: \"O You Whom Jibrail Greeted with Peace\"",
+   "ar": "شرح زيارة أم المؤمنين سلام الله عليها 🌙 1️⃣ سلام الله الجليل وجبرئيل الأمين على السيدة خديجة (عليها السلام)",
+   "fa": "شرح زیارت حضرت ام المومنین سلام الله علیها 🌙 سلام بر تو ای بانویی که جبرئیل بر او سلام کرد و سلام را از سوی خداوند جلیل به او رساند؛ پس گوارایت باد آنچه خداوند…",
+   "ur": "آپ پر سلام ہو، اے وہ خاتون جن پر جبرئیل نے سلام کیا اور اللہ جلیل کی طرف سے انہیں سلام پہنچایا؛ پس مبارک ہو آپ کو وہ فضل جو اللہ نے آپ کو عطا فرمایا؛ اور آپ پر…"
+  }
+ },
+ "lady-khadijah-ziyarat/8": {
+  "slug": "lady-khadijah-ziyarat/8",
+  "series": "lady-khadijah-ziyarat",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Explanation of the Ziyarat of Ummul Muminin (p) — Part 8",
+   "ar": "شرح زيارة السيدة أم المؤمنين (خديجة الكبرى، ع) — القسم ٨",
+   "fa": "شرح زیارت حضرت ام‌المؤمنین (س) — بخش ۸",
+   "ur": "شرحِ زیارتِ حضرت ام المومنین (س) — حصہ ۸"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-20",
+  "img": true,
+  "descs": {
+   "en": "Ziyarat of Lady Khadija al-Kubra, Umm al-Muminin (peace be upon Her) 🌙 ❝ Peace be upon You, O Mother of the Believers ❞",
+   "ar": "زيارة السيدة خديجة الكبرى أم المؤمنين سلام الله عليها 🌙",
+   "fa": "زیارت حضرت خانم خدیجه کبری، ام المومنین سلام الله علیها 🌙 ❞ سلام بر تو، ای مادر مؤمنان ❝ ❞ سلام بر تو ای نخستین بانوی ایمان‌آورنده ❝",
+   "ur": "❞ آپ پر سلام ہو، اے مومنین کی مادر ❝ ❞ آپ پر سلام ہو، اے سید المرسلین کی زوجہ ❝ ❞ آپ پر سلام ہو، اے فاطمہ زہرا کی مادر، جو تمام جہانوں کی خواتین کی سردار ہیں ❝"
+  }
+ },
+ "al-kawthar/part-8": {
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "slug": "al-kawthar/part-8",
+  "series": "al-kawthar",
+  "month": 0,
+  "titles": {
+   "en": "The Series of Al-Kawthar — Part 8",
+   "ar": "سلسلة مباحث الكوثر — القسم الثامن",
+   "fa": "سلسله مباحث کوثر — بخش هشتم",
+   "ur": "سلسلۂ مباحثِ کوثر — حصہ ہشتم"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-15",
+  "img": true,
+  "descs": {
+   "en": "In the previous discussion, it was explained that مَنَّاعٌ لِلخَیر meaning the Preventer of Good and the absolute evil is the one who stood against the…",
+   "ar": "في المبحث السابق، بيّنا أن «مَنَّاعً لِلْخَيْرِ» والشر المطلق هو من وقف في وجه الخير المطلق، أي السيدة فاطمة الزهراء، سلام الله عليها. جاء جماعة إلى المرحوم…",
+   "fa": "در مبحث گذشته بیان شد که مَنَّاعٌ لِلخَیر و شرِّ مطلق آن کسی است که در مقابل خير مطلق، یعنی حضرت زهرا سلام الله علیها قرار گرفت. نزدِ مرحوم، علامه امینی، که…",
+   "ur": "گزشتہ مبحث میں بیان کیا گیا تھا کہ «مَنَّاعٌ لِلْخَيْرِ» یعنی خیر سے روکنے والا اور شرِّ مطلق وہ شخص ہے جو خیرِ مطلق، یعنی حضرت فاطمہ زہرا سلام اللہ علیہا کے…"
+  }
+ },
+ "al-kawthar/part-9": {
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "slug": "al-kawthar/part-9",
+  "series": "al-kawthar",
+  "month": 0,
+  "titles": {
+   "en": "The Series of Al-Kawthar — Part 9",
+   "ar": "سلسلة مباحث الكوثر — القسم التاسع",
+   "fa": "سلسله مباحث کوثر — بخش نهم",
+   "ur": "سلسلۂ مباحثِ کوثر — حصہ نہم"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-21",
+  "img": true,
+  "descs": {
+   "en": "In previous discussions, it was explained that Al-Kawthar means abundant good, and that the identity of the Shi‘a is “good,” meaning: It was also explained…",
+   "ar": "في المباحث السابقة، بُيّن أن الكوثر يعني الخير الكثير، وأن هوية الشيعة هي «الخير»، أي: كما بُيّن أن: أي إن هوية حضرة بقية الله الأعظم هي أيضًا خَيْرٌ لَّكُمْ…",
+   "fa": "در مباحثِ گذشته بیان شد که کوثر یعنی خیرِ کثیر، و شناسنامۀ شیعیان «خیر» است؛ یعنی: و بیان شد که: در تفسیرِ حَيَّ عَلَى خَيْرِ الْعَمَلِ بیان شد که هر عملی که…",
+   "ur": "گزشتہ مباحث میں بیان کیا گیا کہ کوثر کا مطلب خیرِ کثیر ہے، اور شیعوں کی پہچان «خیر» ہے، یعنی: اور یہ بھی بیان کیا گیا کہ: یعنی حضرت بقیۃ اللہ الاعظم کی پہچان…"
+  }
+ },
+ "behind-that-door/6": {
+  "slug": "behind-that-door/6",
+  "series": "behind-that-door",
+  "month": 5,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "The Night Medina Slept",
+   "ar": "الليلةُ التي نامت فيها المدينة",
+   "fa": "شبی که مدینه خوابید",
+   "ur": "وہ رات جب مدینہ سو گیا"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-07",
+  "img": true,
+  "descs": {
+   "en": "They buried the Prophet's daughter by night. Even those who had no love for this household recorded it: Why by night? The Lady herself had given the reason in…",
+   "ar": "دفنوا بنتَ النبيّ ليلًا. وهذا ما كتبه حتى من لم يكن في قلبه ودٌّ لهذا البيت: لماذا ليلًا؟ السيّدةُ نفسُها، في وصيّتها، كانت قد ذكرت السبب: وروى الإمامُ الحسينُ…",
+   "fa": "دخترِ پیامبر را شبانه به خاک سپردند. این را حتی کسانی که دلی با این خاندان نداشتند، نوشته‌اند: چرا شبانه؟ خودِ بانو، در وصیتشان، دلیل را گفته بودند: امام حسین…",
+   "ur": "پیغمبرؐ کی بیٹی کو رات کے وقت دفن کیا گیا۔ یہ بات تو ان لوگوں نے بھی لکھی ہے جن کے دل میں اس گھرانے کی محبت نہ تھی: رات میں کیوں؟ بی بی نے خود اپنی وصیت میں اس…"
+  }
+ },
+ "behind-that-door/7": {
+  "slug": "behind-that-door/7",
+  "series": "behind-that-door",
+  "month": 5,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "The Chief Mourner of His Mother",
+   "ar": "صاحبُ عزاءِ الأمّ",
+   "fa": "صاحب‌عزای مادر",
+   "ur": "ماں کے صاحبِ عزا"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-09",
+  "img": true,
+  "descs": {
+   "en": "My lonely master, O Master of the Age! These are the days of Fatimiyya, and Shia hearts are drowned in mourning, but the chief mourner of this gathering of…",
+   "ar": "مولايَ الغريب، يا صاحبَ الزمان! هذه أيّامُ حزنِ الفاطميّة، وقلوبُ الشيعةِ غارقةٌ في المأتم، لكنّ صاحبَ عزاءِ هذا المجلسِ أنتَ... آجَرَكَ اللَّهُ يَا بَقِيَّةَ…",
+   "fa": "مولای غریبم، یا صاحب‌الزمان! ایام، ایامِ حزنِ فاطمیه است و دل‌های شیعیان غرقِ ماتم، اما صاحب‌عزای این بزمِ سوگ شمایید... آجَرَکَ اللّهُ یا بقیة‌الله فی مصیبةِ…",
+   "ur": "میرے غریب مولا، یا صاحب الزمان! یہ ایامِ فاطمیہ کے غم کے دن ہیں اور شیعوں کے دل ماتم میں ڈوبے ہیں، مگر اس سوگ کی مجلس کے صاحبِ عزا آپ ہیں... آجَرَكَ اللَّهُ…"
+  }
+ },
+ "mother-of-the-pure-imams-in-the-quran/1": {
+  "slug": "mother-of-the-pure-imams-in-the-quran/1",
+  "series": "mother-of-the-pure-imams-in-the-quran",
+  "month": 5,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Mishkat (مِشْكَاة)",
+   "ar": "المِشكاة",
+   "fa": "مِشکات",
+   "ur": "مِشکات"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-25",
+  "img": true,
+  "descs": {
+   "en": "بسم الله الرحمن الرحيم In the verses of the Noble Quran, where Allah, the Exalted, introduces Himself with the phrase «اللَّهُ نُورُ السَّماواتِ وَ…",
+   "ar": "بسم الله الرحمن الرحيم في آيات القرآن الكريم، حيث يعرّف الله تعالى نفسه بعبارة «اللَّهُ نُورُ السَّماواتِ وَ الْأَرْضِ»**، يسمّي مَثَلَ ذلك النور…",
+   "fa": "بسم الله الرحمن الرحيم خداوند نور آسمان‌ها و زمین است. مَثَل نور او همچون چراغدانی است که در آن چراغی باشد؛ آن چراغ در میان شیشه‌ای است و آن شیشه…",
+   "ur": "بسم الله الرحمن الرحيم اللہ آسمانوں اور زمین کا نور ہے۔ اس کے نور کی مثال ایک چراغدان کی سی ہے جس میں ایک چراغ ہو؛ وہ چراغ شیشے کے اندر ہے اور وہ…"
+  }
+ },
+ "mother-of-the-pure-imams-in-the-quran/2": {
+  "slug": "mother-of-the-pure-imams-in-the-quran/2",
+  "series": "mother-of-the-pure-imams-in-the-quran",
+  "month": 5,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Laylat al-Qadr (لَيْلَةُ الْقَدْرِ) — the Night of Qadr",
+   "ar": "ليلة القدر",
+   "fa": "لیلة القدر — شب قدر",
+   "ur": "لیلۃ القدر — شبِ قدر"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-01",
+  "img": true,
+  "descs": {
+   "en": "بسم الله الرحمن الرحيم The Reality of Laylat al-Qadr in the Words of the Ahl al-Bayt (peace be upon Them) Laylat al-Qadr is the greatest of the…",
+   "ar": "بسم الله الرحمن الرحيم حقيقة ليلة القدر في كلام أهل البيت (عليهم السلام) ليلة القدر هي أعظم ليالي شهر رمضان المبارك وقلب شهر رمضان. وقد ذُكرت في آيات…",
+   "fa": "بسم الله الرحمن الرحيم همانا ما آن (قرآن) را در شب قدر نازل کردیم. حقیقت لیلة القدر در کلام اهل‌بیت (علیهم السلام) لیلة القدر، بزرگ‌ترین شب از شب‌های…",
+   "ur": "بسم الله الرحمن الرحيم بے شک ہم نے اسے (قرآنِ کریم کو) شبِ قدر میں نازل کیا۔ اہلِ بیت (علیہم السلام) کے کلام میں لیلۃ القدر کی حقیقت لیلۃ القدر ماہِ…"
+  }
+ },
+ "mother-of-the-pure-imams-in-the-quran/3": {
+  "slug": "mother-of-the-pure-imams-in-the-quran/3",
+  "series": "mother-of-the-pure-imams-in-the-quran",
+  "month": 5,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "«إِنَّهُمْ يَكِيدُونَ كَيْدًا» — Indeed they are devising a plot — Part 1",
+   "ar": "«إِنَّهُمْ يَكِيدُونَ كَيْدًا» — الجزء الأول",
+   "fa": "«إِنَّهُمْ يَكِيدُونَ كَيْدًا» — قسمت اول",
+   "ur": "«إِنَّهُمْ يَكِيدُونَ كَيْدًا» — حصہ اول"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-12",
+  "img": true,
+  "descs": {
+   "en": "بسم الله الرحمن الرحيم Allah, the Mighty and Majestic, says in the blessed Surah al-Tariq: Imam Ja'far al-Sadiq (peace be upon Him) said in the…",
+   "ar": "بسم الله الرحمن الرحيم يقول الله عزّ وجلّ في سورة الطارق المباركة: قال الإمام جعفر الصادق (عليه السلام) في تفسير هذه الآيات: ثم جاء في تتمّة الرواية…",
+   "fa": "بسم الله الرحمن الرحيم خداوند عزوجل در سوره مبارکه طارق می‌فرماید: آنان پیوسته نقشه می‌کشند و من نیز در برابر آنان تدبیر می‌کنم؛ پس کافران را اندکی…",
+   "ur": "بسم الله الرحمن الرحيم اللہ عزوجل سورۂ مبارکہ الطارق میں فرماتا ہے: وہ مسلسل منصوبے بناتے رہتے ہیں اور میں بھی ان کے مقابلے میں تدبیر کرتا ہوں؛ پس…"
+  }
+ },
+ "mother-of-the-pure-imams-in-the-quran/4": {
+  "slug": "mother-of-the-pure-imams-in-the-quran/4",
+  "series": "mother-of-the-pure-imams-in-the-quran",
+  "month": 5,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "«كَادُوا فَاطِمَةَ» — They plotted against Fatima — Part 2",
+   "ar": "«كَادُوا فَاطِمَةَ» — الجزء الثاني",
+   "fa": "«كَادُوا فَاطِمَةَ» — قسمت دوم",
+   "ur": "«كَادُوا فَاطِمَةَ» — حصہ دوم"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-13",
+  "img": true,
+  "descs": {
+   "en": "بسم الله الرحمن الرحيم In the course of the usurpation of Fadak, a number of plots were employed. In the book, these are counted among the instances…",
+   "ar": "بسم الله الرحمن الرحيم في سياق غصب فدك، استُخدمت مكائد متعددة، عُدَّت في الكتاب من مصاديق تأويل هذه الآية المباركة. ١. إنكار الأمر الإلهي بإعطاء فدك…",
+   "fa": "بسم الله الرحمن الرحيم آنان پیوسته نیرنگ می‌زنند. در جریان غصب فدک، نیرنگ‌های متعددی به کار گرفته شد که در کتاب، از مصادیق تأویل این آیه مبارکه…",
+   "ur": "بسم الله الرحمن الرحيم بے شک وہ مسلسل چال چلتے رہتے ہیں۔ غصبِ فدک کے دوران متعدد چالیں چلی گئیں، جنہیں کتاب میں اس آیتِ مبارکہ کی تاویل کے مصادیق میں…"
+  }
+ },
+ "mother-of-the-pure-imams-in-the-quran/5": {
+  "slug": "mother-of-the-pure-imams-in-the-quran/5",
+  "series": "mother-of-the-pure-imams-in-the-quran",
+  "month": 5,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "«إِنَّهُمْ يَكِيدُونَ كَيْدًا» — Indeed they are devising a plot — Part 3",
+   "ar": "«إِنَّهُمْ يَكِيدُونَ كَيْدًا» — الجزء الثالث",
+   "fa": "«إِنَّهُمْ يَكِيدُونَ كَيْدًا» — قسمت سوم",
+   "ur": "«إِنَّهُمْ يَكِيدُونَ كَيْدًا» — حصہ سوم"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-14",
+  "img": true,
+  "descs": {
+   "en": "بسم الله الرحمن الرحيم Another of the plots employed in the usurpation of Fadak was the denial of the Greatest Siddiqah's (peace be upon Her)…",
+   "ar": "بسم الله الرحمن الرحيم ومن المكائد الأخرى التي استُخدمت في غصب فدك إنكارُ ملكية الصدّيقة الكبرى (سلام الله عليها) لهذه الأرض. هبة فدك للسيدة فاطمة…",
+   "fa": "بسم الله الرحمن الرحيم یکی دیگر از نیرنگ‌هایی که در جریان غصب فدک به کار گرفته شد، انکار مالکیت حضرت صدیقه کبری (سلام‌الله‌علیها) بر این سرزمین بود…",
+   "ur": "بسم الله الرحمن الرحيم فدک کے غصب کے سلسلے میں جو نیرنگیں اختیار کی گئیں، ان میں سے ایک یہ بھی تھی کہ اس سرزمین پر حضرت صدیقۂ کبریٰ (سلام اللہ علیہا)…"
+  }
+ },
+ "mother-of-the-pure-imams-in-the-quran/6": {
+  "slug": "mother-of-the-pure-imams-in-the-quran/6",
+  "series": "mother-of-the-pure-imams-in-the-quran",
+  "month": 5,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "«وَأَكِيدُ كَيْدًا» — And I too am devising a plan — Part 4",
+   "ar": "«وَأَكِيدُ كَيْدًا» — الجزء الرابع",
+   "fa": "«وَأَكِيدُ كَيْدًا» — قسمت چهارم",
+   "ur": "«وَأَكِيدُ كَيْدًا» — حصہ چہارم"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-15",
+  "img": true,
+  "descs": {
+   "en": "بسم الله الرحمن الرحيم Allah, the Mighty and Exalted, says: The plan of the Greatest Siddiqah (peace be upon Her) By delivering the Sermon of Fadak…",
+   "ar": "بسم الله الرحمن الرحيم قال الله عزّ وجلّ: تدبير الصدّيقة الكبرى (سلام الله عليها) كشفت السيدة فاطمة الزهراء (سلام الله عليها) بخطبتها الفدكية حقيقة…",
+   "fa": "بسم الله الرحمن الرحيم خداوند عزوجل می‌فرماید: آنان پیوسته نیرنگ می‌زنند و من نیز در برابر آنان تدبیر می‌کنم. تدبیر حضرت صدیقه کبری (سلام‌الله‌علیها)…",
+   "ur": "بسم الله الرحمن الرحيم اللہ عزوجل فرماتا ہے: وہ مسلسل مکر و فریب کرتے رہتے ہیں اور میں بھی ان کے مقابلے میں تدبیر کرتا ہوں۔ حضرت صدیقۂ کبریٰ (سلام…"
+  }
+ },
+ "mother-of-the-pure-imams-in-the-quran/7": {
+  "slug": "mother-of-the-pure-imams-in-the-quran/7",
+  "series": "mother-of-the-pure-imams-in-the-quran",
+  "month": 5,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "«وَأَكِيدُ كَيْدًا» — And I too am devising a plan — Part 5",
+   "ar": "«وَأَكِيدُ كَيْدًا» — الجزء الخامس",
+   "fa": "«وَأَكِيدُ كَيْدًا» — قسمت پنجم",
+   "ur": "«وَأَكِيدُ كَيْدًا» — حصہ پنجم"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-16",
+  "img": true,
+  "descs": {
+   "en": "بسم الله الرحمن الرحيم The Plan of Imam al-Hasan al-Mujtaba (peace be upon Him) In the commentary presented in the book, the peace treaty of Imam…",
+   "ar": "بسم الله الرحمن الرحيم تدبير الإمام الحسن المجتبى (عليه السلام) في التفسير الوارد في الكتاب، عُدَّ صلح الإمام الحسن المجتبى (عليه السلام) مع معاوية…",
+   "fa": "بسم الله الرحمن الرحيم آنان پیوسته نقشه می‌کشند و من نیز در برابر آنان تدبیر می‌کنم؛ پس کافران را اندکی مهلت ده. تدبیر امام حسن مجتبی (علیه‌السلام)…",
+   "ur": "بسم الله الرحمن الرحيم وہ مسلسل چالیں چل رہے ہیں اور میں بھی ان کے مقابلے میں تدبیر کرتا ہوں؛ پس کافروں کو تھوڑی سی مہلت دے دو۔ امام حسن مجتبیٰ (علیہ…"
+  }
+ },
+ "mother-of-the-pure-imams-in-the-quran": {
+  "slug": "mother-of-the-pure-imams-in-the-quran",
+  "kind": "series",
+  "month": 5,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "The Mother of the Pure Imams (p) in the Noble Qur’an",
+   "ar": "أمّ الأئمّة الأطهار (ع) في القرآن الكريم",
+   "fa": "امّ الأئمّه الأطهار (س) در قرآن کریم",
+   "ur": "امّ الائمّہ الاطہار (س) قرآنِ کریم میں"
+  },
+  "tags": [],
+  "tags_l": {},
+  "published": "2026-11-16",
+  "img": true,
+  "descs": {
+   "en": "Verses of the Qur’an that, in the narrations of the Ahl al-Bayt (p), refer to Lady Fatimah al-Zahra (p), and her sufferings.",
+   "ar": "آيات من القرآن الكريم تشير، بحسب روايات أهل البيت (ع)، إلى السيدة فاطمة الزهراء (ع) وإلى مصائبها.",
+   "fa": "آیاتی از قرآن کریم که بنا بر روایات اهل بیت (ع) به حضرت فاطمه زهرا (س) و مصائب ایشان اشاره دارد.",
+   "ur": "قرآنِ کریم کی وہ آیات جو اہلِ بیت (ع) کی روایات کے مطابق حضرت فاطمہ زہرا (س) اور ان کے مصائب کی طرف اشارہ کرتی ہیں۔"
+  }
+ },
+ "seerah-fatimi/1": {
+  "slug": "seerah-fatimi/1",
+  "series": "seerah-fatimi",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "THE APPLE OF PARADISE",
+   "ar": "تُفّاحةُ الجنّة",
+   "fa": "سیبِ بهشتی",
+   "ur": "جنّت کا سیب"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-04",
+  "img": true,
+  "descs": {
+   "en": "In Al-Ma'ani, from Ibn al-Mutawakkil, from al-Himyari, from Ibn Yazid, from Ibn Fadhdhal, from Abd al-Rahman ibn al-Hajjaj, from Sadir al-Sayrafi…",
+   "ar": "في «المعاني»، عن ابن المتوكّل، عن الحميري، عن ابن يزيد، عن ابن فضّال، عن عبد الرحمن بن الحجّاج، عن سدير الصيرفي، عن أبي عبد الله، عن آبائه (عليهم…",
+   "fa": "در «المعانی»، از ابن المتوکل، از حمیری، از ابن یزید، از ابن فضّال، از عبدالرحمن بن الحجاج، از سدیر صیرفی، از ابی‌عبدالله، از پدرانش (علیهم السلام) که…",
+   "ur": "«المعانی» میں، ابن المتوکل سے، حمیری سے، ابن یزید سے، ابن فضّال سے، عبدالرحمن بن الحجاج سے، سدیر صیرفی سے، ابو عبداللہ سے، اپنے آباء (علیہم السلام)…"
+  }
+ },
+ "seerah-fatimi/2": {
+  "slug": "seerah-fatimi/2",
+  "series": "seerah-fatimi",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "FATIMA IS THE GATE OF ALI",
+   "ar": "فاطمةُ بابُ عليّ",
+   "fa": "فاطمه، بابِ علی است",
+   "ur": "فاطمہ، علی کا باب ہیں"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-11",
+  "img": true,
+  "descs": {
+   "en": "Fatima (peace be upon her) is the gate of Ali (peace be upon him). If we wish to know Ali — through which gate shall we enter? Every particular of…",
+   "ar": "فاطمةُ (سلام الله عليها) بابُ عليٍّ (عليه السلام). فإن أردنا أن نعرف عليّاً، فمن أيِّ بابٍ ندخل؟ كلُّ تفصيلٍ من تفاصيل منهج الحياة موجودٌ في القرآن…",
+   "fa": "فاطمه (سلام الله علیها) بابِ علی (علیه السلام) است. اگر بخواهیم علی را بشناسیم، از کدام باب وارد شویم؟ تمام جزئیاتِ شیوه زیستن در قرآن و سنت پیامبر…",
+   "ur": "فاطمہ (سلام اللہ علیہا) علی (علیہ السلام) کا باب ہیں۔ اگر ہم علی کو پہچاننا چاہیں تو کس باب سے داخل ہوں؟ زندگی کے طریقے کی ہر ہر جزئیات قرآن اور…"
+  }
+ },
+ "seerah-fatimi/3": {
+  "slug": "seerah-fatimi/3",
+  "series": "seerah-fatimi",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "FIRST TABARRA, THEN TAWALLA",
+   "ar": "التبرّي أوّلاً، ثمّ التولّي",
+   "fa": "نخست تبرّی، سپس تولّی",
+   "ur": "پہلے تبرّا، پھر تولّا"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-18",
+  "img": true,
+  "descs": {
+   "en": "So the Satan made manifest became known. 👈 So long as you do not know Satan you will not know light; so long as you do not know darkness you will not…",
+   "ar": "فقد عُرِف الشيطانُ المتجسّد. 👈 ما لم تعرف الشيطانَ لم تعرف النور؛ وما لم تعرف الظلمةَ لم تعرف النور. التبرّي أوّلاً، ثمّ التولّي. فما لم تعرف العدوّ…",
+   "fa": "پس شیطانِ مجسّم شناخته شد. 👈 تا شیطان را نشناسی نور را نمی‌شناسی؛ تا ظلمت را نشناسی نور را نمی‌شناسی. نخست تبرّی و آنگاه تولّی. تا دشمن را نشناسی…",
+   "ur": "پس شیطانِ مجسم پہچانا گیا۔ 👈 جب تک شیطان کو نہ پہچانو، نور کو نہ پہچانو گے؛ جب تک ظلمت کو نہ پہچانو، نور کو نہ پہچانو گے۔ پہلے تبرّا، پھر تولّا۔ جب…"
+  }
+ },
+ "seerah-fatimi/4": {
+  "slug": "seerah-fatimi/4",
+  "series": "seerah-fatimi",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Ahl al-Bayt's Enemies: The Root of Evil",
+   "ar": "عَدُوُّنَا أَصْلُ كُلِّ شَرٍّ",
+   "fa": "عَدُوُّنَا أَصْلُ كُلِّ شَرٍّ",
+   "ur": "عَدُوُّنَا أَصْلُ كُلِّ شَرٍّ"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-26",
+  "img": true,
+  "descs": {
+   "en": "\"Our enemy is the root of every evil, and from their branches comes every ugliness and indecency.\" That is: the enemies of the Ahl al-Bayt — al-Jibt…",
+   "ar": "أي أنّ أعداءَ أهل البيت — الجبت والطاغوت، الأوّل والثاني — هم أصلُ كلّ شرّ. ومن فروعهم خُلِقت الفاحشةُ والسرقةُ والغيبةُ والزنا. فكلُّ سرقةٍ، وكلُّ…",
+   "fa": "«دشمنِ ما ریشه هر شرّی است، و از شاخه‌های ایشان هر زشتی و فحشایی برمی‌خیزد.» یعنی دشمنانِ اهل بیت — جبت و طاغوت، اولی و دومی — ریشه هر شرّی هستند. از…",
+   "ur": "«ہمارا دشمن ہر شر کی جڑ ہے، اور ان کی شاخوں سے ہر قباحت اور فحاشی نکلتی ہے۔» یعنی اہلِ بیت کے دشمن — جبت و طاغوت، پہلا اور دوسرا — ہر شر کی جڑ ہیں۔…"
+  }
+ },
+ "seerah-fatimi/5": {
+  "slug": "seerah-fatimi/5",
+  "series": "seerah-fatimi",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "THE FIRE OF DARKNESS",
+   "ar": "نارُ الظلمة",
+   "fa": "آتشِ ظلمت",
+   "ur": "ظلمت کی آگ"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-31",
+  "img": true,
+  "descs": {
+   "en": "Enmity toward Fatima (peace be upon her) became manifest in the covenant of Alast, when Hell and Paradise had not yet been created. ➖ The Most Holy…",
+   "ar": "ظهرت عداوةُ فاطمة (سلام الله عليها) في عهد «ألستُ»، حين لم تكن النارُ ولا الجنّةُ قد خُلِقتا بعد. ➖ نظرت الذاتُ الأقدس الإلهيّة إلى الشيطان — الثاني…",
+   "fa": "دشمنی با فاطمه (سلام الله علیها) در عهدِ الست هویدا شد، آنگاه که هنوز جهنم و بهشت آفریده نشده بودند. ➖ ذاتِ اقدسِ الهی نظری به شیطان — دومیِ ملعون —…",
+   "ur": "فاطمہ (سلام اللہ علیہا) کی دشمنی عہدِ الست میں ظاہر ہوئی، جب ابھی جہنم اور جنّت پیدا نہ ہوئے تھے۔ ➖ ذاتِ اقدسِ الٰہی نے شیطان — دوسرے ملعون — پر ایک…"
+  }
+ },
+ "seerah-fatimi/6": {
+  "slug": "seerah-fatimi/6",
+  "series": "seerah-fatimi",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "AL-KAWTHAR — THE ABUNDANT GOOD",
+   "ar": "الكوثر — الخيرُ الكثير",
+   "fa": "الکوثر — خیرِ کثیر",
+   "ur": "الکوثر — خیرِ کثیر"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-08",
+  "img": true,
+  "descs": {
+   "en": "Al-Kawthar is the abundant good — Al-Khayr Al-Katheer — and that is Fatima (peace be upon her). The rank of «خَيْرٌ لَهُ» is the rank of one who…",
+   "ar": "الكوثرُ هو الخيرُ الكثير — وهي فاطمة (سلام الله عليها). ومرتبةُ «خَيْرٌ لَهُ» مرتبةُ من يدخل مقامَ الخير، وهو «بَقِيَّةُ اللَّهِ خَيْرٌ لَكُمْ» —…",
+   "fa": "«کوثر» همان خیرِ کثیر است — و آن فاطمه (سلام الله علیها) است. مرتبه «خَيْرٌ لَهُ» مرتبه کسی است که به مقامِ خیر وارد می‌شود، و آن «بَقِيَّةُ اللَّهِ…",
+   "ur": "«کوثر» ہی خیرِ کثیر ہے — اور وہ فاطمہ (سلام اللہ علیہا) ہیں۔ «خَيْرٌ لَهُ» کا مرتبہ اس کا مرتبہ ہے جو مقامِ خیر میں داخل ہوتا ہے، اور وہ «بَقِيَّةُ…"
+  }
+ },
+ "seerah-fatimi/7": {
+  "slug": "seerah-fatimi/7",
+  "series": "seerah-fatimi",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "\"IN YOUR HAND IS ALL GOOD\"",
+   "ar": "«بِيَدِكَ الْخَيْرُ»",
+   "fa": "«خیر به دستِ توست»",
+   "ur": "«خیر تیرے ہاتھ میں ہے»"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-15",
+  "img": true,
+  "descs": {
+   "en": "What does this mean here? Bi-yadika al-khayr — the good of the world is in His hand. The Hand of Allah is Ali (peace be upon him), and Fatima (peace…",
+   "ar": "ما معناها هنا؟ «بيدك الخير» — خيرُ العالم بيده. ويدُ الله هي عليٌّ (عليه السلام) وفاطمة (سلام الله عليها)؛ والخيرُ أيضاً بتلك اليد. وهما أصلُ كلّ…",
+   "fa": "اینجا به چه معناست؟ «بِيَدِكَ الْخَيْرُ» — خیرِ عالم به دستِ اوست. یدُالله علی (علیه السلام) است و فاطمه (سلام الله علیها)؛ و خیر نیز به همان دست…",
+   "ur": "یہاں اس کا کیا معنی ہے؟ «بِيَدِكَ الْخَيْرُ» — عالم کا خیر اسی کے ہاتھ میں ہے۔ یدُ اللہ علی (علیہ السلام) ہیں اور فاطمہ (سلام اللہ علیہا)؛ اور خیر…"
+  }
+ },
+ "seerah-fatimi/8": {
+  "slug": "seerah-fatimi/8",
+  "series": "seerah-fatimi",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "WHY SHE IS CALLED AL-ZAHRA",
+   "ar": "لِمَ سُمّيت الزهراء",
+   "fa": "چرا او را زهرا نامیدند",
+   "ur": "انہیں زہرا کیوں کہا گیا"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-29",
+  "img": true,
+  "descs": {
+   "en": "Ibn Babawayh in 'Ilal al-Shara'i', and Bihar al-Anwar, and Qadi Nurullah Shushtari in Ihqaq al-Haqq, have all related this hadith: Imam al-Sadiq…",
+   "ar": "روى هذا الحديثَ ابنُ بابويه في «علل الشرائع»، و«بحار الأنوار»، والقاضي نورُ الله الشوشتري في «إحقاق الحقّ»: سُئِل الإمامُ الصادق (عليه السلام): فقال…",
+   "fa": "ابن بابویه در «علل الشرائع»، و «بحار الأنوار»، و قاضی نورالله شوشتری در «احقاق الحق»، این حدیث را نقل کرده‌اند: از امام صادق (علیه السلام) پرسیدند…",
+   "ur": "ابن بابویہ نے «علل الشرائع» میں، اور «بحار الانوار» میں، اور قاضی نور اللہ شوشتری نے «احقاق الحق» میں یہ حدیث نقل کی ہے: امام صادق (علیہ السلام) سے…"
+  }
+ },
+ "seerah-fatimi": {
+  "slug": "seerah-fatimi",
+  "kind": "series",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Seerah Fatimi",
+   "ar": "السيرة الفاطمية",
+   "fa": "سیره فاطمی",
+   "ur": "سیرتِ فاطمی"
+  },
+  "tags": [],
+  "tags_l": {},
+  "published": "2026-11-29",
+  "img": true,
+  "descs": {
+   "en": "Short readings on the station of Lady Fatimah al-Zahra (p): her names, her place in the Qur’an and her relation to the Wilayah.",
+   "ar": "قراءات قصيرة في مقام السيدة فاطمة الزهراء (ع): أسماؤها، ومكانتها في القرآن، وصلتها بالولاية.",
+   "fa": "نوشتارهایی کوتاه درباره‌ی جایگاه حضرت فاطمه زهرا (س): نام‌ها، جایگاه ایشان در قرآن و نسبت ایشان با ولایت.",
+   "ur": "حضرت فاطمہ زہرا (س) کے مقام پر مختصر تحریریں: ان کے نام، قرآن میں ان کا مقام اور ولایت سے ان کا تعلق۔"
+  }
+ },
+ "she-was-a-light-named-fatimah/1": {
+  "slug": "she-was-a-light-named-fatimah/1",
+  "series": "she-was-a-light-named-fatimah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "First name: Fatimah",
+   "ar": "الاسم الأول: فاطمة",
+   "fa": "نام اول: فاطمه",
+   "ur": "پہلا نام: فاطمہ"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-09-29",
+  "img": true,
+  "descs": {
+   "en": "And hold fast to the Lady's chador… O Allah, send blessings upon Fatimah, her father, her husband, her sons, and the secret entrusted within her, as…",
+   "ar": "واعتصموا بعباءة السيدة... السلام عليكم نعرّفكم إن شاء الله طوال أيام الفاطمية بخمسة من أسماء أمّنا الزهراء وألقابها، بذكر المصيبة والتوسل وشرح…",
+   "fa": "و اعتصموا به چادر بانو... سلام علیکم ان‌شاءالله در ایام فاطمیه، پنج نام از اسامی و القاب حضرت مادر را در قالب ذکر مصیبت، توسل و شرح احادیث و تفاسیر…",
+   "ur": "اور بی بی کی چادر کو مضبوطی سے تھام لو... اے اللہ! فاطمہ، ان کے والد، ان کے شوہر، ان کے بیٹوں اور ان میں ودیعت رکھے گئے راز پر اتنا درود بھیج جتنا…"
+  }
+ },
+ "she-was-a-light-named-fatimah/2": {
+  "slug": "she-was-a-light-named-fatimah/2",
+  "series": "she-was-a-light-named-fatimah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "1) Blessed name: \"Fāṭimah\" (فَاطِمَة) — Part 2",
+   "ar": "١) الاسم المبارك: «فاطمة» — القسم ٢",
+   "fa": "۱) نام مبارک: «فاطمه» — بخش ۲",
+   "ur": "۱) نامِ مبارک: «فاطمہ» — حصہ ۲"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-09-30",
+  "img": true,
+  "descs": {
+   "en": "Fitrah — the original nature Allah created us upon — and the secret of the name al-Fatir. Fitrah, or nature and disposition, refers to a special kind…",
+   "ar": "الفطرة التي فطرنا الله عليها، وسرّ اسم «الفاطر». الفطرة أو السجية والطينة، تشير إلى نوع خاص من خلق العباد. خلقٌ تشكّل على أساس معرفة الإمام، أي الدين…",
+   "fa": "فطرت، سرشتی که خداوند ما را بر آن آفرید، و سرّ نام «فاطر». فطرت یا سرشت و طینت، اشاره به نوع خاص آفرینش بندگان دارد. آفرینشی که بر مبنای معرفت امام…",
+   "ur": "فطرت، وہ سرشت جس پر اللہ نے ہمیں پیدا کیا، اور نامِ «فاطر» کا راز۔ فطرت یا سرشت و طینت، بندگانِ خدا کی ایک خاص نوعِ تخلیق کی طرف اشارہ ہے۔ وہ تخلیق…"
+  }
+ },
+ "she-was-a-light-named-fatimah/3": {
+  "slug": "she-was-a-light-named-fatimah/3",
+  "series": "she-was-a-light-named-fatimah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "1) Blessed name: \"Fāṭimah\" (فَاطِمَة) — Part 3",
+   "ar": "١) الاسم المبارك: «فاطمة» — القسم ٣",
+   "fa": "۱) نام مبارک: «فاطمه» — بخش ۳",
+   "ur": "۱) نامِ مبارک: «فاطمہ» — حصہ ۳"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-05",
+  "img": true,
+  "descs": {
+   "en": "A hadith of the Messenger of Allah (peace be upon him and his family), in which he relates how Allah introduced the lights of the Five to Adam and…",
+   "ar": "حديث لرسول الله (صلى الله عليه وآله) يروي فيه كيف عرّف الله آدمَ بأنوار الخمسة واشتقّ اسم فاطمة من اسمه؛ وكلام أمير المؤمنين والصديقة الكبرى في…",
+   "fa": "حدیثی از رسول خدا (صلی الله علیه و آله) که در آن بیان می‌فرمایند خداوند چگونه انوار پنج تن را به حضرت آدم معرفی کرد و نام فاطمه را از نام خود برگرفت؛…",
+   "ur": "رسولِ خدا (صلی اللہ علیہ و آلہ) کی ایک حدیث، جس میں آپ بیان فرماتے ہیں کہ اللہ نے کس طرح پنجتن کے انوار حضرت آدم سے متعارف کرائے اور فاطمہ کا نام…"
+  }
+ },
+ "she-was-a-light-named-fatimah/4": {
+  "slug": "she-was-a-light-named-fatimah/4",
+  "series": "she-was-a-light-named-fatimah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "1) Blessed name: \"Fāṭimah\" (فَاطِمَة) — Part 4",
+   "ar": "١) الاسم المبارك: «فاطمة» — القسم ٤",
+   "fa": "۱) نام مبارک: «فاطمه» — بخش ۴",
+   "ur": "۱) نامِ مبارک: «فاطمہ» — حصہ ۴"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-15",
+  "img": true,
+  "descs": {
+   "en": "Why she was named Fatimah, and her connection to Laylat al-Qadr. They were weaned from knowing her. 📿 وَلَها جَلالٌ ليس فوقَ جَلالِها اِلاّ جَلالُ…",
+   "ar": "لماذا سُمّيت فاطمة فاطمة، وصلتها بليلة القدر. 📿 وَلَها جَلالٌ ليس فوقَ جَلالِها اِلاّ جَلالُ الله جل جلاله هذا شأن فاطمة (سلام الله عليها) التي قيل…",
+   "fa": "چرا فاطمه، فاطمه نامیده شد و پیوند او با شب قدر. از شناخت او بازداشته شدند. 📿 وَلَها جَلالٌ ليس فوقَ جَلالِها اِلاّ جَلالُ الله جل جلاله و او را…",
+   "ur": "فاطمہ کو فاطمہ کیوں کہا گیا، اور شبِ قدر سے ان کا تعلق۔ لوگ ان کی معرفت سے کاٹ دیے گئے۔ 📿 وَلَها جَلالٌ ليس فوقَ جَلالِها اِلاّ جَلالُ الله جل جلاله…"
+  }
+ },
+ "she-was-a-light-named-fatimah/5": {
+  "slug": "she-was-a-light-named-fatimah/5",
+  "series": "she-was-a-light-named-fatimah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "1) Blessed name: \"Fāṭimah\" (فَاطِمَة) — Part 5",
+   "ar": "١) الاسم المبارك: «فاطمة» — القسم ٥",
+   "fa": "۱) نام مبارک: «فاطمه» — بخش ۵",
+   "ur": "۱) نامِ مبارک: «فاطمہ» — حصہ ۵"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-21",
+  "img": true,
+  "descs": {
+   "en": "A few lines of grief for our Mother. For a lover, even hearing that the beloved is in pain is unbearable... Now imagine! Seeing your beloved amid the…",
+   "ar": "سطور قصيرة في رثاء أمّنا الزهراء. حتى سماع ألم المحبوب مُحالٌ على العاشق... تخيّل الآن! أن ترى حبيبك بين ألسنة اللهب...",
+   "fa": "دلنوشته‌ای کوتاه در سوگ حضرت مادر. حتی شنیدن درد کشیدن معشوق برای عاشق محال است... حال تصور کن! میان شعله ببینی نگارت را...",
+   "ur": "جناب سیدہ کے غم میں چند سطریں۔ عاشق کے لیے تو محبوب کے درد کی خبر سننا بھی محال ہے... اب تصور کرو! کہ اپنے محبوب کو شعلوں کے بیچ دیکھو..."
+  }
+ },
+ "she-was-a-light-named-fatimah/6": {
+  "slug": "she-was-a-light-named-fatimah/6",
+  "series": "she-was-a-light-named-fatimah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "1) Blessed name: \"Fāṭimah\" (فَاطِمَة) — Part 6",
+   "ar": "١) الاسم المبارك: «فاطمة» — القسم ٦",
+   "fa": "۱) نام مبارک: «فاطمه» — بخش ۶",
+   "ur": "۱) نامِ مبارک: «فاطمہ» — حصہ ۶"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-29",
+  "img": true,
+  "descs": {
+   "en": "A tawassul to Imam al-Mahdi (may Allah hasten his reappearance), invoking the station of his mother. Our hearts are so scarred by that bruised face…",
+   "ar": "توسّل بإمام زماننا، بحق أمّه الزهراء. احترقت قلوبنا على ذلك الوجه المزرقّ والضلع المكسور، حتى صارت دموعنا قطرة قطرة تتمنى المنتقم للأم. تتمنى تلك…",
+   "fa": "توسلی به امام زمان، به حق مادرشان. انقدر دلمان داغدار صورت نیلی و پهلوی شکسته است که قطره قطره اشکانمان منتقم مادر را تمنا می کند. تمنا می کند آن…",
+   "ur": "امامِ زمانہ سے ایک توسل، ان کی مادرِ گرامی کے حق کا واسطہ دے کر۔ ہمارے دل اس نیلے چہرے اور ٹوٹے پہلو کے غم سے اس قدر داغدار ہیں کہ ہمارے آنسو قطرہ…"
+  }
+ },
+ "she-was-a-light-named-fatimah/7": {
+  "slug": "she-was-a-light-named-fatimah/7",
+  "series": "she-was-a-light-named-fatimah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "2) Blessed name: \"Al-Batūl\" (اَلْبَتُول) — Part 7",
+   "ar": "٢) الاسم المبارك: «البتول» — القسم ٧",
+   "fa": "۲) نام مبارک: «بتول» — بخش ۷",
+   "ur": "۲) نامِ مبارک: «بتول» — حصہ ۷"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-05",
+  "img": true,
+  "descs": {
+   "en": "Why she was called al-Batul: the answer of the Messenger of Allah (peace be upon him and his family), and the explanation of the Arabic lexicographer…",
+   "ar": "لماذا سُمّيت أمّنا الزهراء «البتول»: جواب رسول الله (صلى الله عليه وآله)، وبيان اللغويّ أبي عبيد الهروي. 🥀 عن أمير المؤمنين (عليه السلام) أنّ النبيّ…",
+   "fa": "چرا حضرت مادر «بتول» نامیده شد: پاسخ رسول خدا (صلی الله علیه و آله) و توضیح ابوعبید هروی، لغت‌شناس عرب. 🥀 امیرالمؤمنین (علیه السلام) نقل می‌فرمایند…",
+   "ur": "جناب سیدہ کو «بتول» کیوں کہا گیا: رسولِ خدا (صلی اللہ علیہ و آلہ) کا جواب، اور عربی زبان کے ماہرِ لغت ابو عبید ہروی کی وضاحت۔ 🥀 امیرالمؤمنین (علیہ…"
+  }
+ },
+ "she-was-a-light-named-fatimah/8": {
+  "slug": "she-was-a-light-named-fatimah/8",
+  "series": "she-was-a-light-named-fatimah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "2) Blessed name: \"Al-Batūl\" (اَلْبَتُول) — Part 8",
+   "ar": "٢) الاسم المبارك: «البتول» — القسم ٨",
+   "fa": "۲) نام مبارک: «بتول» — بخش ۸",
+   "ur": "۲) نامِ مبارک: «بتول» — حصہ ۸"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-12",
+  "img": true,
+  "descs": {
+   "en": "\"Husband of al-Batul\": a few lines of grief on her farewell with Amir al-Mu'minin. You said softly: \"My dear Ali! I saw my noble father in a dream…",
+   "ar": "«زوج البتول»: سطور في وداع الزهراء لأمير المؤمنين. قلتِ بهدوء: «يا عليّ يا روحي! رأيتُ أبي الكريم في المنام؛ لقد حان وقتُ لقائي برسول الله، لكنّ قلبي…",
+   "fa": "«زوج البتول»؛ دلنوشته‌ای در وداع حضرت مادر با امیرالمؤمنین. آرام گفتی: «علی جانم! خواب پدر بزرگوارم را دیدم؛ دگر وقت وصالم با رسول خدا فرا رسیده است…",
+   "ur": "«زوجِ بتول»: جناب سیدہ اور امیرالمؤمنین کے وداع پر چند سطریں۔ آپ نے آہستہ سے فرمایا: «علی جان! میں نے اپنے بزرگوار بابا کو خواب میں دیکھا ہے؛ اب…"
+  }
+ },
+ "she-was-a-light-named-fatimah": {
+  "slug": "she-was-a-light-named-fatimah",
+  "kind": "series",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "She Was a Light, and So She Was Named Fatimah",
+   "ar": "كانت نورًا فسُمّيت فاطمة",
+   "fa": "نوری بود، پس فاطمه نامیده شد",
+   "ur": "وہ نور تھیں، سو فاطمہ کہلائیں"
+  },
+  "tags": [],
+  "tags_l": {},
+  "published": "2026-11-12",
+  "img": true,
+  "descs": {
+   "en": "The names and titles of Lady Fatimah al-Zahra (p), one at a time, through mourning, tawassul and the hadith.",
+   "ar": "أسماء السيدة فاطمة الزهراء (ع) وألقابها، واحدًا واحدًا، بالرثاء والتوسّل وشرح الحديث.",
+   "fa": "اسامی و القاب حضرت فاطمه زهرا (س)، یکی پس از دیگری، در قالب ذکر مصیبت، توسل و شرح حدیث.",
+   "ur": "حضرت فاطمہ زہرا (س) کے اسماء و القاب، ایک ایک کر کے، مرثیہ، توسل اور حدیث کی روشنی میں۔"
+  }
+ },
+ "fatimi-supplications/1": {
+  "slug": "fatimi-supplications/1",
+  "series": "fatimi-supplications",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Tuesday Supplication",
+   "ar": "دعاء يوم الثلاثاء",
+   "fa": "دعای روز سه‌شنبه",
+   "ur": "منگل کی دعا"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-09-29",
+  "img": true,
+  "descs": {
+   "en": "O Allah, make the heedlessness of people a reminder for us, make their remembrance of us a cause of gratitude, and turn the righteous words we speak…",
+   "ar": "دعاء يوم الثلاثاء: 📿 اللَّهُمَّ اجْعَلْ غَفْلَةَ النَّاسِ لَنَا ذِكْراً وَ اجْعَلْ ذِكْرَهُمْ لَنَا شُكْراً وَ اجْعَلْ صَالِحَ مَا نَقُولُ…",
+   "fa": "خدایا، غفلت مردم را برای ما مایه یادآوری قرار ده، و یاد کردن آنان را برای ما موجب شکرگزاری گردان، و سخنان شایسته‌ای را که بر زبان می‌آوریم، به نیتی…",
+   "ur": "خدایا! لوگوں کی غفلت کو ہمارے لیے یاددہانی کا سبب بنا دے، ان کے ہمیں یاد کرنے کو ہمارے لیے شکرگزاری کا باعث قرار دے، اور جو نیک باتیں ہم اپنی زبانوں…"
+  }
+ },
+ "fatimi-supplications/2": {
+  "slug": "fatimi-supplications/2",
+  "series": "fatimi-supplications",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Saturday Supplication",
+   "ar": "دعاء يوم السبت",
+   "fa": "دعای روز شنبه",
+   "ur": "ہفتہ کی دعا"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-03",
+  "img": true,
+  "descs": {
+   "en": "O Allah, open for us the treasuries of Your mercy. And grant us, O Allah, a mercy after which You will not punish us, neither in this world nor in…",
+   "ar": "دعاء يوم السبت: اللَّهُمَّ افْتَحْ لَنَا خَزَائِنَ رَحْمَتِكَ وَ هَبْ لَنَا اللَّهُمَّ رَحْمَةً لَا تُعَذِّبُنَا بَعْدَهَا فِي الدُّنْيَا وَ…",
+   "fa": "خدایا، گنجینه‌های رحمتت را به روی ما بگشا. و خدایا، رحمتی به ما عطا فرما که پس از آن، نه در دنیا و نه در آخرت ما را عذاب نکنی. و از فضل گسترده‌ات…",
+   "ur": "خدایا، اپنی رحمت کے خزانے ہمارے لیے کھول دے۔ اور اے اللہ، ہمیں ایسی رحمت عطا فرما کہ اس کے بعد تو ہمیں نہ دنیا میں عذاب دے اور نہ آخرت میں۔ اور اپنے…"
+  }
+ },
+ "fatimi-supplications/3": {
+  "slug": "fatimi-supplications/3",
+  "series": "fatimi-supplications",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Sunday Supplication",
+   "ar": "دعاء يوم الأحد",
+   "fa": "دعای روز یکشنبه",
+   "ur": "اتوار کی دعا"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-11",
+  "img": true,
+  "descs": {
+   "en": "O Allah, make the beginning of this day of mine one of felicity, and its end one of success, and its middle one of righteousness. O Allah, send…",
+   "ar": "دعاء يوم الأحد: اللَّهُمَّ اجْعَلْ أَوَّلَ يَوْمِي هَذَا فَلَاحاً وَ آخِرَهُ نَجَاحاً وَ أَوْسَطَهُ صَلَاحاً اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَ آلِ…",
+   "fa": "خدایا، آغاز این روزم را رستگاری قرار ده. و پایانش را کامیابی قرار ده. و میانه‌اش را صلاح و نیکی قرار ده. خدایا، بر محمد و آل محمد درود فرست. و ما را…",
+   "ur": "اے اللہ! میرے اس دن کی ابتدا کو فلاح و کامیابی قرار دے۔ اور اس کے اختتام کو کامرانی قرار دے۔ اور اس کے درمیانی حصے کو صلاح و نیکی قرار دے۔ اے اللہ!…"
+  }
+ },
+ "fatimi-supplications/4": {
+  "slug": "fatimi-supplications/4",
+  "series": "fatimi-supplications",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Monday Supplication",
+   "ar": "دعاء يوم الاثنين",
+   "fa": "دعای روز دوشنبه",
+   "ur": "پیر کی دعا"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-26",
+  "img": true,
+  "descs": {
+   "en": "O Allah, I ask You for strength in Your worship. And for insight into Your Book. And for understanding of Your rulings. O Allah, send blessings upon…",
+   "ar": "دعاء يوم الاثنين: اللَّهُمَّ إِنِّي أَسْأَلُكَ قُوَّةً فِي عِبَادَتِكَ وَ تَبَصُّراً فِي كِتَابِكَ وَ فَهْماً فِي حُكْمِكَ اللَّهُمَّ صَلِّ عَلَى…",
+   "fa": "خداوندا! از تو درخواست می‌کنم که در عبادت و بندگی‌ات به من نیرو و توان عطا فرمایی. و در فهم و شناخت کتابت، به من بصیرت و بینایی عطا کنی. و در درک…",
+   "ur": "اے اللہ! میں تجھ سے تیری عبادت میں قوت کا سوال کرتا ہوں۔ اور تیری کتاب میں بصیرت کا۔ اور تیرے احکام میں فہم و سمجھ کا۔ اے اللہ! محمد و آلِ محمد پر…"
+  }
+ },
+ "fatimi-supplications/5": {
+  "slug": "fatimi-supplications/5",
+  "series": "fatimi-supplications",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Wednesday Supplication",
+   "ar": "دعاء يوم الأربعاء",
+   "fa": "دعای روز چهارشنبه",
+   "ur": "بدھ کی دعا"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-04",
+  "img": true,
+  "descs": {
+   "en": "O Allah, guard us with Your eye that never sleeps, and with Your firm pillar of refuge that none can ever assail, and by Your great Names. And send…",
+   "ar": "دعاء يوم الأربعاء: اللَّهُمَّ احْرُسْنَا بِعَيْنِكَ الَّتِي لَا تَنَامُ وَ رُكْنِكَ الَّذِي لَا يُرَامُ وَ بِأَسْمَائِكَ الْعِظَامِ وَ صَلِّ عَلَى…",
+   "fa": "خداوندا! ما را با چشم همیشه بیدارت که هرگز به خواب نمی‌رود، محافظت فرما. و با پناهگاه استوارت که هیچ‌کس را یارای دست‌یافتن و آسیب‌رساندن به آن نیست…",
+   "ur": "اے اللہ! ہمیں اپنی اس آنکھ کے ذریعے محفوظ رکھ جو کبھی نہیں سوتی، اور اپنے اس مضبوط سہارے کے ذریعے جس تک پہنچنے کی کوئی ہمت نہیں کر سکتا، اور اپنے…"
+  }
+ },
+ "fatimi-supplications/6": {
+  "slug": "fatimi-supplications/6",
+  "series": "fatimi-supplications",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Thursday Supplication",
+   "ar": "دعاء يوم الخميس",
+   "fa": "دعای روز پنجشنبه",
+   "ur": "جمعرات کی دعا"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-12",
+  "img": true,
+  "descs": {
+   "en": "O Allah, I ask You for guidance, piety, chastity and self-sufficiency. And for the success to do what You love and are pleased with. O Allah, I ask…",
+   "ar": "دعاء يوم الخميس: اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَ التُّقَى وَ الْعَفَافَ وَ الْغِنَى وَ الْعَمَلَ بِمَا تُحِبُّ وَ تَرْضَى اللَّهُمَّ إِنِّي…",
+   "fa": "خداوندا! از تو هدایت، پرهیزگاری، پاکدامنی و بی‌نیازی درخواست می‌کنم. و توفیق انجام کارهایی را می‌خواهم که دوست می‌داری و از آن‌ها خشنود هستی…",
+   "ur": "اے اللہ! میں تجھ سے ہدایت، پرہیزگاری، پاکدامنی اور بے نیازی کا سوال کرتا ہوں۔ اور ان کاموں کی توفیق مانگتا ہوں جنہیں تو پسند کرتا ہے اور جن سے تو…"
+  }
+ },
+ "fatimi-supplications/7": {
+  "slug": "fatimi-supplications/7",
+  "series": "fatimi-supplications",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Friday Supplication",
+   "ar": "دعاء يوم الجمعة",
+   "fa": "دعای روز جمعه",
+   "ur": "جمعہ کی دعا"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-13",
+  "img": true,
+  "descs": {
+   "en": "O Allah, make us among the closest of those who have drawn near to You, and the most distinguished of those who have turned toward You, and the most…",
+   "ar": "دعاء يوم الجمعة: اللَّهُمَّ اجْعَلْنَا مِنْ أَقْرَبِ مَنْ تَقَرَّبَ إِلَيْكَ وَ أَوْجَهِ مَنْ تَوَجَّهَ إِلَيْكَ وَ أَنْجَحِ مَنْ سَأَلَكَ وَ…",
+   "fa": "خداوندا! ما را از نزدیک‌ترین بندگانی قرار ده که به تو تقرب جسته‌اند. و از آبرومندترین کسانی قرار ده که به درگاه تو روی آورده‌اند. و از کامیاب‌ترین…",
+   "ur": "اے اللہ! ہمیں ان لوگوں میں سے قرار دے جو تیرے سب سے زیادہ قریب ہوئے، اور ان میں سے جو سب سے زیادہ باوجاہت ہیں جو تیری طرف متوجہ ہوئے، اور ان میں سے…"
+  }
+ },
+ "fatimi-supplications": {
+  "slug": "fatimi-supplications",
+  "kind": "series",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Fatimi Supplications",
+   "ar": "الأدعية الفاطمية",
+   "fa": "ادعیه فاطمی",
+   "ur": "ادعیہ فاطمی"
+  },
+  "tags": [],
+  "tags_l": {},
+  "published": "2026-11-13",
+  "img": true,
+  "descs": {
+   "en": "The supplications of Lady Fatimah al-Zahra (p) for each day of the week, in Arabic with their translation.",
+   "ar": "أدعية السيدة فاطمة الزهراء (ع) لأيام الأسبوع.",
+   "fa": "دعاهای حضرت فاطمه زهرا (س) برای روزهای هفته، به عربی همراه با ترجمه.",
+   "ur": "حضرت فاطمہ زہرا (س) کی ہفتے کے دنوں کی دعائیں، عربی متن اور ترجمے کے ساتھ۔"
+  }
+ },
+ "peace-be-upon-baqiyyatullah/1": {
+  "slug": "peace-be-upon-baqiyyatullah/1",
+  "series": "peace-be-upon-baqiyyatullah",
+  "month": 0,
+  "langs": [
+   "en",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter 1 - Part One",
+   "fa": "قسمت ۱_بخش اول",
+   "ur": "باب ۱ - حصہ اول"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-06",
+  "img": true,
+  "descs": {
+   "en": "Starting today, we begin a journey together; a journey through the heart of narrations, following the thread that connects the prophets and the…",
+   "fa": "از امروز سفری را با هم آغاز می‌کنیم؛ سفری در دل روایات، در پی رشته‌ای که پیامبران و اولیای خدا را به یک نام پیوند داده است. منزل به منزل، و هر بار یک…",
+   "ur": "آج سے ہم باہم ایک سفر کا آغاز کر رہے ہیں؛ روایات کے دل میں ایک ایسا سفر، جس میں ہم اس رشتے کی تلاش میں ہیں جس نے انبیاء اور اولیائے خدا کو ایک ہی نام…"
+  }
+ },
+ "peace-be-upon-baqiyyatullah/2": {
+  "slug": "peace-be-upon-baqiyyatullah/2",
+  "series": "peace-be-upon-baqiyyatullah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter 1 — Part Two — A waiting that is not only ours",
+   "ar": "الفصل ١ — الجزء الثاني — انتظارٌ ليس لنا وحدنا",
+   "fa": "قسمت ۱_بخش دوم — انتظار؛ نه فقط برای ما",
+   "ur": "باب ۱ — حصہ دوم — ایک انتظار جو صرف ہمارا نہیں"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-14",
+  "img": true,
+  "descs": {
+   "en": "When we speak of \"waiting,\" we usually think of ourselves: of the Shiʿah who for centuries have recited the duʿaʾ of relief and watch the road on…",
+   "ar": "حين نتحدث عن «الانتظار» يتّجه ذهننا عادةً إلينا نحن: إلى الشيعة الذين يقرؤون دعاء الفرج منذ قرون ويرقبون الطريق في أيام الجمعة. غير أن الروايات تضع…",
+   "fa": "وقتی از «انتظار» سخن می‌گوییم، معمولاً به خودمان فکر می‌کنیم؛ به شیعیانی که قرن‌هاست دعای فرج می‌خوانند و جمعه‌ها چشم به راه‌اند. اما روایات تصویری…",
+   "ur": "جب ہم «انتظار» کی بات کرتے ہیں تو عموماً ہمارا ذہن ہماری طرف جاتا ہے: اُن شیعوں کی طرف جو صدیوں سے دعائے فرج پڑھتے اور جمعہ کے دن راہ تکتے ہیں۔ مگر…"
+  }
+ },
+ "peace-be-upon-baqiyyatullah/3": {
+  "slug": "peace-be-upon-baqiyyatullah/3",
+  "series": "peace-be-upon-baqiyyatullah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter 1 — Part Three",
+   "ar": "الفصل ١ — الجزء الثالث",
+   "fa": "قسمت ۱_بخش سوم",
+   "ur": "باب ۱ — حصہ سوم"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-21",
+  "img": true,
+  "descs": {
+   "en": "In the first and second parts we came to know the bearer of the name \"Baqiyyat Allah,\" and a passage of his ziyarah which says that the inheritance…",
+   "ar": "في الجزأين الأول والثاني تعرّفنا على صاحب اسم «بقيّة الله»، وعلى مقطعٍ من زيارته يقول إن ميراث الأنبياء جميعاً قد انتهى إليه؛ ورأينا أن الانتظار ليس…",
+   "fa": "در بخش‌های اول و دوم با صاحب نام «بقیة‌الله» آشنا شدیم، و با فرازی از زیارت حضرتشان که می‌گوید میراث همهٔ پیامبران به او منتهی شده است؛ و دیدیم…",
+   "ur": "پہلے اور دوسرے حصے میں ہم نے «بقیۃ اللہ» کے نام والے کو پہچانا، اور اُن کی زیارت کا وہ جملہ دیکھا جو کہتا ہے کہ تمام انبیاء کی میراث اُن تک پہنچی ہے؛…"
+  }
+ },
+ "peace-be-upon-baqiyyatullah/4": {
+  "slug": "peace-be-upon-baqiyyatullah/4",
+  "series": "peace-be-upon-baqiyyatullah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter 1 — Part Four",
+   "ar": "الفصل ١ — الجزء الرابع",
+   "fa": "قسمت ۱_بخش چهارم",
+   "ur": "باب ۱ — حصہ چہارم"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-28",
+  "img": true,
+  "descs": {
+   "en": "In the third part we began Chapter One and saw that this greeting has two halves, like the two pans of a balance: one speaks of him, the other of…",
+   "ar": "في الجزء الثالث بدأنا الفصل الأول ورأينا أن لهذا السلام شطرين ككفّتي ميزان: أحدهما يتحدث عنه، والآخر عمّا عنده. وقيل إن علينا قبل كل شيء أن نعرف…",
+   "fa": "در بخش سوم، فصل نخست را آغاز کردیم و دیدیم این سلام دو نیمه دارد، مثل دو کفهٔ یک ترازو: یکی از خودِ او می‌گوید و دیگری از آنچه نزد اوست. و بیان شد که…",
+   "ur": "تیسرے حصے میں ہم نے باب اوّل کا آغاز کیا اور دیکھا کہ اِس سلام کے دو حصے ترازو کے دو پلڑوں کی مانند ہیں: ایک خود اُن کے بارے میں، دوسرا اُس کے بارے…"
+  }
+ },
+ "peace-be-upon-baqiyyatullah/5": {
+  "slug": "peace-be-upon-baqiyyatullah/5",
+  "series": "peace-be-upon-baqiyyatullah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter 1 — Part Five",
+   "ar": "الفصل ١ — الجزء الخامس",
+   "fa": "قسمت ۱_بخش پنجم",
+   "ur": "باب ۱ — حصہ پنجم"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-28",
+  "img": true,
+  "descs": {
+   "en": "And then, having passed through this portico, we arrive at the prayer niche of the ziyarah; at the sentence in which the heart of this ziyarah beats…",
+   "ar": "ثم، وقد اجتزنا هذا الرواق، نبلغ محراب الزيارة؛ الجملة التي يخفق فيها قلب هذه الزيارة: وبعد هذا المقطع تمضي الزيارة بشهادة الزائر بإمامة الإمام وآبائه…",
+   "fa": "و آنگاه، پس از گذر از این ایوان، به محراب زیارت می‌رسیم؛ به جمله‌ای که دلِ این زیارت در آن می‌تپد: سلام بر بقیة‌الله در سرزمین‌هایش، و حجّت او بر…",
+   "ur": "اور پھر، اِس دالان سے گزر کر، ہم زیارت کے محراب تک پہنچتے ہیں؛ اُس جملے تک جس میں اِس زیارت کا دل دھڑکتا ہے: سلام ہو اللہ کی اُس باقی رکھی ہوئی نشانی…"
+  }
+ },
+ "peace-be-upon-baqiyyatullah/6": {
+  "slug": "peace-be-upon-baqiyyatullah/6",
+  "series": "peace-be-upon-baqiyyatullah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter 1 — Part Six",
+   "ar": "الفصل ١ — الجزء السادس",
+   "fa": "قسمت ۱_بخش ششم",
+   "ur": "باب ۱ — حصہ ششم"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-04",
+  "img": true,
+  "descs": {
+   "en": "In the fourth and fifth parts we turned the pages of this ziyarah's identity; traced it from the sixth century to *Mafatih al-Jinan*, read its full…",
+   "ar": "في الجزأين الرابع والخامس قلّبنا أوراق هويّة هذه الزيارة؛ وتتبّعناها من القرن السادس إلى *مفاتيح الجنان*، وقرأنا نصّها كاملاً، والتقينا زيارةً من…",
+   "fa": "در بخش‌های چهارم و پنجم شناسنامهٔ این زیارت را ورق زدیم؛ ردّش را از قرن ششم تا «مفاتیح الجنان» گرفتیم، متن کاملش را خواندیم، و با زیارتی هم‌خانواده…",
+   "ur": "چوتھے اور پانچویں حصے میں ہم نے اِس زیارت کے شناختی اوراق پلٹے؛ چھٹی صدی سے *مفاتیح الجنان* تک اِس کا پیچھا کیا، اِس کا مکمل متن پڑھا، اور اِسی…"
+  }
+ },
+ "peace-be-upon-baqiyyatullah/7": {
+  "slug": "peace-be-upon-baqiyyatullah/7",
+  "series": "peace-be-upon-baqiyyatullah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter 1 — Part Seven — The greeting Imam al-Sadiq taught",
+   "ar": "الفصل ١ — الجزء السابع — السلام الذي علّمه الإمام الصادق",
+   "fa": "قسمت ۱_بخش هفتم — سلامی که امام صادق (ع) آموخت",
+   "ur": "باب ۱ — حصہ ہفتم — وہ سلام جو امام صادق نے سکھایا"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-11",
+  "img": true,
+  "descs": {
+   "en": "One of the companions of Imam al-Sadiq (peace be upon him) put forward a subtle question: on the day the Qaʾim rises, how will people address him?…",
+   "ar": "طرح أحد أصحاب الإمام الصادق عليه السلام سؤالاً لطيفاً: يوم يقوم القائم، كيف يخاطبه الناس؟ أيقولون «يا أمير المؤمنين»؟ فقال الإمام: لا؛ ذاك اسمٌ…",
+   "fa": "یکی از یاران امام صادق (علیه‌السلام) پرسشی ظریف پیش کشید: روزی که قائم قیام کند، مردم او را چگونه صدا خواهند زد؟ آیا خواهند گفت «یا امیرالمؤمنین»؟…",
+   "ur": "امام صادق علیہ السلام کے ایک صحابی نے ایک لطیف سوال رکھا: جس دن قائم قیام کریں گے، لوگ اُنہیں کس نام سے پکاریں گے؟ کیا «یا امیر المؤمنین» کہیں گے؟…"
+  }
+ },
+ "peace-be-upon-baqiyyatullah/8": {
+  "slug": "peace-be-upon-baqiyyatullah/8",
+  "series": "peace-be-upon-baqiyyatullah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter 1 — Part Eight",
+   "ar": "الفصل ١ — الجزء الثامن",
+   "fa": "قسمت ۱_بخش هشتم",
+   "ur": "باب ۱ — حصہ ہشتم"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-18",
+  "img": true,
+  "descs": {
+   "en": "In the sixth and seventh parts we saw that \"Baqiyyat Allah\" was first heard from the tongue of Shuʿayb (peace be upon him), and that the staff which…",
+   "ar": "في الجزأين السادس والسابع رأينا أن «بقيّة الله» سُمعت أول مرة من لسان شعيب عليه السلام، وأن العصا التي انتقلت من آدم إلى شعيب ومن شعيبٍ إلى موسى…",
+   "fa": "در بخش‌های ششم و هفتم دیدیم «بقیة‌الله» نخستین بار از زبان شعیب (علیه‌السلام) شنیده شد، و عصایی که از آدم به شعیب و از شعیب به موسی رسید، امروز سبز و…",
+   "ur": "چھٹے اور ساتویں حصے میں ہم نے دیکھا کہ «بقیۃ اللہ» سب سے پہلے شعیب علیہ السلام کی زبان سے سنا گیا، اور وہ عصا جو آدم سے شعیب اور شعیب سے موسیٰ تک…"
+  }
+ },
+ "peace-be-upon-baqiyyatullah/9": {
+  "slug": "peace-be-upon-baqiyyatullah/9",
+  "series": "peace-be-upon-baqiyyatullah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter 1 — Part Nine — What does \"baqiyyah\" mean?",
+   "ar": "الفصل ١ — الجزء التاسع — ما معنى «بقيّة»؟",
+   "fa": "قسمت ۱_بخش نهم — «بقیه» یعنی چه؟",
+   "ur": "باب ۱ — حصہ نہم — «بقیّہ» کا کیا مطلب ہے؟"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-18",
+  "img": true,
+  "descs": {
+   "en": "\"Baqiyyah\" means what remains; what is still there when everyone has gone. \"Baqiyyat Allah\" means the one whom God has left behind and kept for…",
+   "ar": "«البقيّة» ما يبقى؛ ما يظلّ موجوداً حين يذهب الجميع. و«بقيّة الله» من أبقاه الله وادّخره لنفسه. غير أن السؤال ما يزال قائماً: بقيّة مَن؟ الجواب همست…",
+   "fa": "«بقیه» یعنی آنچه می‌ماند؛ آنچه وقتی همه رفته‌اند، هنوز هست. «بقیة‌الله» یعنی کسی که خدا او را باقی گذاشته و برای خود نگاه داشته است. اما پرسش همچنان…",
+   "ur": "«بقیّہ» کا مطلب ہے جو باقی رہ جائے؛ جو تب بھی موجود ہو جب سب چلے جائیں۔ «بقیۃ اللہ» یعنی وہ جسے اللہ نے باقی رکھا اور اپنے لیے محفوظ کیا۔ مگر سوال اب…"
+  }
+ },
+ "peace-be-upon-baqiyyatullah": {
+  "slug": "peace-be-upon-baqiyyatullah",
+  "kind": "series",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Peace Be upon Baqiyyatullah",
+   "ar": "السلام على بقية الله",
+   "fa": "السلام علی بقیة الله",
+   "ur": "السلام علی بقیۃ اللہ"
+  },
+  "tags": [],
+  "tags_l": {},
+  "published": "2026-11-18",
+  "img": true,
+  "descs": {
+   "en": "A weekly series on the greeting «Peace be upon you, O Baqiyyatullah» and what it teaches about Imam al-Mahdi (ajtf).",
+   "ar": "سلسلة أسبوعية حول السلام «السلام عليك يا بقيّة الله» وما يعلّمنا عن الإمام المهدي (عج).",
+   "fa": "مجموعه‌ای هفتگی درباره‌ی سلامِ «السلام علیک یا بقیة الله» و آنچه درباره‌ی امام مهدی (عج) به ما می‌آموزد.",
+   "ur": "سلام «السلام علیک یا بقیۃ اللہ» پر ہفتہ وار سلسلہ، اور یہ کہ یہ امام مہدی (عج) کے بارے میں ہمیں کیا سکھاتا ہے۔"
+  }
+ },
+ "baqiyyatullah-is-best-for-you/1": {
+  "slug": "baqiyyatullah-is-best-for-you/1",
+  "series": "baqiyyatullah-is-best-for-you",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "63) Blessed Name: \"Al-Ayn\" (اَلْعَيْنُ)",
+   "ar": "٦٣) الاسم المبارك: «اَلْعَيْنُ»",
+   "fa": "۶۳) نام مبارک: «اَلْعَيْنُ»",
+   "ur": "۶۳) نام مبارک: «اَلْعَيْنُ»"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-07",
+  "img": true,
+  "descs": {
+   "en": "It sailed on, under Our watchful eyes, as a recompense for the one who was denied. And [remember] when Moses asked for water for his people, We said…",
+   "ar": "«العين» بمعنىً من معانيه تشير إلى العين النابعة، أي أنّ الإمام عينٌ فيّاضة. ما أجمل ما قاله الإمام الرضا (عليه السلام): «العين» في اللغة: ما يصدر من…",
+   "fa": "و آن زیر نظر ما روان بود. [و این‌] پاداشی بود برای کسی که او را مورد تکذیب قرار دادند. و [یاد کنید] آن‌گاه که موسی برای قومش درخواست آب کرد، پس…",
+   "ur": "اور وہ ہماری نگاہوں کے سامنے رواں تھی۔ [اور یہ] اس کے لیے جزا تھی جسے جھٹلایا گیا۔ اور [یاد کرو] جب موسیٰ نے اپنی قوم کے لیے پانی مانگا تو ہم نے کہا…"
+  }
+ },
+ "baqiyyatullah-is-best-for-you/2": {
+  "slug": "baqiyyatullah-is-best-for-you/2",
+  "series": "baqiyyatullah-is-best-for-you",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "64) Blessed Name: \"Ma'un Ma'in\" (مَاءٌ مَعِينٌ)",
+   "ar": "٦٤) الاسم المبارك: «مَاءٌ مَعِينٌ»",
+   "fa": "۶۴) نام مبارک: «مَاءٌ مَعِينٌ»",
+   "ur": "۶۴) نام مبارک: «مَاءٌ مَعِينٌ»"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-14",
+  "img": true,
+  "descs": {
+   "en": "Among the titles of Hadrat Baqiyyatullah al-Azam (may our souls be sacrificed for Him) is \"Ma'un Ma'in\". The blessed existence of the Imam, and…",
+   "ar": "«ماء معين» من ألقاب حضرة بقية الله الأعظم (أرواحنا فداه). ووجود الإمام المبارك، وكذلك علمه، هو حقيقة الماء المعين، أي مادة حياة الخلق، ولا تجري…",
+   "fa": "بگو: «به من خبر دهید اگر آب‌های [سرزمین] شما در زمین فرو رود، چه کسی آب جاری و گوارا در دسترس شما قرار می‌دهد»؟! از القاب حضرت بقیة الله الاعظم…",
+   "ur": "کہہ دیجیے: «مجھے بتاؤ، اگر تمہارا پانی [سرزمین] زمین میں اتر جائے تو کون ہے جو تمہارے لیے جاری اور گوارا پانی لے آئے»؟! حضرت بقیۃ اللہ الاعظم…"
+  }
+ },
+ "baqiyyatullah-is-best-for-you/3": {
+  "slug": "baqiyyatullah-is-best-for-you/3",
+  "series": "baqiyyatullah-is-best-for-you",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "65) Blessed Name: \"Al-Tarid\" (اَلطَّرِيدُ)",
+   "ar": "٦٥) الاسم المبارك: «اَلطَّرِيدُ»",
+   "fa": "۶۵) نام مبارک: «اَلطَّرِيدُ»",
+   "ur": "۶۵) نام مبارک: «اَلطَّرِيدُ»"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-05",
+  "img": true,
+  "descs": {
+   "en": "\"Al-Tarid\" (اَلطَّرِيدُ) means the one driven away, and carries a sense similar to \"Al-Sharid\" (الشريد). \"Tarid\" is said of one who has been set…",
+   "ar": "«الطَّرِيدُ» بمعنى المطرود، وله معنى مشابه لـ«الشَّرِيد». يُطلق «الطريد» على من أُقصي وتُرك جانبًا. وحضرة الحجة مطرود حقًّا في هذا الزمان؛ إذ لا…",
+   "fa": "و آنان كه بامدادان و شامگاهان پروردگارشان را می‌خوانند [و با این خواندن‌] خشنودی او را می‌خواهند، از نزد خود مران. نه چیزی از حساب [عمل‌] آنان بر…",
+   "ur": "اور جو لوگ صبح و شام اپنے پروردگار کو پکارتے ہیں [اور اس پکارنے سے] اس کی خوشنودی چاہتے ہیں، انہیں اپنے پاس سے نہ دھتکاریے**۔ نہ ان کے [اعمال کے]…"
+  }
+ },
+ "baqiyyatullah-is-best-for-you/4": {
+  "slug": "baqiyyatullah-is-best-for-you/4",
+  "series": "baqiyyatullah-is-best-for-you",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "66) Blessed Name: \"Al-Wahid\" (اَلْوَحِيدُ)",
+   "ar": "٦٦) الاسم المبارك: «اَلْوَحِيدُ»",
+   "fa": "۶۶) نام مبارک: «اَلْوَحِيدُ»",
+   "ur": "۶۶) نام مبارک: «اَلْوَحِيدُ»"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-21",
+  "img": true,
+  "descs": {
+   "en": "\"Al-Wahid\" (اَلْوَحِيدُ) means the sole, the one and only, the peerless. \"Wahid\" is among the Names of Allah, the Exalted, and is also one of the…",
+   "ar": "«الوحيد» بمعنى المنفرد الفريد الذي لا نظير له. و«الوحيد» من أسماء الله تعالى، وهو أيضًا من ألقاب حضرة بقية الله الأعظم (أرواحنا فداه). قال الإمام…",
+   "fa": "خداوند فرمان داده: «دو معبود [براى خود] انتخاب نکنید؛ معبود [شما] تنها خداى یگانه است؛ فقط از [کیفر] من بترسید»! اين است امّت شما كه همگى امّت واحدى…",
+   "ur": "اللہ نے حکم دیا ہے: «دو معبود [اپنے لیے] مت بناؤ؛ [تمہارا] معبود تو صرف ایک ہی خدائے یکتا ہے؛ بس مجھ ہی سے [عذاب کے] ڈرو»! یہ ہے تمہاری امت، جو سب کی…"
+  }
+ },
+ "baqiyyatullah-is-best-for-you/5": {
+  "slug": "baqiyyatullah-is-best-for-you/5",
+  "series": "baqiyyatullah-is-best-for-you",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "67) Blessed Name: \"Al-Nazir\" (اَلنَّاظِرُ)",
+   "ar": "٦٧) الاسم المبارك: «اَلنَّاظِرُ»",
+   "fa": "۶۷) نام مبارک: «اَلنَّاظِرُ»",
+   "ur": "۶۷) نام مبارک: «اَلنَّاظِرُ»"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-22",
+  "img": true,
+  "descs": {
+   "en": "The blessed name \"Al-Nazir\" is applied to one who watches over and attends to deeds and conduct; in the language it means the one who sees and keeps…",
+   "ar": "يُطلق الاسم المبارك «الناظر» على من هو ناظر ومتابع لأعمال العباد وسلوكهم، وهو في اللغة بمعنى الناظر والمراقب. «الناظر» من أسماء الله الحسنى ومن ألقاب…",
+   "fa": "بگو: «عمل کنید! خداوند و فرستاده‌ی او و مؤمنان، اعمال شما را می‌بینند!» نام مبارک «الناظر» بر کسی اطلاق می‌شود که بیننده و رسیدگی‌کننده بر اعمال و…",
+   "ur": "کہہ دیجیے: عمل کرو! پس اللہ تمہارے عمل کو دیکھے گا اور اس کا رسول اور مومنین بھی، اور تم عنقریب غیب اور شہادت کے جاننے والے کی طرف لوٹائے جاؤ گے، پھر…"
+  }
+ },
+ "baqiyyatullah-is-best-for-you/6": {
+  "slug": "baqiyyatullah-is-best-for-you/6",
+  "series": "baqiyyatullah-is-best-for-you",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "(68) The Blessed Name: “Al-Murābit” (الْمُرَابِط)",
+   "ar": "(۶۸) الاسم المبارك: «الْمُرَابِط»",
+   "fa": "(۶۸) نام مبارک : «المُرابِط»",
+   "ur": "(۶۸) مبارک نام: «الْمُرَابِط»"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-10-17",
+  "img": true,
+  "descs": {
+   "en": "“O you who believe! Be patient, persevere against your enemies, remain steadfast at your frontiers, and be mindful of Allah, so that you may attain…",
+   "ar": "✍️ الْمُرَابِط هو حارس الثغور والمدافع عن الإيمان والناشر له. ومن ألقاب مولانا صاحب العصر والزمان، بقية الله الأعظم (أرواحنا فداه)، لقب…",
+   "fa": "اى كسانى ‌كه ايمان آورده‌ايد!استقامت كنيد؛ و در برابر دشمنان، پايدار باشيد و از مرزهاى خود، مراقبت‌ كنيد و از خدا بپرهيزيد، شايد رستگار شويد! (سوره…",
+   "ur": "اے ایمان والو! صبر کرو، ثابت قدم رہو، دشمنوں کے مقابلے میں استقامت اختیار کرو، اپنی سرحدوں کی حفاظت کرو اور اللہ سے ڈرتے رہو، تاکہ تم کامیاب ہو جاؤ!…"
+  }
+ },
+ "baqiyyatullah-is-best-for-you/7": {
+  "slug": "baqiyyatullah-is-best-for-you/7",
+  "series": "baqiyyatullah-is-best-for-you",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "(69) The Blessed Name: \"Al-Muḍiʾ\"",
+   "ar": "(٦٩) الاسم المبارك: «المُضِيء»",
+   "fa": "(۶۹) نام مبارک : «المُضیء»",
+   "ur": "(۶۹) مبارک نام: «المُضیء»"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-28",
+  "img": true,
+  "descs": {
+   "en": "Allah is the Light of the heavens and the earth. The example of His Light is like a niche containing a lamp; the lamp is within a glass, and the…",
+   "ar": "(سورة النور، الآية ٣٥) (سورة القصص، الآية ٧١) (سورة الأنبياء، الآية ٤٨) ✍️ إنَّ الاسم المبارك «المُضِيء» يعني المُنيرَ ومَنْ يَبْعَثُ النُّورَ…",
+   "fa": "خدا نور آسمان‌ها و زمین است؛ وصف نورش مانند چراغدانی است كه در آن چراغ پر فروغی است، و آن چراغ در میان قندیل بلورینی است، كه آن قندیل بلورین گویی…",
+   "ur": "اللہ آسمانوں اور زمین کا نور ہے۔ اس کے نور کی مثال ایسی ہے جیسے ایک طاق ہو جس میں چراغ رکھا ہو، چراغ ایک شیشے کے اندر ہو، اور وہ شیشہ گویا چمکتا ہوا…"
+  }
+ },
+ "baqiyyatullah-is-best-for-you": {
+  "slug": "baqiyyatullah-is-best-for-you",
+  "kind": "series",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Baqiyyatullah Is Best for You: The Names and Titles of Imam al-Mahdi (ajtf)",
+   "ar": "بقيّة الله خير لكم: أسماء بقيّة الله (عج) وألقابه",
+   "fa": "بقیة الله خیر لکم: اسامی و القاب حضرت بقیة الله (عج)",
+   "ur": "بقیۃ اللہ تمہارے لیے بہتر ہے: حضرت بقیۃ اللہ (عج) کے اسماء و القاب"
+  },
+  "tags": [],
+  "tags_l": {},
+  "published": "2026-11-28",
+  "img": true,
+  "descs": {
+   "en": "Verses of the Qur’an read, through the narrations, as names and titles of Imam al-Mahdi (ajtf), one verse at a time.",
+   "ar": "آيات من القرآن الكريم تُقرأ، في ضوء الروايات، أسماءً وألقابًا للإمام المهدي (عج)، آيةً آية.",
+   "fa": "آیاتی از قرآن کریم که در پرتو روایات، از اسامی و القاب امام مهدی (عج) سخن می‌گویند؛ آیه به آیه.",
+   "ur": "قرآنِ کریم کی آیات جو روایات کی روشنی میں امام مہدی (عج) کے اسماء و القاب بیان کرتی ہیں، ایک ایک آیت۔"
+  }
+ },
+ "lady-khadijah-in-the-fatimiyya-days/1": {
+  "slug": "lady-khadijah-in-the-fatimiyya-days/1",
+  "series": "lady-khadijah-in-the-fatimiyya-days",
+  "month": 5,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "The Claimant for the Blood of Hadrat Muhsin (peace be upon Him) Before the Presence of the One God",
+   "ar": "المطالِبة بدم المحسن عليه السلام بين يدي الحضرة الأحدية",
+   "fa": "دادخواهِ خون حضرت محسن علیه السلام در پیشگاه حضرت احدیت",
+   "ur": "بارگاہِ احدیت میں حضرت محسن علیہ السلام کے خون کی دادخواہ"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-10",
+  "img": true,
+  "descs": {
+   "en": "And when the [child] buried alive is asked: for what sin was [that child] killed? The blessed Surah al-Takwir, 81:8-9 Imam al-Sadiq (peace be upon…",
+   "ar": "سورة التكوير المباركة، الآيتان 8 و 9 فسّر الإمام الصادق (عليه السلام) هذه الآية الشريفة، فبيّن أن المعنى الحقيقي لـ«مَوْءُودَة» هو المحسن بن علي…",
+   "fa": "و آنگاه که از [فرزندِ] زنده به گور شده پرسیده شود: به کدامین گناه کشته شد؟ سوره مبارکه تکویر، آیات شریفه ۸ و ۹ حضرت امام صادق (ع) در تفسیر این آیه…",
+   "ur": "اور جب زندہ دفن کیے گئے [بچے] سے پوچھا جائے گا: کس گناہ کے بدلے قتل کیا گیا؟ سورۂ مبارکہ التکویر، آیات 8 و 9 حضرت امام صادق (علیہ السلام) نے اس آیتِ…"
+  }
+ },
+ "lady-khadijah-in-the-fatimiyya-days/2": {
+  "slug": "lady-khadijah-in-the-fatimiyya-days/2",
+  "series": "lady-khadijah-in-the-fatimiyya-days",
+  "month": 5,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "The restlessness of Lady Fatima after the passing of Lady Khadijah, and God's consolation to Her (peace be upon Them)",
+   "ar": "اضطراب السيدة فاطمة الزهراء عليها السلام بعد رحيل السيدة خديجة عليها السلام ومواساة الله لها",
+   "fa": "بی‌تابی حضرت فاطمه زهرا سلام الله علیها پس از رحلت حضرت خدیجه سلام الله علیها و دلداری خداوند به ایشان",
+   "ur": "حضرت خدیجہ سلام اللہ علیہا کی رحلت کے بعد حضرت فاطمہ زہرا سلام اللہ علیہا کی بے قراری اور خدا کی تسلی"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-16",
+  "img": true,
+  "descs": {
+   "en": "Imam al-Sadiq (peace be upon Him) said: when Lady Khadijah (peace be upon Her) passed away: جعلت فاطمه تلوذ برسول الله و تدور حوله، و یقول یا ابه!…",
+   "ar": "قال الإمام الصادق عليه السلام: لمّا رحلت السيدة خديجة عليها السلام: جعلت فاطمه تلوذ برسول الله و تدور حوله، و یقول یا ابه! این أمی؟ لجأت السيدة فاطمة…",
+   "fa": "امام صادق علیه السلام فرمود: هنگامی که حضرت خدیجه سلام الله علیها رحلت کرد: جعلت فاطمه تلوذ برسول الله و تدور حوله، و یقول یا ابه! این أمی؟ حضرت زهرا…",
+   "ur": "امام صادق علیہ السلام نے فرمایا: جب حضرت خدیجہ سلام اللہ علیہا کی رحلت ہوئی: جعلت فاطمه تلوذ برسول الله و تدور حوله، و یقول یا ابه! این أمی؟ حضرت…"
+  }
+ },
+ "lady-khadijah-in-the-fatimiyya-days/3": {
+  "slug": "lady-khadijah-in-the-fatimiyya-days/3",
+  "series": "lady-khadijah-in-the-fatimiyya-days",
+  "month": 5,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Rawda of the Mother of the Believers, Lady Khadijah al-Kubra (peace be upon Her), for Lady Fatima Zahra (peace be upon Her)",
+   "ar": "رثاء السيدة أم المؤمنين خديجة الكبرى سلام الله عليها للسيدة فاطمة الزهراء سلام الله عليها",
+   "fa": "روضه‌خوانی حضرت ام‌المؤمنین خدیجه کبری سلام الله علیها برای حضرت فاطمه زهرا سلام الله علیها",
+   "ur": "حضرت ام المومنین خدیجہ کبریٰ سلام اللہ علیہا کی روضہ خوانی، حضرت فاطمہ زہرا سلام اللہ علیہا کے لیے"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-11-23",
+  "img": true,
+  "descs": {
+   "en": "When the illness of Lady Khadijah (peace be upon Her) grew severe, She said: \"O Messenger of Allah! I have several wills.\" First, I have fallen short…",
+   "ar": "لمّا اشتدّ مرض السيدة خديجة سلام الله عليها قالت: يا رسول الله، لي عدّة وصايا: أولًا: إنّي مقصّرة في حقّك، فاعفُ عنّي يا رسول الله. قال رسول الله صلى…",
+   "fa": "چون بیماری حضرت خدیجه سلام الله علیها شدت یافت، فرمود: یا رسول الله! چند وصیت دارم: اول اینکه من در حق شما کوتاهی کردم، پس مرا عفو نما؛ ای رسول خدا…",
+   "ur": "جب حضرت خدیجہ سلام اللہ علیہا کی بیماری شدت اختیار کر گئی تو آپ نے فرمایا: یا رسول اللہ! میری چند وصیتیں ہیں: پہلی بات یہ کہ میں آپ کے حق میں کوتاہی…"
+  }
+ },
+ "lady-khadijah-in-the-fatimiyya-days": {
+  "slug": "lady-khadijah-in-the-fatimiyya-days",
+  "kind": "series",
+  "month": 5,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Lady Khadijah (p) in the Days of Fatimiyya",
+   "ar": "السيدة خديجة (ع) في الأيام الفاطمية",
+   "fa": "حضرت خدیجه (س) در ایام فاطمیه",
+   "ur": "ایامِ فاطمیہ میں حضرت خدیجہ (س)"
+  },
+  "tags": [],
+  "tags_l": {},
+  "published": "2026-11-23",
+  "img": true,
+  "descs": {
+   "en": "Lady Khadijah al-Kubra (p) and her daughter Lady Fatimah al-Zahra (p): narrations read in the days of Fatimiyya.",
+   "ar": "السيدة خديجة الكبرى (ع) وابنتها السيدة فاطمة الزهراء (ع): روايات تُقرأ في الأيام الفاطمية.",
+   "fa": "حضرت خدیجه کبری (س) و دخترشان حضرت فاطمه زهرا (س): روایاتی برای ایام فاطمیه.",
+   "ur": "حضرت خدیجہ کبریٰ (س) اور ان کی بیٹی حضرت فاطمہ زہرا (س): ایامِ فاطمیہ میں پڑھی جانے والی روایات۔"
   }
  }
 }

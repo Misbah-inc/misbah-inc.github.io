@@ -48,3 +48,7 @@ it easy to find which image belongs where as the library grows.
 | lady-khadijah-poems-poster.jpg | 1200 × 1200 | user-supplied poster | Poems series; source for feat-khadijah-poems-v5.jpg and the poems covers |
 | lady-khadijah-biography-poster.jpg | 1000 × 1250 | user-supplied poster | Biography series; source for feat-khadijah-biography-v5.jpg and the biography covers |
 | occasions-of-jumada-al-ula-{en,ar,fa,ur}.jpg, og-, thumb-, -mobile.jpg | 1600×900 / 1200×630 / 480×252 / 1000×1000 | user-supplied (wide + square) | Jumada al-Ula occasions article |
+| kawthar-part-{8,9}.jpg (+ articles/al-kawthar-part-{8,9}-{lang}, og-, thumb-) | 450 × 800 (enlarged to 720 × 1280) | the English channel's picture for the part (en #24024, #24075) | Kawthar Parts 8–9, all languages |
+| mother-of-the-pure-imams-in-the-quran.jpg | 640 × 800 | the English channel's series picture (en #23855) | "The Mother of the Pure Imams in the Qur'an": source of articles/*-cover-{lang} |
+| peace-be-upon-baqiyyatullah.jpg | 800 × 800 | the English channel's series picture (en #23678) | "Peace Be upon Baqiyyatullah": source of articles/*-cover-{lang} |
+| articles/{seerah-fatimi,she-was-a-light-named-fatimah,fatimi-supplications,baqiyyatullah-is-best-for-you,lady-khadijah-in-the-fatimiyya-days}-cover-{lang}.jpg, og-, thumb- | 1200 × 630 / 480 × 270 | og-default.jpg on a blurred fill, until each series has a picture of its own | those series (build_tg_series.py) |

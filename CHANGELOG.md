@@ -1,7 +1,20 @@
 # Changelog
 
 All notable changes to the Misbah Inc. website are recorded here.
-Format: `## 2026-11-06
+Format: `## 2026-11-30
+
+- Caught up with the Telegram channels (posts of 6–30 Nov, all four languages). The channel scans in `tools/wix_import/work/tg/` were re-made from 20 Aug.
+  - Biography of Lady Khadijah: Parts 9–12 (Chapter Two, Part 3; Chapter Three). From Part 9 the posts open with ⭐️ instead of 🌸, and Chapter Three has no "Part N" line, so its parts are named by their 📖 line (`build_khadijah.py`).
+  - Ziyarat of Umm al-Muminin: Parts 7–8.
+  - Kawthar of the Qur'an: Parts 8–9 in all four languages, Part 7 in Arabic and Urdu. "References" now counts as a sources heading, which also drops a stray "References:" line from the English Parts 6–7.
+  - Sermon of Muttaqin: Parts 5–6 in Farsi, Arabic and Urdu, and Part 4 in Arabic and Urdu (posted 27 Oct, missed then). The Arabic and Urdu Part 4 say "third characteristic", as the Farsi one does; kept as written.
+  - Behind That Door…: Parts 6–7.
+  - Seven new series (`build_tg_series.py`): Seerah Fatimi (8), The Mother of the Pure Imams in the Qur'an (7), She Was a Light, and So She Was Named Fatimah (8), Fatimi Supplications (7), Peace Be upon Baqiyyatullah (Chapter 1, Parts 1–9; no Arabic Part 1 was posted), Baqiyyatullah Is Best for You (Blessed Names 63–69; names 1–62 and the short video posts are not included), and Lady Khadijah in the Days of Fatimiyya (3 posts; the 30 Nov post says "to be continued" and waits). Series names, descriptions and the What's new sentences are my wording (unreviewed). Five of the series use the site's default card until they have pictures.
+  - Not built, by choice: Dua Sanami Quraysh, the occasion posts (Jumada al-Thani, Umm al-Banin, Ayatollah Vahid Khorasani), "Peace be upon al-Mahdi" (5 parts).
+- The month / tag / type filter pages are back in `sitemap.xml`; the 6 Nov update had dropped them (`build_sitemap.py` was run without `build_taxo.py` after it).
+- What's new line, feed and sitemap updated.
+
+## 2026-11-06
 
 - Caught up with the Telegram channels (posts of 29 Oct – 6 Nov, all four languages):
   - Poems of Lady Khadijah: Poems 9, 10, 12 and 13 (`/9`, `/10`, `/12`, `/13`). The channels never posted a Poem 11; `/11` is left free so the URLs keep the poem numbers.

@@ -62,6 +62,8 @@ ITEMS = {
  'al-kawthar/part-6': (0, 'series', ['lady-fatimah-zahra', 'quran']),
  'al-kawthar/part-7': (0, 'series', ['lady-fatimah-zahra', 'quran']),
  'al-kawthar/part-5': (0, 'series', ['lady-fatimah-zahra', 'quran']),
+ 'al-kawthar/part-8': (0, 'series', ['lady-fatimah-zahra', 'quran']),
+ 'al-kawthar/part-9': (0, 'series', ['lady-fatimah-zahra', 'quran']),
  'morning-and-evening-mourning': (1, 'series', ['imam-hussain', 'imam-mahdi', 'mourning']),            # (guess) Muharram: the series is built on Ziarat al-Nahiya
  'virtues-of-ziarat-lady-masoumah': (4, 'article', ['lady-masoumah', 'imam-ridha', 'ziyarat']),
  'hadrat-abdul-azim-hasani': (4, 'announcement', ['sayyid-abdul-azim', 'ziyarat']),
@@ -171,3 +173,15 @@ def tag_list(slug, lang):
     out = [('month', mo, month_name(lang, mo), f'month/{month_path(mo)}/'), ('type', ty, TYPES[ty][lang], f'type/{ty}/')]
     out += [('tag', t, TAGS[t][lang], f'tag/{t}/') for t in tags]
     return out
+
+# Telegram series of Oct-Nov 2026 (build_tg_series.py): four on Lady Fatimah, two on Imam al-Mahdi. The Fatimiyya one is filed under Jumada al-Ula.
+for _s, _m, _t, _k in (('mother-of-the-pure-imams-in-the-quran', 5, ['lady-fatimah-zahra', 'quran', 'mourning'], 7),
+                       ('seerah-fatimi', 0, ['lady-fatimah-zahra'], 8),
+                       ('she-was-a-light-named-fatimah', 0, ['lady-fatimah-zahra', 'mourning'], 8),
+                       ('fatimi-supplications', 0, ['lady-fatimah-zahra'], 7),
+                       ('peace-be-upon-baqiyyatullah', 0, ['imam-mahdi', 'ziyarat'], 9),
+                       ('baqiyyatullah-is-best-for-you', 0, ['imam-mahdi', 'quran'], 7)):
+    ITEMS[_s] = (_m, 'series', _t)
+    for _n in range(1, _k + 21): ITEMS[f'{_s}/{_n}'] = ITEMS[_s]
+ITEMS['lady-khadijah-in-the-fatimiyya-days'] = (5, 'series', ['lady-khadijah', 'lady-fatimah-zahra', 'mourning'])
+for _n in range(1, 21): ITEMS[f'lady-khadijah-in-the-fatimiyya-days/{_n}'] = ITEMS['lady-khadijah-in-the-fatimiyya-days']
