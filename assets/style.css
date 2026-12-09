@@ -2340,3 +2340,28 @@ a.wn-text:hover, a.wn-text:focus-visible { text-decoration: underline; }
 
 /* translation under an Arabic quotation box (Behind That Door…) */
 .bio-ch .art-quote-tr { margin: -0.4rem 0 1.4rem; padding-inline-start: 1rem; border-inline-start: 2px solid var(--gold, #c9a227); color: var(--text-muted, inherit); font-style: normal; }
+
+/* Biography of Lady Khadijah (bio_layout.py): the parts grouped by chapter, and a chapter strip with a jump menu on each part */
+.bio-toc ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.5rem 0 0.5rem; padding: 0; }
+.bio-toc a { display: inline-block; padding: 0.3rem 0.95rem; border-radius: 999px; border: 1px solid rgba(201,164,107,0.45); background: rgba(255,255,255,0.7); color: #7a5b22; font-size: 0.9rem; text-decoration: none; }
+.bio-toc a:hover { background: rgba(201,164,107,0.18); }
+[dir="rtl"] .bio-toc a { font-family: 'Amiri', serif; font-size: 1.02rem; }
+.bio-chapter { margin: 2.2rem 0 0; scroll-margin-top: calc(var(--nav-h) + 16px); }
+.bio-chapter-title { font-size: 1.25rem; color: #1a3d1b; padding: 0.55rem 1rem; border-radius: 12px; background: rgba(201,164,107,0.16); border-inline-start: 4px solid var(--gold); }
+[dir="rtl"] .bio-chapter-title { font-family: 'Amiri', serif; font-size: 1.45rem; }
+.bio-chapter .kw-parts { margin-top: 1rem; }
+.kw-part-body h3 { font-size: 1.05rem; line-height: 1.4; color: #1a1a1a; }
+[dir="rtl"] .kw-part-body h3 { font-family: 'Amiri', serif; font-size: 1.3rem; }
+.bio-chapnav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 1rem; margin: 0.6rem 0 1.2rem; padding: 0.6rem 0.9rem; border-radius: 12px; background: rgba(201,164,107,0.14); border: 1px solid rgba(201,164,107,0.35); }
+.bio-chapnav-where { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.6rem; }
+.bio-chapnav-where b { color: #1a3d1b; }
+.bio-chapnav-where span { color: #7a5b22; font-size: 0.9rem; }
+[dir="rtl"] .bio-chapnav-where { font-family: 'Amiri', serif; font-size: 1.08rem; }
+.bio-jump { font: inherit; font-size: 0.92rem; max-width: 100%; padding: 0.3rem 0.5rem; border-radius: 8px; border: 1px solid rgba(26,61,27,0.25); background: #fff; color: #1a1a1a; }
+html:not([data-theme="light"]) body .bio-toc a { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.22); color: #e0c58a; }
+html:not([data-theme="light"]) body .bio-chapter-title { color: #e9e0c4; background: rgba(255,255,255,0.07); }
+html:not([data-theme="light"]) body .bio-chapnav { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.18); }
+html:not([data-theme="light"]) body .bio-chapnav-where b { color: #e9e0c4; }
+html:not([data-theme="light"]) body .bio-chapnav-where span { color: #e0c58a; }
+html:not([data-theme="light"]) body .bio-jump { background: #1d2a1e; color: #e9e0c4; border-color: rgba(255,255,255,0.22); }
+html:not([data-theme="light"]) body .kw-part-body h3 { color: #f3ead2; }

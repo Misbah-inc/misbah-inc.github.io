@@ -250,4 +250,8 @@ def fix_cover(path, ser, lang, series_page=False, nparts=0):
 
 
 if __name__ == '__main__':
-    build(set(sys.argv[1:]) or None)
+    only = set(sys.argv[1:]) or None
+    build(only)
+    if not only or 'lady-khadijah-biography' in only:            # chapters, sections and each part's own picture: bio_layout.py
+        import bio_layout
+        bio_layout.run(len(POSTS['lady-khadijah-biography']['en']))
