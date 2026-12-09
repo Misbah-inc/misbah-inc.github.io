@@ -48,7 +48,7 @@ SER = {
           'ur': 'حضرت فاطمہ زہرا (س) کے مقام پر مختصر تحریریں: ان کے نام، قرآن میں ان کا مقام اور ولایت سے ان کا تعلق۔'},
     parts=[{'en': 23655, 'fa': 22872, 'ar': 414, 'ur': 448}, {'en': 23715, 'fa': 22924, 'ar': 461, 'ur': 500}, {'en': 23777, 'fa': 22984, 'ar': 518, 'ur': 558},
            {'en': 23862, 'fa': 23067, 'ar': 599, 'ur': 643}, {'en': 23927, 'fa': 23120, 'ar': 652, 'ur': 694}, {'en': 23994, 'fa': 23183, 'ar': 714, 'ur': 761},
-           {'en': 24053, 'fa': 23240, 'ar': 769, 'ur': 818}, {'en': 24141, 'fa': 23328, 'ar': 858, 'ur': 907}]),
+           {'en': 24053, 'fa': 23240, 'ar': 769, 'ur': 818}, {'en': 24141, 'fa': 23328, 'ar': 858, 'ur': 907}, {'en': 24181, 'fa': 23363, 'ar': 893, 'ur': 944}]),
  'she-was-a-light-named-fatimah': dict(
     pic=None, head='last',
     name={'en': 'She Was a Light, and So She Was Named Fatimah', 'ar': 'كانت نورًا فسُمّيت فاطمة', 'fa': 'نوری بود، پس فاطمه نامیده شد', 'ur': 'وہ نور تھیں، سو فاطمہ کہلائیں'},
@@ -78,7 +78,7 @@ SER = {
           'ur': 'سلام «السلام علیک یا بقیۃ اللہ» پر ہفتہ وار سلسلہ، اور یہ کہ یہ امام مہدی (عج) کے بارے میں ہمیں کیا سکھاتا ہے۔'},
     parts=[{'en': 23679, 'fa': 22892, 'ur': 467}, {'en': 23730, 'fa': 22938, 'ar': 475, 'ur': 515}, {'en': 23804, 'fa': 23010, 'ar': 543, 'ur': 587},
            {'en': 23886, 'fa': 23089, 'ar': 621, 'ur': 665}, {'en': 23887, 'fa': 23090, 'ar': 622, 'ur': 666}, {'en': 23950, 'fa': 23140, 'ar': 672, 'ur': 717},
-           {'en': 24010, 'fa': 23199, 'ar': 729, 'ur': 777}, {'en': 24069, 'fa': 23256, 'ar': 785, 'ur': 834}, {'en': 24070, 'fa': 23257, 'ar': 786, 'ur': 835}]),
+           {'en': 24010, 'fa': 23199, 'ar': 729, 'ur': 777}, {'en': 24069, 'fa': 23256, 'ar': 785, 'ur': 834}, {'en': 24070, 'fa': 23257, 'ar': 786, 'ur': 835}, {'en': 24190, 'fa': 23370, 'ar': 900, 'ur': 952}]),
  'baqiyyatullah-is-best-for-you': dict(
     pic='images/tg-series/baqiyyatullah-is-best-for-you-4.jpg', head='none',
     name={'en': 'Baqiyyatullah Is Best for You: The Names and Titles of Imam al-Mahdi (ajtf)', 'ar': 'بقيّة الله خير لكم: أسماء بقيّة الله (عج) وألقابه',
@@ -99,6 +99,14 @@ SER = {
           'ur': 'حضرت خدیجہ کبریٰ (س) اور ان کی بیٹی حضرت فاطمہ زہرا (س): ایامِ فاطمیہ میں پڑھی جانے والی روایات۔'},
     parts=[{'en': (24001, 24002), 'fa': (23190, 23191), 'ar': 721, 'ur': (768, 769)}, {'en': 24063, 'fa': 23250, 'ar': 779, 'ur': 828},
            {'en': 24102, 'fa': 23289, 'ar': 819, 'ur': 867}]),     # 30 Nov ("the luminous manifestation…") says "to be continued": next time
+    'sermon-of-mufakharah': dict(
+    pic='images/tg-series/sermon-of-mufakharah-1.jpg', head='bar',
+    name={'en': 'The Sermon of Mufakharah', 'ar': 'خطبة المفاخرة', 'fa': 'خطبه مفاخره', 'ur': 'خطبۂ مفاخرہ'},
+    desc={'en': 'The Mufakharah between Imam Ali (p) and Lady Fatimah al-Zahra (p), each naming their virtues with «أَنَا», phrase by phrase.',
+          'ar': 'المفاخرة بين الإمام علي (ع) والسيدة فاطمة الزهراء (ع)، يذكر كلٌّ منهما فضائله بضمير «أَنَا»، فقرةً فقرة.',
+          'fa': 'مفاخره‌ی امیرالمؤمنین (ع) و حضرت فاطمه زهرا (س) که هر یک فضائل خود را با «أَنَا» بیان می‌کنند؛ فراز به فراز.',
+          'ur': 'امیرالمؤمنین (ع) اور حضرت فاطمہ زہرا (س) کا مفاخرہ، جس میں دونوں «أَنَا» کہہ کر اپنے فضائل بیان کرتے ہیں؛ فقرہ بہ فقرہ۔'},
+    parts=[{'en': 24164, 'fa': 23348, 'ar': 879, 'ur': 936}]),
 }
 SCAN = {l: {p['n']: p for p in json.load(open(HERE + f'work/tg/scan-{l}.json', encoding='utf-8'))} for l in LANGS4}
 DIV = re.compile(r'^[\s✦━┈🥀🍂▫️▪️◾️➖─\-–—_•·❁﷽🌙🕋⭐️⚜️اﷺ]*$')
@@ -121,14 +129,16 @@ def parse(text, how):
     lines = [l for l in lines if not l.startswith('#') and '@misbah' not in l and not JUNK.match(l)]
     i = 0
     while i < len(lines) and (not lines[i] or DIV.match(lines[i])): i += 1
-    head = []
+    head, start = [], i
     if how != 'none':
         while i < len(lines) and lines[i] and not DIV.match(lines[i]): head.append(lines[i]); i += 1
+    if how == 'bar' and not any('|' in h for h in head): head, i = [], start      # "Series | Part 1 | heading"; a post without that line has no header
     clean = lambda s: LEAD.sub('', s).replace('🕯', '').replace('🏵', '').replace('▫️', '').replace('🏴', '').replace('🔖', '').replace('⭐️', '').strip()
     heading = ''
     if head:
         if how == 'last': heading = clean(head[-1])
         elif how.startswith('first'): heading = clean(head[0])
+        elif how == 'bar': heading = clean(next(h for h in head if '|' in h).split('|')[-1])
         elif how.startswith('mark:'): heading = clean(next((h for h in head if how[5:] in h), head[0]))
         tail = next((h for h in head if h.startswith('🔖')), '')          # "🔖 Part N" under the title: a title spread over several posts
         if tail: heading = f'{heading} — {clean(tail)}'

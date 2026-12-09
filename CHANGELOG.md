@@ -1,7 +1,14 @@
 # Changelog
 
 All notable changes to the Misbah Inc. website are recorded here.
-Format: `## 2026-11-30
+Format: `## 2026-12-09
+
+- **No mention of "nonprofit" or the United States anywhere on the site** (owner's request, matching the app). Removed from every page in all four languages: the footer tagline ("A U.S.-based nonprofit uplifting souls…" → "Uplifting souls…") and the "501(c)(3) Nonprofit · EIN on file" line (on the homepages and About pages it also named Benevity; that line is gone too). Homepage and About descriptions, About text ("audiences in the United States and around the world" → "around the world"), and the Organization JSON-LD (`addressCountry: US`, `nonprofitStatus` dropped). `tools/embed/misbah-footer.html` likewise. Kept: the About page's phone number and its Houston / Detroit / San Francisco addresses (contact details, not a statement of status; ask before removing).
+- `announcements.json` back to `[]` (the 4 Dec podcast notice had expired; its Urdu text named US Eastern time).
+- Telegram catch-up, 30 Nov – 9 Dec: Biography of Lady Khadijah Parts 13–19 (English and Urdu split each day's post over two messages; the second one's repeated title block is now skipped), Seerah Fatimi Part 9, Peace Be upon Baqiyyatullah Part 10, Sermon of Muttaqin Part 7 in Farsi / Arabic / Urdu, and a new series, The Sermon of Mufakharah (Part 1; the Arabic post has no title line, so its page is "Part 1"). Not built, by choice: Dua Sanami Quraysh, the Husayniyya post, the podcast notice. "Lady Khadijah in the Days of Fatimiyya" still waits for the continuation of its 30 Nov post.
+- Not built: «سلسله مباحث علم نافع» (Misbah Library/Telegram content files), 20 parts in Farsi: not posted on Telegram yet and parts 1–10 are being rewritten.
+
+## 2026-11-30
 
 - Seerah Fatimi: every part now has the picture the channel posted with it (`images/tg-series/`); the series had been on the default card. Baqiyyatullah Is Best for You: Names 64 and 66 have their own pictures, and Name 66's is the series cover; the other five names were posted without one.
 - Caught up with the Telegram channels (posts of 6–30 Nov, all four languages). The channel scans in `tools/wix_import/work/tg/` were re-made from 20 Aug.

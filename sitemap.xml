@@ -347,6 +347,7 @@
 
 
 
+
   <!-- ── Imported articles + indexes ────────────────────────────── -->
   <url>
     <loc>https://article.misbah-inc.com/articles/</loc>
@@ -355,7 +356,7 @@
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/"/>
     <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/"/>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -366,7 +367,7 @@
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/"/>
     <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/"/>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -377,7 +378,7 @@
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/"/>
     <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/"/>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -388,9 +389,625 @@
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/"/>
     <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/"/>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/peace-be-upon-baqiyyatullah/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/peace-be-upon-baqiyyatullah/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/peace-be-upon-baqiyyatullah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ar/articles/peace-be-upon-baqiyyatullah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/peace-be-upon-baqiyyatullah/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/peace-be-upon-baqiyyatullah/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/peace-be-upon-baqiyyatullah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/fa/articles/peace-be-upon-baqiyyatullah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/peace-be-upon-baqiyyatullah/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/peace-be-upon-baqiyyatullah/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/peace-be-upon-baqiyyatullah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ur/articles/peace-be-upon-baqiyyatullah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/peace-be-upon-baqiyyatullah/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/peace-be-upon-baqiyyatullah/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/peace-be-upon-baqiyyatullah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/10/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ar/articles/peace-be-upon-baqiyyatullah/10/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/fa/articles/peace-be-upon-baqiyyatullah/10/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ur/articles/peace-be-upon-baqiyyatullah/10/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/10/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/articles/lady-khadijah-biography/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/articles/lady-khadijah-biography/19/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/19/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/19/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/19/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/19/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/19/"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/19/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/19/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/19/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/19/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/19/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/19/"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/19/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/19/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/19/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/19/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/19/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/19/"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/19/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/19/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/19/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/19/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/19/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/19/"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/articles/lady-khadijah-biography/18/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/18/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/18/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/18/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/18/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/18/"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/18/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/18/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/18/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/18/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/18/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/18/"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/18/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/18/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/18/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/18/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/18/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/18/"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/18/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/18/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/18/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/18/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/18/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/18/"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/articles/seerah-fatimi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/seerah-fatimi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/seerah-fatimi/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/seerah-fatimi/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/seerah-fatimi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/seerah-fatimi/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ar/articles/seerah-fatimi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/seerah-fatimi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/seerah-fatimi/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/seerah-fatimi/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/seerah-fatimi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/seerah-fatimi/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/fa/articles/seerah-fatimi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/seerah-fatimi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/seerah-fatimi/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/seerah-fatimi/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/seerah-fatimi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/seerah-fatimi/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ur/articles/seerah-fatimi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/seerah-fatimi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/seerah-fatimi/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/seerah-fatimi/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/seerah-fatimi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/seerah-fatimi/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/articles/lady-khadijah-biography/17/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/17/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/17/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/17/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/17/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/17/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/17/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/17/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/17/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/17/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/17/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/17/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/17/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/17/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/17/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/17/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/17/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/17/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/17/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/17/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/17/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/17/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/17/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/17/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/articles/seerah-fatimi/9/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/seerah-fatimi/9/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/seerah-fatimi/9/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/seerah-fatimi/9/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/seerah-fatimi/9/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/seerah-fatimi/9/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ar/articles/seerah-fatimi/9/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/seerah-fatimi/9/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/seerah-fatimi/9/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/seerah-fatimi/9/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/seerah-fatimi/9/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/seerah-fatimi/9/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/fa/articles/seerah-fatimi/9/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/seerah-fatimi/9/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/seerah-fatimi/9/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/seerah-fatimi/9/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/seerah-fatimi/9/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/seerah-fatimi/9/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ur/articles/seerah-fatimi/9/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/seerah-fatimi/9/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/seerah-fatimi/9/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/seerah-fatimi/9/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/seerah-fatimi/9/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/seerah-fatimi/9/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/articles/lady-khadijah-biography/16/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/16/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/16/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/16/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/16/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/16/"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/16/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/16/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/16/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/16/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/16/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/16/"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/16/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/16/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/16/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/16/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/16/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/16/"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/16/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/16/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/16/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/16/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/16/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/16/"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/articles/sermon-of-mufakharah/1/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/sermon-of-mufakharah/1/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/sermon-of-mufakharah/1/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/sermon-of-mufakharah/1/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/sermon-of-mufakharah/1/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/sermon-of-mufakharah/1/"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ar/articles/sermon-of-mufakharah/1/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/sermon-of-mufakharah/1/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/sermon-of-mufakharah/1/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/sermon-of-mufakharah/1/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/sermon-of-mufakharah/1/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/sermon-of-mufakharah/1/"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/fa/articles/sermon-of-mufakharah/1/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/sermon-of-mufakharah/1/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/sermon-of-mufakharah/1/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/sermon-of-mufakharah/1/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/sermon-of-mufakharah/1/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/sermon-of-mufakharah/1/"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ur/articles/sermon-of-mufakharah/1/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/sermon-of-mufakharah/1/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/sermon-of-mufakharah/1/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/sermon-of-mufakharah/1/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/sermon-of-mufakharah/1/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/sermon-of-mufakharah/1/"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/articles/sermon-of-mufakharah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/sermon-of-mufakharah/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/sermon-of-mufakharah/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/sermon-of-mufakharah/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/sermon-of-mufakharah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/sermon-of-mufakharah/"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ar/articles/sermon-of-mufakharah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/sermon-of-mufakharah/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/sermon-of-mufakharah/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/sermon-of-mufakharah/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/sermon-of-mufakharah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/sermon-of-mufakharah/"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/fa/articles/sermon-of-mufakharah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/sermon-of-mufakharah/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/sermon-of-mufakharah/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/sermon-of-mufakharah/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/sermon-of-mufakharah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/sermon-of-mufakharah/"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ur/articles/sermon-of-mufakharah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/sermon-of-mufakharah/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/sermon-of-mufakharah/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/sermon-of-mufakharah/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/sermon-of-mufakharah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/sermon-of-mufakharah/"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/articles/lady-khadijah-biography/15/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/15/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/15/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/15/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/15/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/15/"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/15/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/15/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/15/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/15/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/15/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/15/"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/15/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/15/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/15/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/15/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/15/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/15/"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/15/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/15/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/15/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/15/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/15/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/15/"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/articles/lady-khadijah-biography/14/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/14/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/14/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/14/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/14/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/14/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/14/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/14/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/14/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/14/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/14/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/14/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/14/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/14/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/14/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/14/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/14/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/14/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/14/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/14/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/14/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/14/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/14/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/14/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/articles/lady-khadijah-biography/13/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/13/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/13/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/13/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/13/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/13/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/13/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/13/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/13/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/13/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/13/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/13/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/13/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/13/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/13/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/13/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/13/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/13/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/13/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/13/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/13/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/13/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/13/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/13/"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/seerah-fatimi/8/</loc>
@@ -433,94 +1050,6 @@
     <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/seerah-fatimi/8/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/seerah-fatimi/8/"/>
     <lastmod>2026-11-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://article.misbah-inc.com/articles/seerah-fatimi/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/seerah-fatimi/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/seerah-fatimi/"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/seerah-fatimi/"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/seerah-fatimi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/seerah-fatimi/"/>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://article.misbah-inc.com/ar/articles/seerah-fatimi/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/seerah-fatimi/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/seerah-fatimi/"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/seerah-fatimi/"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/seerah-fatimi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/seerah-fatimi/"/>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://article.misbah-inc.com/fa/articles/seerah-fatimi/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/seerah-fatimi/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/seerah-fatimi/"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/seerah-fatimi/"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/seerah-fatimi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/seerah-fatimi/"/>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://article.misbah-inc.com/ur/articles/seerah-fatimi/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/seerah-fatimi/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/seerah-fatimi/"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/seerah-fatimi/"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/seerah-fatimi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/seerah-fatimi/"/>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://article.misbah-inc.com/articles/lady-khadijah-biography/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/"/>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/"/>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/"/>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/lady-khadijah-biography/"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/lady-khadijah-biography/"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/lady-khadijah-biography/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/lady-khadijah-biography/"/>
-    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1136,50 +1665,6 @@
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/peace-be-upon-baqiyyatullah/9/"/>
     <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/peace-be-upon-baqiyyatullah/9/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/9/"/>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/peace-be-upon-baqiyyatullah/"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/peace-be-upon-baqiyyatullah/"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/peace-be-upon-baqiyyatullah/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/"/>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://article.misbah-inc.com/ar/articles/peace-be-upon-baqiyyatullah/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/peace-be-upon-baqiyyatullah/"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/peace-be-upon-baqiyyatullah/"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/peace-be-upon-baqiyyatullah/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/"/>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://article.misbah-inc.com/fa/articles/peace-be-upon-baqiyyatullah/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/peace-be-upon-baqiyyatullah/"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/peace-be-upon-baqiyyatullah/"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/peace-be-upon-baqiyyatullah/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/"/>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://article.misbah-inc.com/ur/articles/peace-be-upon-baqiyyatullah/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/peace-be-upon-baqiyyatullah/"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/peace-be-upon-baqiyyatullah/"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/peace-be-upon-baqiyyatullah/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/peace-be-upon-baqiyyatullah/"/>
     <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -6087,6 +6572,42 @@
   <url>
     <loc>https://article.misbah-inc.com/articles/khutbat-al-muttaqin/7/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/khutbat-al-muttaqin/7/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/khutbat-al-muttaqin/7/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/khutbat-al-muttaqin/7/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/khutbat-al-muttaqin/7/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/khutbat-al-muttaqin/7/"/>
+    <lastmod>2026-08-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ar/articles/khutbat-al-muttaqin/7/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/khutbat-al-muttaqin/7/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/khutbat-al-muttaqin/7/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/khutbat-al-muttaqin/7/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/khutbat-al-muttaqin/7/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/khutbat-al-muttaqin/7/"/>
+    <lastmod>2026-08-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/fa/articles/khutbat-al-muttaqin/7/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/khutbat-al-muttaqin/7/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/khutbat-al-muttaqin/7/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/khutbat-al-muttaqin/7/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/khutbat-al-muttaqin/7/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/khutbat-al-muttaqin/7/"/>
+    <lastmod>2026-08-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ur/articles/khutbat-al-muttaqin/7/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/khutbat-al-muttaqin/7/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/khutbat-al-muttaqin/7/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/khutbat-al-muttaqin/7/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/khutbat-al-muttaqin/7/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/khutbat-al-muttaqin/7/"/>
     <lastmod>2026-08-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -6954,7 +7475,7 @@
   <!-- ── Filter pages (month / type / tag), only those with 2+ entries ── -->
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/month/any-time/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/any-time/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/month/any-time/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/month/any-time/"/>
@@ -6965,7 +7486,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/month/any-time/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/any-time/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/month/any-time/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/month/any-time/"/>
@@ -6976,7 +7497,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/month/any-time/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/any-time/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/month/any-time/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/month/any-time/"/>
@@ -6987,7 +7508,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/month/any-time/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/any-time/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/month/any-time/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/month/any-time/"/>
@@ -6998,7 +7519,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/month/dhu-al-hijjah/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/dhu-al-hijjah/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/month/dhu-al-hijjah/"/>
     <changefreq>weekly</changefreq>
@@ -7006,7 +7527,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/month/jumada-al-awwal/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/jumada-al-awwal/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/month/jumada-al-awwal/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/month/jumada-al-awwal/"/>
@@ -7017,7 +7538,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/month/jumada-al-awwal/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/jumada-al-awwal/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/month/jumada-al-awwal/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/month/jumada-al-awwal/"/>
@@ -7028,7 +7549,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/month/jumada-al-awwal/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/jumada-al-awwal/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/month/jumada-al-awwal/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/month/jumada-al-awwal/"/>
@@ -7039,7 +7560,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/month/jumada-al-awwal/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/jumada-al-awwal/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/month/jumada-al-awwal/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/month/jumada-al-awwal/"/>
@@ -7050,7 +7571,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/month/muharram/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/muharram/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/month/muharram/"/>
     <changefreq>weekly</changefreq>
@@ -7058,7 +7579,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/month/rabi-al-awwal/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/rabi-al-awwal/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/month/rabi-al-awwal/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/month/rabi-al-awwal/"/>
@@ -7069,7 +7590,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/month/rabi-al-awwal/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/rabi-al-awwal/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/month/rabi-al-awwal/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/month/rabi-al-awwal/"/>
@@ -7080,7 +7601,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/month/rabi-al-awwal/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/rabi-al-awwal/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/month/rabi-al-awwal/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/month/rabi-al-awwal/"/>
@@ -7091,7 +7612,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/month/rabi-al-awwal/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/rabi-al-awwal/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/month/rabi-al-awwal/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/month/rabi-al-awwal/"/>
@@ -7102,7 +7623,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/month/rabi-al-thani/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/rabi-al-thani/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/month/rabi-al-thani/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/month/rabi-al-thani/"/>
@@ -7113,7 +7634,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/month/rabi-al-thani/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/rabi-al-thani/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/month/rabi-al-thani/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/month/rabi-al-thani/"/>
@@ -7124,7 +7645,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/month/rabi-al-thani/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/rabi-al-thani/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/month/rabi-al-thani/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/month/rabi-al-thani/"/>
@@ -7135,7 +7656,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/month/rabi-al-thani/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/rabi-al-thani/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/month/rabi-al-thani/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/month/rabi-al-thani/"/>
@@ -7146,7 +7667,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/month/ramadan/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/ramadan/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/month/ramadan/"/>
     <changefreq>weekly</changefreq>
@@ -7154,7 +7675,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/month/safar/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/month/safar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/month/safar/"/>
     <changefreq>weekly</changefreq>
@@ -7162,7 +7683,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/arbaeen/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/arbaeen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/tag/arbaeen/"/>
     <changefreq>weekly</changefreq>
@@ -7170,7 +7691,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/community-service/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/community-service/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/tag/community-service/"/>
     <changefreq>weekly</changefreq>
@@ -7178,7 +7699,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/ghadir/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/ghadir/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/tag/ghadir/"/>
     <changefreq>weekly</changefreq>
@@ -7186,7 +7707,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/tag/holy-prophet/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/holy-prophet/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/holy-prophet/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/holy-prophet/"/>
@@ -7197,7 +7718,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/holy-prophet/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/holy-prophet/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/holy-prophet/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/holy-prophet/"/>
@@ -7208,7 +7729,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/tag/holy-prophet/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/holy-prophet/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/holy-prophet/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/holy-prophet/"/>
@@ -7219,7 +7740,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/tag/holy-prophet/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/holy-prophet/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/holy-prophet/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/holy-prophet/"/>
@@ -7229,16 +7750,52 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://article.misbah-inc.com/articles/tag/imam-ali/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://article.misbah-inc.com/ar/articles/tag/imam-ali/</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/imam-ali/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/imam-ali/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/imam-ali/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/tag/imam-ali/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/tag/imam-ali/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/articles/tag/imam-ali/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/imam-ali/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/imam-ali/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/imam-ali/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/tag/imam-ali/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/tag/imam-ali/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/fa/articles/tag/imam-ali/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/imam-ali/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/imam-ali/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/imam-ali/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/tag/imam-ali/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/tag/imam-ali/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://article.misbah-inc.com/ur/articles/tag/imam-ali/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/imam-ali/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/imam-ali/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/imam-ali/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://article.misbah-inc.com/ur/articles/tag/imam-ali/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/tag/imam-ali/"/>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/imam-hasan/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/imam-hasan/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/tag/imam-hasan/"/>
     <changefreq>weekly</changefreq>
@@ -7246,7 +7803,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/imam-hussain/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/imam-hussain/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/tag/imam-hussain/"/>
     <changefreq>weekly</changefreq>
@@ -7254,7 +7811,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/tag/imam-mahdi/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/imam-mahdi/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/imam-mahdi/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/imam-mahdi/"/>
@@ -7265,7 +7822,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/imam-mahdi/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/imam-mahdi/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/imam-mahdi/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/imam-mahdi/"/>
@@ -7276,7 +7833,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/tag/imam-mahdi/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/imam-mahdi/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/imam-mahdi/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/imam-mahdi/"/>
@@ -7287,7 +7844,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/tag/imam-mahdi/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/imam-mahdi/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/imam-mahdi/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/imam-mahdi/"/>
@@ -7298,7 +7855,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/imam-ridha/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/imam-ridha/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/tag/imam-ridha/"/>
     <changefreq>weekly</changefreq>
@@ -7306,7 +7863,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/tag/imam-sadiq/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/imam-sadiq/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/imam-sadiq/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/imam-sadiq/"/>
@@ -7317,7 +7874,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/imam-sadiq/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/imam-sadiq/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/imam-sadiq/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/imam-sadiq/"/>
@@ -7328,7 +7885,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/tag/imam-sadiq/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/imam-sadiq/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/imam-sadiq/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/imam-sadiq/"/>
@@ -7339,7 +7896,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/tag/imam-sadiq/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/imam-sadiq/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/imam-sadiq/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/imam-sadiq/"/>
@@ -7350,7 +7907,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/tag/lady-fatimah-zahra/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/lady-fatimah-zahra/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/lady-fatimah-zahra/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/lady-fatimah-zahra/"/>
@@ -7361,7 +7918,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/lady-fatimah-zahra/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/lady-fatimah-zahra/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/lady-fatimah-zahra/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/lady-fatimah-zahra/"/>
@@ -7372,7 +7929,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/tag/lady-fatimah-zahra/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/lady-fatimah-zahra/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/lady-fatimah-zahra/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/lady-fatimah-zahra/"/>
@@ -7383,7 +7940,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/tag/lady-fatimah-zahra/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/lady-fatimah-zahra/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/lady-fatimah-zahra/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/lady-fatimah-zahra/"/>
@@ -7394,7 +7951,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/tag/lady-khadijah/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/lady-khadijah/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/lady-khadijah/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/lady-khadijah/"/>
@@ -7405,7 +7962,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/lady-khadijah/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/lady-khadijah/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/lady-khadijah/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/lady-khadijah/"/>
@@ -7416,7 +7973,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/tag/lady-khadijah/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/lady-khadijah/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/lady-khadijah/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/lady-khadijah/"/>
@@ -7427,7 +7984,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/tag/lady-khadijah/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/lady-khadijah/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/lady-khadijah/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/lady-khadijah/"/>
@@ -7438,7 +7995,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/tag/lady-masoumah/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/lady-masoumah/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/lady-masoumah/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/lady-masoumah/"/>
@@ -7449,7 +8006,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/lady-masoumah/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/lady-masoumah/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/lady-masoumah/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/lady-masoumah/"/>
@@ -7460,7 +8017,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/tag/lady-masoumah/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/lady-masoumah/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/lady-masoumah/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/lady-masoumah/"/>
@@ -7471,7 +8028,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/tag/lady-masoumah/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/lady-masoumah/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/lady-masoumah/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/lady-masoumah/"/>
@@ -7482,7 +8039,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/lady-ruqayyah/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/lady-ruqayyah/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/tag/lady-ruqayyah/"/>
     <changefreq>weekly</changefreq>
@@ -7490,7 +8047,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/tag/lady-zaynab/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/lady-zaynab/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/lady-zaynab/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/lady-zaynab/"/>
@@ -7501,7 +8058,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/lady-zaynab/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/lady-zaynab/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/lady-zaynab/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/lady-zaynab/"/>
@@ -7512,7 +8069,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/tag/lady-zaynab/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/lady-zaynab/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/lady-zaynab/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/lady-zaynab/"/>
@@ -7523,7 +8080,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/tag/lady-zaynab/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/lady-zaynab/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/lady-zaynab/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/lady-zaynab/"/>
@@ -7534,7 +8091,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/tag/mourning/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/mourning/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/mourning/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/mourning/"/>
@@ -7545,7 +8102,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/mourning/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/mourning/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/mourning/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/mourning/"/>
@@ -7556,7 +8113,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/tag/mourning/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/mourning/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/mourning/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/mourning/"/>
@@ -7567,7 +8124,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/tag/mourning/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/mourning/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/mourning/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/mourning/"/>
@@ -7578,7 +8135,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/tag/quran/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/quran/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/quran/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/quran/"/>
@@ -7589,7 +8146,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/quran/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/quran/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/quran/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/quran/"/>
@@ -7600,7 +8157,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/tag/quran/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/quran/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/quran/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/quran/"/>
@@ -7611,7 +8168,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/tag/quran/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/quran/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/quran/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/quran/"/>
@@ -7622,7 +8179,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/tag/sayyid-abdul-azim/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/sayyid-abdul-azim/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/sayyid-abdul-azim/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/sayyid-abdul-azim/"/>
@@ -7633,7 +8190,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/sayyid-abdul-azim/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/sayyid-abdul-azim/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/sayyid-abdul-azim/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/sayyid-abdul-azim/"/>
@@ -7644,7 +8201,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/tag/sayyid-abdul-azim/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/sayyid-abdul-azim/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/sayyid-abdul-azim/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/sayyid-abdul-azim/"/>
@@ -7655,7 +8212,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/tag/sayyid-abdul-azim/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/sayyid-abdul-azim/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/sayyid-abdul-azim/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/sayyid-abdul-azim/"/>
@@ -7666,7 +8223,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/wilayah/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/wilayah/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://article.misbah-inc.com/articles/tag/wilayah/"/>
     <changefreq>weekly</changefreq>
@@ -7674,7 +8231,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/tag/ziyarat/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/ziyarat/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/ziyarat/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/ziyarat/"/>
@@ -7685,7 +8242,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/tag/ziyarat/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/ziyarat/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/ziyarat/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/ziyarat/"/>
@@ -7696,7 +8253,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/tag/ziyarat/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/ziyarat/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/ziyarat/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/ziyarat/"/>
@@ -7707,7 +8264,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/tag/ziyarat/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/tag/ziyarat/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/tag/ziyarat/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/tag/ziyarat/"/>
@@ -7718,7 +8275,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/type/announcement/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/type/announcement/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/type/announcement/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/type/announcement/"/>
@@ -7729,7 +8286,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/type/announcement/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/type/announcement/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/type/announcement/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/type/announcement/"/>
@@ -7740,7 +8297,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/type/announcement/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/type/announcement/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/type/announcement/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/type/announcement/"/>
@@ -7751,7 +8308,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/type/announcement/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/type/announcement/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/type/announcement/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/type/announcement/"/>
@@ -7762,7 +8319,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/type/article/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/type/article/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/type/article/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/type/article/"/>
@@ -7773,7 +8330,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/type/article/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/type/article/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/type/article/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/type/article/"/>
@@ -7784,7 +8341,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/type/article/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/type/article/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/type/article/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/type/article/"/>
@@ -7795,7 +8352,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/type/article/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/type/article/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/type/article/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/type/article/"/>
@@ -7806,7 +8363,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ar/articles/type/series/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/type/series/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/type/series/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/type/series/"/>
@@ -7817,7 +8374,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/articles/type/series/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/type/series/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/type/series/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/type/series/"/>
@@ -7828,7 +8385,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/fa/articles/type/series/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/type/series/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/type/series/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/type/series/"/>
@@ -7839,7 +8396,7 @@
   </url>
   <url>
     <loc>https://article.misbah-inc.com/ur/articles/type/series/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://article.misbah-inc.com/articles/type/series/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://article.misbah-inc.com/ar/articles/type/series/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://article.misbah-inc.com/fa/articles/type/series/"/>

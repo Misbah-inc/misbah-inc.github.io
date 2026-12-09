@@ -185,3 +185,5 @@ for _s, _m, _t, _k in (('mother-of-the-pure-imams-in-the-quran', 5, ['lady-fatim
     for _n in range(1, _k + 21): ITEMS[f'{_s}/{_n}'] = ITEMS[_s]
 ITEMS['lady-khadijah-in-the-fatimiyya-days'] = (5, 'series', ['lady-khadijah', 'lady-fatimah-zahra', 'mourning'])
 for _n in range(1, 21): ITEMS[f'lady-khadijah-in-the-fatimiyya-days/{_n}'] = ITEMS['lady-khadijah-in-the-fatimiyya-days']
+ITEMS['sermon-of-mufakharah'] = (0, 'series', ['lady-fatimah-zahra', 'imam-ali', 'lady-khadijah'])
+for _n in range(1, 31): ITEMS[f'sermon-of-mufakharah/{_n}'] = ITEMS['sermon-of-mufakharah']

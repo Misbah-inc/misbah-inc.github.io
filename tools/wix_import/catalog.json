@@ -1369,10 +1369,16 @@
   "series": "khutbat-al-muttaqin",
   "month": 3,
   "langs": [
-   "en"
+   "en",
+   "ar",
+   "fa",
+   "ur"
   ],
   "titles": {
-   "en": "Sermon of Muttaqin, Part 7 — They long to see their beloved"
+   "en": "Sermon of Muttaqin, Part 7 — They long to see their beloved",
+   "ar": "خطبة المتقين، القسم ٧ — أهل التقوى مشتاقون إلى لقاء ربّهم",
+   "fa": "خطبه متقین، بخش ۷ — اهل تقوا مشتاق به لقاء پروردگار هستند",
+   "ur": "خطبۂ متقین، حصہ ۷ — اہلِ تقویٰ اپنے پروردگار کی ملاقات کے مشتاق ہیں"
   },
   "tags": [
    "Imam Ali (p)"
@@ -1380,12 +1386,24 @@
   "tags_l": {
    "en": [
     "Imam Ali (p)"
+   ],
+   "ar": [
+    "Imam Ali (p)"
+   ],
+   "fa": [
+    "Imam Ali (p)"
+   ],
+   "ur": [
+    "Imam Ali (p)"
    ]
   },
   "published": "2026-08-19",
   "img": true,
   "descs": {
-   "en": "Part 7 of the Sermon of Muttaqin: the God-conscious long to meet their Lord, and the story of Ali ibn Mahziyar's longing to meet Imam al-Mahdi (ajtf)."
+   "en": "Part 7 of the Sermon of Muttaqin: the God-conscious long to meet their Lord, and the story of Ali ibn Mahziyar's longing to meet Imam al-Mahdi (ajtf).",
+   "ar": "القسم ٧ من خطبة المتقين: المتقون مشتاقون إلى لقاء ربّهم، وقصة شوق علي بن مهزيار إلى لقاء الإمام المهدي (عج).",
+   "fa": "بخش ۷ خطبه متقین: اهل تقوا مشتاق لقای پروردگارند؛ و داستان اشتیاق علی بن مهزیار به دیدار حضرت مهدی (عج).",
+   "ur": "حصہ ۷ خطبۂ متقین: اہلِ تقویٰ اپنے رب کی ملاقات کے مشتاق ہیں؛ اور امام مہدی (عج) سے ملاقات کے لیے علی بن مہزیار کا شوق۔"
   }
  },
  "khutbat-al-muttaqin/8": {
@@ -2804,7 +2822,7 @@
   },
   "tags": [],
   "tags_l": {},
-  "published": "2026-11-28",
+  "published": "2026-12-08",
   "img": true,
   "descs": {
    "en": "The life of Lady Khadijah al-Kubra (p), chapter by chapter: her lineage, her family, her marriage to the Prophet (p) and her station.",
@@ -4937,7 +4955,7 @@
   },
   "tags": [],
   "tags_l": {},
-  "published": "2026-11-29",
+  "published": "2026-12-06",
   "img": true,
   "descs": {
    "en": "Short readings on the station of Lady Fatimah al-Zahra (p): her names, her place in the Qur’an and her relation to the Wilayah.",
@@ -5782,7 +5800,7 @@
   },
   "tags": [],
   "tags_l": {},
-  "published": "2026-11-18",
+  "published": "2026-12-09",
   "img": true,
   "descs": {
    "en": "A weekly series on the greeting «Peace be upon you, O Baqiyyatullah» and what it teaches about Imam al-Mahdi (ajtf).",
@@ -6163,6 +6181,353 @@
    "ar": "السيدة خديجة الكبرى (ع) وابنتها السيدة فاطمة الزهراء (ع): روايات تُقرأ في الأيام الفاطمية.",
    "fa": "حضرت خدیجه کبری (س) و دخترشان حضرت فاطمه زهرا (س): روایاتی برای ایام فاطمیه.",
    "ur": "حضرت خدیجہ کبریٰ (س) اور ان کی بیٹی حضرت فاطمہ زہرا (س): ایامِ فاطمیہ میں پڑھی جانے والی روایات۔"
+  }
+ },
+ "lady-khadijah-biography/13": {
+  "slug": "lady-khadijah-biography/13",
+  "series": "lady-khadijah-biography",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter Three: Her Commercial Activities — The Journey to Syria",
+   "ar": "الفصل الثالث: النشاطات التجارية — السفر إلى الشام",
+   "fa": "فصل سوم: فعالیت‌های تجاری — سفر به شام",
+   "ur": "تیسرا باب: تجارتی سرگرمیاں — شام کا سفر"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-12-02",
+  "img": true,
+  "descs": {
+   "en": "How the Trade Was Carried Out The Journey to Syria As soon as Lady Khadijah al-Kubra (Salam Allah alayha) learned of the truthfulness, trustworthiness and…",
+   "ar": "كيفية التجارة السفر إلى الشام ميسرة، عامل السيدة خديجة الكبرى عليها السلام كانت السيدة خديجة الكبرى عليها السلام تتاجر مع الشام قبل زواجها من النبي صلى الله…",
+   "fa": "چگونگی تجارت سفر به شام همین که حضرت خانم خدیجه کبری سلام الله علیها از راستگویی و امانت و مکارم اخلاق رسول خدا صلی الله علیه و آله خبر یافت، نزد وی فرستاد و…",
+   "ur": "تجارت کی کیفیت شام کا سفر میسرہ، حضرت خدیجہ کبریٰ سلام اللہ علیہا کا کارندہ شام میں حضرت خدیجہ کبریٰ سلام اللہ علیہا کے کارندے"
+  }
+ },
+ "lady-khadijah-biography/14": {
+  "slug": "lady-khadijah-biography/14",
+  "series": "lady-khadijah-biography",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter Three: Her Commercial Activities — The Trade of Lady Khadijah al-Kubra (Salam Allah alayha) in the Words of Hadrat Abu Talib (peace be upon him)",
+   "ar": "الفصل الثالث: النشاطات التجارية — تجارة السيدة خديجة الكبرى عليها السلام على لسان أبي طالب عليه السلام",
+   "fa": "فصل سوم: فعالیت‌های تجاری — تجارت حضرت خدیجه سلام الله علیها از زبان حضرت ابوطالب علیه السلام",
+   "ur": "تیسرا باب: تجارتی سرگرمیاں — حضرت ابوطالب علیہ السلام کی زبانی حضرت خدیجہ کبریٰ سلام اللہ علیہا کی تجارت"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-12-03",
+  "img": true,
+  "descs": {
+   "en": "The Trade of Lady Khadijah al-Kubra (Salam Allah alayha) in the Words of Hadrat Abu Talib (peace be upon him)",
+   "ar": "تجارة السيدة خديجة الكبرى عليها السلام على لسان أبي طالب عليه السلام ثروة السيدة خديجة الكبرى عليها السلام، رأس مالها في التجارة",
+   "fa": "تجارت حضرت خدیجه سلام الله علیها از زبان حضرت ابوطالب علیه السلام پیش‌تر یاد کردیم که (پیامبر صلی الله علیه و آله) در دوازده سالگی همراه حضرت ابوطالب علیه…",
+   "ur": "حضرت ابوطالب علیہ السلام کی زبانی حضرت خدیجہ کبریٰ سلام اللہ علیہا کی تجارت ہم پہلے ذکر کر چکے ہیں کہ (پیغمبر صلی اللہ علیہ وآلہ) بارہ برس کی عمر میں حضرت…"
+  }
+ },
+ "lady-khadijah-biography/15": {
+  "slug": "lady-khadijah-biography/15",
+  "series": "lady-khadijah-biography",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter Three: Her Commercial Activities — The Wealth of Lady Khadijah al-Kubra (Salam Allah alayha), Her Capital in Trade (continued)",
+   "ar": "الفصل الثالث: النشاطات التجارية — ثروة السيدة خديجة الكبرى عليها السلام، رأس مالها في التجارة (تتمة)",
+   "fa": "فصل سوم: فعالیت‌های تجاری — ثروت حضرت خدیجه سلام الله علیها، سرمایه‌ی او در تجارت (ادامه)",
+   "ur": "تیسرا باب: تجارتی سرگرمیاں — حضرت خدیجہ کبریٰ سلام اللہ علیہا کی دولت، تجارت میں ان کا سرمایہ (جاری)"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-12-04",
+  "img": true,
+  "descs": {
+   "en": "The Wealth of Lady Khadijah al-Kubra (Salam Allah alayha), Her Capital in Trade (continued) However, the aim of Lady Khadijah al-Kubra (Salam Allah alayha) in…",
+   "ar": "ثروة السيدة خديجة الكبرى عليها السلام، رأس مالها في التجارة (تتمة) التجارة والزواج، والتجارة في الصيف والشتاء",
+   "fa": "ثروت حضرت خدیجه سلام الله علیها، سرمایه‌ی او در تجارت (ادامه) تجارت و ازدواج، و تجارت در تابستان و زمستان",
+   "ur": "حضرت خدیجہ کبریٰ سلام اللہ علیہا کی دولت، تجارت میں ان کا سرمایہ (جاری) لیکن حضرت خدیجہ کبریٰ سلام اللہ علیہا کا آنحضرت کو شام بھیجنے سے مقصد یہ نہ تھا کہ ان…"
+  }
+ },
+ "lady-khadijah-biography/16": {
+  "slug": "lady-khadijah-biography/16",
+  "series": "lady-khadijah-biography",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter Three: Her Commercial Activities — The Noble Character and Eminence of Lady Khadijah al-Kubra (Salam Allah alayha) (continued)",
+   "ar": "الفصل الثالث: النشاطات التجارية — أخلاق السيدة خديجة الكبرى عليها السلام الكريمة وشرفها (تتمة)",
+   "fa": "فصل سوم: فعالیت‌های تجاری — اخلاق کریمانه و شرافت حضرت خدیجه سلام الله علیها (ادامه)",
+   "ur": "تیسرا باب: تجارتی سرگرمیاں — حضرت خدیجہ کبریٰ سلام اللہ علیہا کے کریمانہ اخلاق اور شرافت (جاری)"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-12-05",
+  "img": true,
+  "descs": {
+   "en": "The Noble Character and Eminence of Lady Khadijah al-Kubra (Salam Allah alayha) (continued) 🔖 When they reached Mecca, the Prophet (Salla Allahu alayhi wa…",
+   "ar": "أخلاق السيدة خديجة الكبرى عليها السلام الكريمة وشرفها (تتمة) ثروة السيدة خديجة الكبرى عليها السلام أكبر القوافل قافلة السيدة خديجة الكبرى عليها السلام",
+   "fa": "اخلاق کریمانه و شرافت حضرت خدیجه سلام الله علیها (ادامه) 🔖 چون به مکه رسیدند، پیامبر صلی الله علیه و آله کالایی را که از شام آورده بود فروخت و سود این سفر دو…",
+   "ur": "حضرت خدیجہ کبریٰ سلام اللہ علیہا کے کریمانہ اخلاق اور شرافت (جاری) حضرت خدیجہ کبریٰ سلام اللہ علیہا کی دولت"
+  }
+ },
+ "lady-khadijah-biography/17": {
+  "slug": "lady-khadijah-biography/17",
+  "series": "lady-khadijah-biography",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter Four: Marriage and Children — Introduction",
+   "ar": "الفصل الرابع: الزواج والأولاد — إشارة",
+   "fa": "فصل چهارم: ازدواج و فرزندان — اشاره",
+   "ur": "چوتھا باب: شادی اور اولاد — تمہید"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-12-06",
+  "img": true,
+  "descs": {
+   "en": "Introduction Lady Khadijah al-Kubra (Salam Allah alayha) was a virgin at the time of her marriage to the Messenger of Allah (Salla Allahu alayhi wa aalih) and…",
+   "ar": "إشارة «... وروى أحمد البلاذري وأبو القاسم الكوفي في كتابيهما، والمرتضى في الشافي، وأبو جعفر في التلخيص: أن النبي صلى الله عليه وآله تزوج بها وكانت عذراء...»…",
+   "fa": "اشاره یعنی احمد بلاذری و ابوالقاسم کوفی در کتاب‌های خود، و سید مرتضی در کتاب شافی، و شیخ ابوجعفر طوسی در کتاب تلخیص روایت کرده‌اند که هنگامی که رسول خدا صلی…",
+   "ur": "تمہید حضرت خدیجہ کبریٰ سلام اللہ علیہا رسول خدا صلی اللہ علیہ وآلہ سے شادی کے وقت باکرہ تھیں اور اس سے پہلے کسی سے شادی نہیں کی تھی، اور اس بارے میں اس حدیث سے…"
+  }
+ },
+ "lady-khadijah-biography/18": {
+  "slug": "lady-khadijah-biography/18",
+  "series": "lady-khadijah-biography",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter Four: Marriage and Children — Did Lady Khadijah al-Kubra (Salam Allah alayha) Have Children Before Her Marriage to the Messenger of Allah (Salla Allahu alayhi wa aalih)? (continued)",
+   "ar": "الفصل الرابع: الزواج والأولاد — هل كان للسيدة خديجة الكبرى عليها السلام أولاد قبل زواجها من رسول الله صلى الله عليه وآله؟ (تتمة)",
+   "fa": "فصل چهارم: ازدواج و فرزندان — آیا حضرت خدیجه سلام الله علیها قبل از ازدواج با رسول خدا صلی الله علیه و آله دارای فرزند بوده است؟ (ادامه)",
+   "ur": "چوتھا باب: شادی اور اولاد — کیا حضرت خدیجہ کبریٰ سلام اللہ علیہا رسول خدا صلی اللہ علیہ وآلہ سے شادی سے پہلے صاحبِ اولاد تھیں؟ (جاری)"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-12-07",
+  "img": true,
+  "descs": {
+   "en": "Did Lady Khadijah al-Kubra (Salam Allah alayha) Have Children Before Her Marriage to the Messenger of Allah (Salla Allahu alayhi wa aalih)? (continued)",
+   "ar": "هل كان للسيدة خديجة الكبرى عليها السلام أولاد قبل زواجها من رسول الله صلى الله عليه وآله؟ (تتمة) مراجعة حول أولاد السيدة خديجة الكبرى عليها السلام",
+   "fa": "آیا حضرت خدیجه سلام الله علیها قبل از ازدواج با رسول خدا صلی الله علیه و آله دارای فرزند بوده است؟ (ادامه)",
+   "ur": "ایک دانشور اس بارے میں لکھتے ہیں: حضرت خدیجہ کبریٰ سلام اللہ علیہا کی ایک بہن تھیں جن کا نام «ہالہ» تھا، جن کے شوہر کا انتقال ہو گیا اور ان کے دو بچے بے سرپرست…"
+  }
+ },
+ "lady-khadijah-biography/19": {
+  "slug": "lady-khadijah-biography/19",
+  "series": "lady-khadijah-biography",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter Four: Marriage and Children — Answers to Two Questions",
+   "ar": "الفصل الرابع: الزواج والأولاد — الجواب عن سؤالين",
+   "fa": "فصل چهارم: ازدواج و فرزندان — پاسخ به دو سئوال",
+   "ur": "چوتھا باب: شادی اور اولاد — دو سوالوں کا جواب"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-12-08",
+  "img": true,
+  "descs": {
+   "en": "Answers to Two Questions Two questions arise here. The first is: if the Prophet (Salla Allahu alayhi wa aalih) had no daughters, such that we could say they…",
+   "ar": "الجواب عن سؤالين ويرى ابن عباس وجماعة من العلماء أن السيدة خديجة الكبرى عليها السلام كانت عند زواجها من الرسول الأكرم صلى الله عليه وآله في الثامنة والعشرين من…",
+   "fa": "پاسخ به دو سئوال در اینجا دو سئوال پیش می‌آید؛ نخست اینکه: اگر پیامبر صلی الله علیه و آله دخترانی نداشت، تا بگوییم با پسران ابولهب و سپس با عثمان ازدواج کردند…",
+   "ur": "دو سوالوں کا جواب یہاں دو سوال پیدا ہوتے ہیں؛ پہلا یہ کہ: اگر پیغمبر صلی اللہ علیہ وآلہ کی بیٹیاں نہیں تھیں، کہ ہم کہیں کہ انہوں نے ابولہب کے بیٹوں سے اور پھر…"
+  }
+ },
+ "seerah-fatimi/9": {
+  "slug": "seerah-fatimi/9",
+  "series": "seerah-fatimi",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "LIGHT UPON LIGHT, AND THE TWO SEAS",
+   "ar": "نورٌ على نور، والبحرین",
+   "fa": "نور علی نور، و دو دریا",
+   "ur": "نور پر نور، اور دو دریا"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-12-06",
+  "img": true,
+  "descs": {
+   "en": "In the ziyarah of the Commander of the Faithful (peace be upon him), related from Imam al-Sadiq (peace be upon him), we read: \"Peace be upon the…",
+   "ar": "نقرأ في زيارة أمير المؤمنين (عليه السلام)، عن لسان الإمام الصادق (عليه السلام): في وادي النور، «النور» معنىً عامّ: هو الهداية، وهو الولاية، وهو الخير…",
+   "fa": "در زیارتِ امیرالمؤمنین (علیه السلام)، به نقل از امام صادق (علیه السلام)، می‌خوانیم: «سلام بر نورِ نورها.» در وادیِ نور، «نور» معنایی عام دارد: هدایت…",
+   "ur": "امیر المؤمنین (علیہ السلام) کی زیارت میں، امام صادق (علیہ السلام) کی زبانی، ہم پڑھتے ہیں: «سلام ہو نورِ انوار پر۔» وادیِ نور میں «نور» کا ایک عام…"
+  }
+ },
+ "peace-be-upon-baqiyyatullah/10": {
+  "slug": "peace-be-upon-baqiyyatullah/10",
+  "series": "peace-be-upon-baqiyyatullah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter 1 — Part Ten",
+   "ar": "الفصل ١ — الجزء العاشر",
+   "fa": "قسمت ۱_بخش دهم",
+   "ur": "باب ۱ — حصہ دہم"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-12-09",
+  "img": true,
+  "descs": {
+   "en": "In the eighth and ninth parts, in the house of Imam al-Askari (peace be upon him), we heard him say while still a child: «أنا بقیة الله فی أرضه»; and…",
+   "ar": "في الجزأين الثامن والتاسع، في بيت الإمام العسكري عليه السلام، سمعناه يقول وهو طفلٌ بعد: «أنا بقيّة الله في أرضه»؛ ورأينا أن «البقيّة» تعني بقيّة…",
+   "fa": "در بخش‌های هشتم و نهم، در خانهٔ امام عسکری (علیه‌السلام) شنیدیم که حضرت در حالیکه در سنین کودکی بود فرمود: «أنا بقیة الله فی أرضه»؛ و دیدیم «بقیه»…",
+   "ur": "آٹھویں اور نویں حصے میں، امام عسکری علیہ السلام کے گھر میں، ہم نے اُنہیں بچپن ہی میں یہ کہتے سنا: «أنا بقیۃ اللہ فی أرضہ»؛ اور ہم نے دیکھا کہ «بقیّہ»…"
+  }
+ },
+ "sermon-of-mufakharah/1": {
+  "slug": "sermon-of-mufakharah/1",
+  "series": "sermon-of-mufakharah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "I Am the Daughter of Lady Khadijah al-Kubra.",
+   "ar": "خطبة المفاخرة — القسم ١",
+   "fa": "من دختر حضرت خدیجه کبری هستم",
+   "ur": "میں حضرت خدیجہ کبریٰ کی بیٹی ہوں"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-12-05",
+  "img": true,
+  "descs": {
+   "en": "In the tradition of the Ahl al-Bayt (peace be upon them), Mufakharah is a means of revealing the rank and status of the Infallibles. Its most…",
+   "ar": "في سيرة أهل البيت (عليهم السلام)، تُعدّ «المفاخرة» وسيلةً للتعريف بمقام المعصومين ومنزلتهم، وأجمل تجلّياتها مفاخرة أمير المؤمنين وكُفئه الوحيد…",
+   "fa": "در اولین فراز از خطبه مفاخره میخوانیم: قال مولانا علي: من فرزند فاطمة بنت اسد، آن بانوی صاحب تقوا هستم و چنین فرمود حضرت مادر: من دختر حضرت خدیجه…",
+   "ur": "اہلِ بیت (علیہم السلام) کی سیرت میں «مفاخرہ» معصومین کے مقام و مرتبے کو پہچنوانے کا ایک ذریعہ ہے، اور اس کا سب سے حسین جلوہ امیرالمؤمنین اور ان کی…"
+  }
+ },
+ "sermon-of-mufakharah": {
+  "slug": "sermon-of-mufakharah",
+  "kind": "series",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "The Sermon of Mufakharah",
+   "ar": "خطبة المفاخرة",
+   "fa": "خطبه مفاخره",
+   "ur": "خطبۂ مفاخرہ"
+  },
+  "tags": [],
+  "tags_l": {},
+  "published": "2026-12-05",
+  "img": true,
+  "descs": {
+   "en": "The Mufakharah between Imam Ali (p) and Lady Fatimah al-Zahra (p), each naming their virtues with «أَنَا», phrase by phrase.",
+   "ar": "المفاخرة بين الإمام علي (ع) والسيدة فاطمة الزهراء (ع)، يذكر كلٌّ منهما فضائله بضمير «أَنَا»، فقرةً فقرة.",
+   "fa": "مفاخره‌ی امیرالمؤمنین (ع) و حضرت فاطمه زهرا (س) که هر یک فضائل خود را با «أَنَا» بیان می‌کنند؛ فراز به فراز.",
+   "ur": "امیرالمؤمنین (ع) اور حضرت فاطمہ زہرا (س) کا مفاخرہ، جس میں دونوں «أَنَا» کہہ کر اپنے فضائل بیان کرتے ہیں؛ فقرہ بہ فقرہ۔"
   }
  }
 }
