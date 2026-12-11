@@ -2822,7 +2822,7 @@
   },
   "tags": [],
   "tags_l": {},
-  "published": "2026-12-08",
+  "published": "2026-12-11",
   "img": true,
   "descs": {
    "en": "The life of Lady Khadijah al-Kubra (p), chapter by chapter: her lineage, her family, her marriage to the Prophet (p) and her station.",
@@ -6521,13 +6521,137 @@
   },
   "tags": [],
   "tags_l": {},
-  "published": "2026-12-05",
+  "published": "2026-12-11",
   "img": true,
   "descs": {
    "en": "The Mufakharah between Imam Ali (p) and Lady Fatimah al-Zahra (p), each naming their virtues with «أَنَا», phrase by phrase.",
    "ar": "المفاخرة بين الإمام علي (ع) والسيدة فاطمة الزهراء (ع)، يذكر كلٌّ منهما فضائله بضمير «أَنَا»، فقرةً فقرة.",
    "fa": "مفاخره‌ی امیرالمؤمنین (ع) و حضرت فاطمه زهرا (س) که هر یک فضائل خود را با «أَنَا» بیان می‌کنند؛ فراز به فراز.",
    "ur": "امیرالمؤمنین (ع) اور حضرت فاطمہ زہرا (س) کا مفاخرہ، جس میں دونوں «أَنَا» کہہ کر اپنے فضائل بیان کرتے ہیں؛ فقرہ بہ فقرہ۔"
+  }
+ },
+ "lady-khadijah-biography/20": {
+  "slug": "lady-khadijah-biography/20",
+  "series": "lady-khadijah-biography",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter Four: Marriage and Children — At What Age Did the Mother of the Believers, Lady Khadijah al-Kubra (Salam Allah alayha), Marry the Prophet of Islam (Salla Allahu alayhi wa aalih), and Had She Previously Married Two Unbelievers? (continued)",
+   "ar": "الفصل الرابع: الزواج والأولاد — في أيّ سنٍّ تزوّجت أم المؤمنين السيدة خديجة الكبرى عليها السلام من نبي الإسلام صلى الله عليه وآله؟ وهل تزوّجت قبله من كافرَين؟ (تتمة)",
+   "fa": "فصل چهارم: ازدواج و فرزندان — ام المؤمنین حضرت خدیجه سلام الله علیها در چه سنی با پیامبر اسلام صلی الله علیه و آله ازدواج نمودند و آیا قبلاً با دو کافر ازدواج کرده بودند؟ (ادامه)",
+   "ur": "چوتھا باب: شادی اور اولاد — ام المومنین حضرت خدیجہ کبریٰ سلام اللہ علیہا نے کس عمر میں پیغمبر اسلام صلی اللہ علیہ وآلہ سے شادی کی، اور کیا اس سے پہلے انہوں نے دو کافروں سے شادی کی تھی؟ (جاری)"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-12-09",
+  "img": true,
+  "descs": {
+   "en": "At What Age Did the Mother of the Believers, Lady Khadijah al-Kubra (Salam Allah alayha), Marry the Prophet of Islam (Salla Allahu alayhi wa aalih), and Had…",
+   "ar": "القول بأن أم المؤمنين السيدة خديجة الكبرى عليها السلام كانت أرملة مردود يتبع... ❤1",
+   "fa": "آنان این گونه پیامبری را به اتباع خودشان معرفی کرده‌اند؛ اما حاشا و کلا، اگر نبود آیات قرآن و اگر نبود روایات وارده از ائمه‌ی اطهار علیهم السلام در تبیین مقام…",
+   "ur": "ام المومنین حضرت خدیجہ کبریٰ سلام اللہ علیہا نے کس عمر میں پیغمبر اسلام صلی اللہ علیہ وآلہ سے شادی کی، اور کیا اس سے پہلے انہوں نے دو کافروں سے شادی کی تھی؟…"
+  }
+ },
+ "lady-khadijah-biography/21": {
+  "slug": "lady-khadijah-biography/21",
+  "series": "lady-khadijah-biography",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter Four: Marriage and Children — First Point: Incompatibility with the Doctrinal Foundations of the Shia School (continued)",
+   "ar": "الفصل الرابع: الزواج والأولاد — الأمر الأول: منافاته للأسس الاعتقادية لمدرسة التشيّع (تتمة)",
+   "fa": "فصل چهارم: ازدواج و فرزندان — مورد اول: ناسازگاری با مبانی اعتقادی مکتب تشیع (ادامه)",
+   "ur": "چوتھا باب: شادی اور اولاد — پہلا نکتہ: مکتبِ تشیع کے اعتقادی اصولوں سے ناسازگاری (جاری)"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-12-10",
+  "img": true,
+  "descs": {
+   "en": "First Point: Incompatibility with the Doctrinal Foundations of the Shia School (continued) Infallibility from sin and from the thought of sin, and…",
+   "ar": "يتبع... الأمر الأول: منافاته للأسس الاعتقادية لمدرسة التشيّع (تتمة) إن العصمة من الذنب ومن التفكير فيه، والعصمة من الخطأ، تمثّل جانباً من معنى آية التطهير، غير…",
+   "fa": "مورد اول: ناسازگاری با مبانی اعتقادی مکتب تشیع (ادامه) زیرا ازدواج ایشان با دو کافر بت‌پرست، ایشان را از دایره‌ی طهارت خارج کرده و قابلیت مادری برای حضرت زهرا…",
+   "ur": "کیونکہ دو بت پرست کافروں سے ان کی شادی انہیں طہارت کے دائرے سے خارج کر دیتی ہے اور حضرت زہرا سلام اللہ علیہا اور ائمۂ ہدیٰ علیہم السلام کی ماں بننے کی صلاحیت…"
+  }
+ },
+ "lady-khadijah-biography/22": {
+  "slug": "lady-khadijah-biography/22",
+  "series": "lady-khadijah-biography",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter Four: Marriage and Children — Second Point: This Matter Lacks Sufficient Historical Credibility",
+   "ar": "الفصل الرابع: الزواج والأولاد — الأمر الثاني: هذه المسألة تفتقر إلى الاعتبار الكافي من الناحية التاريخية",
+   "fa": "فصل چهارم: ازدواج و فرزندان — مورد دوم: این مسئله از لحاظ تاریخی دارای اعتبار کافی نمی‌باشد",
+   "ur": "چوتھا باب: شادی اور اولاد — دوسرا نکتہ: یہ مسئلہ تاریخی لحاظ سے کافی اعتبار نہیں رکھتا"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-12-11",
+  "img": true,
+  "descs": {
+   "en": "First Point: Incompatibility with the Doctrinal Foundations of the Shia School (continued) What is clear to us in these two contradictory matters is, firstly…",
+   "ar": "الأمر الثاني: هذه المسألة تفتقر إلى الاعتبار الكافي من الناحية التاريخية يتبع...",
+   "fa": "مورد اول: ناسازگاری با مبانی اعتقادی مکتب تشیع (ادامه) مورد دوم: این مسئله از لحاظ تاریخی دارای اعتبار کافی نمی‌باشد",
+   "ur": "دوسرا نکتہ: یہ مسئلہ تاریخی لحاظ سے کافی اعتبار نہیں رکھتا البتہ ممکن ہے یہ اعتراض اٹھایا جائے کہ یہ مسئلہ شیعہ کی بعض روائی اور تاریخی کتابوں میں بھی آیا ہے…"
+  }
+ },
+ "sermon-of-mufakharah/2": {
+  "slug": "sermon-of-mufakharah/2",
+  "series": "sermon-of-mufakharah",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa"
+  ],
+  "titles": {
+   "en": "I am the daughter of him who drew near to God.",
+   "ar": "وَ أَنَا اِبْنَةُ دَنٰا فَتَدَلّٰى",
+   "fa": "من دختر آنم که در شب معراج به قرب حق نزدیک شد"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": []
+  },
+  "published": "2026-12-11",
+  "img": true,
+  "descs": {
+   "en": "In another passage of the Sermon of Mufakharah, we read: Our master Ali stated: And I am the pride of the banner of Islam. And our Mother Lady Fatima…",
+   "ar": "في مقطعٍ آخر من خطبة المفاخرة نقرأ: قال مولانا عليٌّ عليه السلام: وهكذا قالت أمُّنا الزهراء عليها السلام: يا رسول الله، لقد كان عليٌّ وفاطمةُ في…",
+   "fa": "در فراز دیگری از خطبه مفاخره میخوانیم: مولایمان علی (علیه السلام) فرمود: و من افتخار پرچم اسلامم و چنین فرمود حضرت مادر: و من دختر آنم که در شب معراج…"
   }
  }
 }

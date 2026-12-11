@@ -106,7 +106,7 @@ SER = {
           'ar': 'المفاخرة بين الإمام علي (ع) والسيدة فاطمة الزهراء (ع)، يذكر كلٌّ منهما فضائله بضمير «أَنَا»، فقرةً فقرة.',
           'fa': 'مفاخره‌ی امیرالمؤمنین (ع) و حضرت فاطمه زهرا (س) که هر یک فضائل خود را با «أَنَا» بیان می‌کنند؛ فراز به فراز.',
           'ur': 'امیرالمؤمنین (ع) اور حضرت فاطمہ زہرا (س) کا مفاخرہ، جس میں دونوں «أَنَا» کہہ کر اپنے فضائل بیان کرتے ہیں؛ فقرہ بہ فقرہ۔'},
-    parts=[{'en': 24164, 'fa': 23348, 'ar': 879, 'ur': 936}]),
+    parts=[{'en': 24164, 'fa': 23348, 'ar': 879, 'ur': 936}, {'en': 24202, 'fa': 23393, 'ar': 927}]),     # Urdu Part 2 not posted yet
 }
 SCAN = {l: {p['n']: p for p in json.load(open(HERE + f'work/tg/scan-{l}.json', encoding='utf-8'))} for l in LANGS4}
 DIV = re.compile(r'^[\s✦━┈🥀🍂▫️▪️◾️➖─\-–—_•·❁﷽🌙🕋⭐️⚜️اﷺ]*$')
@@ -132,13 +132,13 @@ def parse(text, how):
     head, start = [], i
     if how != 'none':
         while i < len(lines) and lines[i] and not DIV.match(lines[i]): head.append(lines[i]); i += 1
-    if how == 'bar' and not any('|' in h for h in head): head, i = [], start      # "Series | Part 1 | heading"; a post without that line has no header
+    if how == 'bar' and not any('|' in h for h in head) and len(head) < 2: head, i = [], start   # Part 1: "Series | Part 1 | heading"; from Part 2 a title block; else no header
     clean = lambda s: LEAD.sub('', s).replace('🕯', '').replace('🏵', '').replace('▫️', '').replace('🏴', '').replace('🔖', '').replace('⭐️', '').strip()
     heading = ''
     if head:
         if how == 'last': heading = clean(head[-1])
         elif how.startswith('first'): heading = clean(head[0])
-        elif how == 'bar': heading = clean(next(h for h in head if '|' in h).split('|')[-1])
+        elif how == 'bar': heading = clean(next((h for h in head if '|' in h), head[-1]).split('|')[-1])
         elif how.startswith('mark:'): heading = clean(next((h for h in head if how[5:] in h), head[0]))
         tail = next((h for h in head if h.startswith('🔖')), '')          # "🔖 Part N" under the title: a title spread over several posts
         if tail: heading = f'{heading} — {clean(tail)}'

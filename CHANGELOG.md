@@ -1,7 +1,11 @@
 # Changelog
 
 All notable changes to the Misbah Inc. website are recorded here.
-Format: `## 2026-12-09
+Format: `## 2026-12-11
+
+- Telegram, 9–11 Dec: Biography of Lady Khadijah Parts 20–22 (Part 20's English came in three messages; `continuation()` now follows a "(2/2)" message to one more), and The Sermon of Mufakharah Part 2 in English, Arabic and Farsi (no Urdu Part 2 yet; from Part 2 the posts carry a title block instead of the "Series | Part | heading" line, and `parse()` reads both). Two consecutive biography posts carry the same 📖 heading ("First Point … (continued)"): a part that would repeat the one before is named by its last 📖 section instead (Part 22 = "Second Point"). Parts 20–22 came with videos, not pictures; Mufakharah Part 2 has its own. Not built: Rajab and Laylat al-Raghaib posts, Dua Sanami Quraysh, the podcast notice.
+
+## 2026-12-09
 
 - **Biography of Lady Khadijah: chapters and sections, and its own pictures** (`tools/wix_import/bio_layout.py`, run by `build_khadijah.py`). The series page groups the parts under their chapters (فصل اول … فصل چهارم) with a row of chapter links at the top, each card numbered within its chapter; every part page has a strip under its title, "Chapter Three: … · Part 5 of 7", with a menu to jump to any part, grouped by chapter: the layout of the copy pages in Misbah Library/Telegram content files. Parts 1–12 now show the picture the channel posted with each one (`images/tg-series/lady-khadijah-biography-<n>.jpg`); Parts 13–19 were posted with videos instead, so they keep the series poster.
 - **No mention of "nonprofit" or the United States anywhere on the site** (owner's request, matching the app). Removed from every page in all four languages: the footer tagline ("A U.S.-based nonprofit uplifting souls…" → "Uplifting souls…") and the "501(c)(3) Nonprofit · EIN on file" line (on the homepages and About pages it also named Benevity; that line is gone too). Homepage and About descriptions, About text ("audiences in the United States and around the world" → "around the world"), and the Organization JSON-LD (`addressCountry: US`, `nonprofitStatus` dropped). `tools/embed/misbah-footer.html` likewise. Kept: the About page's phone number and its Houston / Detroit / San Francisco addresses (contact details, not a statement of status; ask before removing).
