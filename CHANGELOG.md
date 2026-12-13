@@ -1,7 +1,11 @@
 # Changelog
 
 All notable changes to the Misbah Inc. website are recorded here.
-Format: `## 2026-12-11
+Format: `## 2026-12-13
+
+- Telegram, 11–13 Dec: Biography of Lady Khadijah Parts 23–24, The Sermon of Mufakharah Part 2 now in Urdu, and Baqiyyatullah Is Best for You Part 8 (Blessed Name 70, "Al-Hadi"). Biography Parts 22–24 all continue one section ("Second Point … (continued)"): a heading that still repeats after the last-📖 rule is numbered ("— Part 2"). No pictures came with these posts. Not built: Rajab programme notice and Rajab du'as, the Imam al-Baqir birth post, Dua Sanami Quraysh. Note: in the 11 Dec Dua Sanami Quraysh posts (Part 3, Sections 8–9) the Arabic channel carries the Urdu text and the Urdu channel the Arabic.
+
+## 2026-12-11
 
 - Telegram, 9–11 Dec: Biography of Lady Khadijah Parts 20–22 (Part 20's English came in three messages; `continuation()` now follows a "(2/2)" message to one more), and The Sermon of Mufakharah Part 2 in English, Arabic and Farsi (no Urdu Part 2 yet; from Part 2 the posts carry a title block instead of the "Series | Part | heading" line, and `parse()` reads both). Two consecutive biography posts carry the same 📖 heading ("First Point … (continued)"): a part that would repeat the one before is named by its last 📖 section instead (Part 22 = "Second Point"). Parts 20–22 came with videos, not pictures; Mufakharah Part 2 has its own. Not built: Rajab and Laylat al-Raghaib posts, Dua Sanami Quraysh, the podcast notice.
 

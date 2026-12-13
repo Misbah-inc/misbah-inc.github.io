@@ -2822,7 +2822,7 @@
   },
   "tags": [],
   "tags_l": {},
-  "published": "2026-12-11",
+  "published": "2026-12-13",
   "img": true,
   "descs": {
    "en": "The life of Lady Khadijah al-Kubra (p), chapter by chapter: her lineage, her family, her marriage to the Prophet (p) and her station.",
@@ -6051,7 +6051,7 @@
   },
   "tags": [],
   "tags_l": {},
-  "published": "2026-11-28",
+  "published": "2026-12-12",
   "img": true,
   "descs": {
    "en": "Verses of the Qur’an read, through the narrations, as names and titles of Imam al-Mahdi (ajtf), one verse at a time.",
@@ -6521,7 +6521,7 @@
   },
   "tags": [],
   "tags_l": {},
-  "published": "2026-12-11",
+  "published": "2026-12-12",
   "img": true,
   "descs": {
    "en": "The Mufakharah between Imam Ali (p) and Lady Fatimah al-Zahra (p), each naming their virtues with «أَنَا», phrase by phrase.",
@@ -6633,25 +6633,125 @@
   "langs": [
    "en",
    "ar",
-   "fa"
+   "fa",
+   "ur"
   ],
   "titles": {
    "en": "I am the daughter of him who drew near to God.",
    "ar": "وَ أَنَا اِبْنَةُ دَنٰا فَتَدَلّٰى",
-   "fa": "من دختر آنم که در شب معراج به قرب حق نزدیک شد"
+   "fa": "من دختر آنم که در شب معراج به قرب حق نزدیک شد",
+   "ur": "میں اُس ہستی کی بیٹی ہوں جو شبِ معراج میں بارگاہِ حق کے قریب پہنچے"
   },
   "tags": [],
   "tags_l": {
    "en": [],
    "ar": [],
-   "fa": []
+   "fa": [],
+   "ur": []
   },
-  "published": "2026-12-11",
+  "published": "2026-12-12",
   "img": true,
   "descs": {
    "en": "In another passage of the Sermon of Mufakharah, we read: Our master Ali stated: And I am the pride of the banner of Islam. And our Mother Lady Fatima…",
    "ar": "في مقطعٍ آخر من خطبة المفاخرة نقرأ: قال مولانا عليٌّ عليه السلام: وهكذا قالت أمُّنا الزهراء عليها السلام: يا رسول الله، لقد كان عليٌّ وفاطمةُ في…",
-   "fa": "در فراز دیگری از خطبه مفاخره میخوانیم: مولایمان علی (علیه السلام) فرمود: و من افتخار پرچم اسلامم و چنین فرمود حضرت مادر: و من دختر آنم که در شب معراج…"
+   "fa": "در فراز دیگری از خطبه مفاخره میخوانیم: مولایمان علی (علیه السلام) فرمود: و من افتخار پرچم اسلامم و چنین فرمود حضرت مادر: و من دختر آنم که در شب معراج…",
+   "ur": "خطبۂ مفاخرہ کے ایک اور فراز میں ہم پڑھتے ہیں: ہمارے مولا علی علیہ السلام نے فرمایا: اور میں پرچمِ اسلام کا افتخار ہوں۔ اور ہماری مادرِ گرامی نے یوں…"
+  }
+ },
+ "lady-khadijah-biography/23": {
+  "slug": "lady-khadijah-biography/23",
+  "series": "lady-khadijah-biography",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter Four: Marriage and Children — Second Point: This Matter Lacks Sufficient Historical Credibility (continued)",
+   "ar": "الفصل الرابع: الزواج والأولاد — الأمر الثاني: هذه المسألة تفتقر إلى الاعتبار الكافي من الناحية التاريخية (تتمة)",
+   "fa": "فصل چهارم: ازدواج و فرزندان — مورد دوم: این مسئله از لحاظ تاریخی دارای اعتبار کافی نمی‌باشد (ادامه)",
+   "ur": "چوتھا باب: شادی اور اولاد — دوسرا نکتہ: یہ مسئلہ تاریخی لحاظ سے کافی اعتبار نہیں رکھتا (جاری)"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-12-12",
+  "img": true,
+  "descs": {
+   "en": "Second Point: This Matter Lacks Sufficient Historical Credibility (continued) Secondly, great Shia scholars such as al-Sayyid al-Murtada, Shaykh al-Tusi and…",
+   "ar": "الأمر الثاني: هذه المسألة تفتقر إلى الاعتبار الكافي من الناحية التاريخية (تتمة) يتبع...",
+   "fa": "مورد دوم: این مسئله از لحاظ تاریخی دارای اعتبار کافی نمی‌باشد (ادامه) 🔖 آری! غاصبان به خیال خود می‌پنداشتند که می‌توانند با طرح این گونه مسائل، عایشه را در نظر…",
+   "ur": "دوسرا نکتہ: یہ مسئلہ تاریخی لحاظ سے کافی اعتبار نہیں رکھتا (جاری) بحث کے اختتام پر جس بات کا ذکر ضروری معلوم ہوتا ہے وہ یہ ہے کہ رسول خدا صلی اللہ علیہ وآلہ کی…"
+  }
+ },
+ "lady-khadijah-biography/24": {
+  "slug": "lady-khadijah-biography/24",
+  "series": "lady-khadijah-biography",
+  "month": 4,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "Chapter Four: Marriage and Children — Second Point: This Matter Lacks Sufficient Historical Credibility (continued) — Part 2",
+   "ar": "الفصل الرابع: الزواج والأولاد — الأمر الثاني: هذه المسألة تفتقر إلى الاعتبار الكافي من الناحية التاريخية (تتمة) — الجزء ٢",
+   "fa": "فصل چهارم: ازدواج و فرزندان — مورد دوم: این مسئله از لحاظ تاریخی دارای اعتبار کافی نمی‌باشد (ادامه) — قسمت ۲",
+   "ur": "چوتھا باب: شادی اور اولاد — دوسرا نکتہ: یہ مسئلہ تاریخی لحاظ سے کافی اعتبار نہیں رکھتا (جاری) — حصہ ۲"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-12-13",
+  "img": true,
+  "descs": {
+   "en": "Second Point: This Matter Lacks Sufficient Historical Credibility (continued) ... Imam Ali (peace be upon him) said: Is there anyone among the companions of…",
+   "ar": "الأمر الثاني: هذه المسألة تفتقر إلى الاعتبار الكافي من الناحية التاريخية (تتمة) يتبع...",
+   "fa": "مورد دوم: این مسئله از لحاظ تاریخی دارای اعتبار کافی نمی‌باشد (ادامه) ... حضرت علی علیه السلام فرمود: آیا کسی از اصحاب پیامبر صلی الله علیه و آله هست که با تو…",
+   "ur": "دوسرا نکتہ: یہ مسئلہ تاریخی لحاظ سے کافی اعتبار نہیں رکھتا (جاری) ... حضرت علی علیہ السلام نے فرمایا: کیا پیغمبر صلی اللہ علیہ وآلہ کے اصحاب میں سے کوئی ہے جو…"
+  }
+ },
+ "baqiyyatullah-is-best-for-you/8": {
+  "slug": "baqiyyatullah-is-best-for-you/8",
+  "series": "baqiyyatullah-is-best-for-you",
+  "month": 0,
+  "langs": [
+   "en",
+   "ar",
+   "fa",
+   "ur"
+  ],
+  "titles": {
+   "en": "70) Blessed Name: \"Al-Hadi\" (اَلْهَادِي)",
+   "ar": "٧٠) الاسم المبارك: «اَلْهَادِي»",
+   "fa": "۷۰) نام مبارک: «اَلْهَادِي»",
+   "ur": "۷۰) نام مبارک: «اَلْهَادِي»"
+  },
+  "tags": [],
+  "tags_l": {
+   "en": [],
+   "ar": [],
+   "fa": [],
+   "ur": []
+  },
+  "published": "2026-12-12",
+  "img": true,
+  "descs": {
+   "en": "\"Al-Hadi\" (اَلْهَادِي), one of the Beautiful Names of Allah, meaning the one who guides and leads, is among the blessed titles of Hadrat…",
+   "ar": "«الهادي» من أسماء الله الحسنى، ومعناه المُرشِد الذي يهدي ويقود، وهو من الألقاب المباركة لحضرة بقية الله الأعظم (أرواحنا فداه). قال الإمامان الباقر…",
+   "fa": "کسانی که کافر شدند می‌گویند: «چرا آیه از پروردگارش بر او نازل نشده»؟! تو فقط بیم‌دهنده‌ای؛ و برای هر گروهی هدایت‌کننده‌ای است. «الهادی» یکی از اسماء…",
+   "ur": "اور کافر لوگ کہتے ہیں: \"ان پر ان کے رب کی طرف سے کوئی نشانی کیوں نازل نہیں ہوئی؟\" آپ تو صرف ڈرانے والے ہیں، اور ہر قوم کے لیے ایک ہادی ہے۔ «الہادی»…"
   }
  }
 }
