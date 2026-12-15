@@ -33,6 +33,7 @@ TAGS = {
  'imam-sadiq': _t('person', "Imam Ja'far al-Sadiq (p)", 'الإمام جعفر الصادق (ع)', 'امام جعفر صادق (ع)', 'امام جعفر صادق (ع)'),
  'imam-jawad': _t('person', 'Imam al-Jawad (p)', 'الإمام الجواد (ع)', 'امام جواد (ع)', 'امام جواد (ع)'),
  'imam-ridha': _t('person', 'Imam al-Ridha (p)', 'الإمام الرضا (ع)', 'امام رضا (ع)', 'امام رضا (ع)'),
+ 'imam-hadi': _t('person', 'Imam al-Hadi (p)', 'الإمام الهادي (ع)', 'امام هادی (ع)', 'امام ہادی (ع)'),
  'imam-askari': _t('person', 'Imam al-Hasan al-Askari (p)', 'الإمام الحسن العسكري (ع)', 'امام حسن عسکری (ع)', 'امام حسن عسکری (ع)'),
  'imam-mahdi': _t('person', 'Imam al-Mahdi (ajtf)', 'الإمام المهدي (عج)', 'امام مهدی (عج)', 'امام مہدی (عج)'),
  'lady-khadijah': _t('person', 'Lady Khadijah (p)', 'السيدة خديجة (ع)', 'حضرت خدیجه (س)', 'حضرت خدیجہ (س)'),
@@ -185,5 +186,7 @@ for _s, _m, _t, _k in (('mother-of-the-pure-imams-in-the-quran', 5, ['lady-fatim
     for _n in range(1, _k + 21): ITEMS[f'{_s}/{_n}'] = ITEMS[_s]
 ITEMS['lady-khadijah-in-the-fatimiyya-days'] = (5, 'series', ['lady-khadijah', 'lady-fatimah-zahra', 'mourning'])
 for _n in range(1, 21): ITEMS[f'lady-khadijah-in-the-fatimiyya-days/{_n}'] = ITEMS['lady-khadijah-in-the-fatimiyya-days']
+ITEMS['martyrdom-of-imam-al-hadi'] = (7, 'series', ['imam-hadi', 'mourning'])
+for _n in range(1, 11): ITEMS[f'martyrdom-of-imam-al-hadi/{_n}'] = ITEMS['martyrdom-of-imam-al-hadi']
 ITEMS['sermon-of-mufakharah'] = (0, 'series', ['lady-fatimah-zahra', 'imam-ali', 'lady-khadijah'])
 for _n in range(1, 31): ITEMS[f'sermon-of-mufakharah/{_n}'] = ITEMS['sermon-of-mufakharah']

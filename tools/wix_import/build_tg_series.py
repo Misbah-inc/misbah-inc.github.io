@@ -89,7 +89,8 @@ SER = {
           'ur': 'قرآنِ کریم کی آیات جو روایات کی روشنی میں امام مہدی (عج) کے اسماء و القاب بیان کرتی ہیں، ایک ایک آیت۔'},
     parts=[{'en': 23989, 'fa': 23179, 'ar': 710, 'ur': 755}, {'en': 24047, 'fa': 23234, 'ar': 763, 'ur': 810}, {'en': 23969, 'fa': 23155, 'ar': 687, 'ur': 734},
            {'en': 24092, 'fa': 23277, 'ar': 805, 'ur': 854}, {'en': 24093, 'fa': 23280, 'ar': 809, 'ur': 858}, {'en': 23769, 'fa': 22975, 'ar': 509, 'ur': 549},
-           {'en': 24137, 'fa': 23324, 'ar': 854, 'ur': 902}, {'en': 24228, 'fa': 23409, 'ar': 937, 'ur': 988}]),       # in the order of the channel's own numbering: Blessed Names 63-69
+           {'en': 24137, 'fa': 23324, 'ar': 854, 'ur': 902}, {'en': 24228, 'fa': 23409, 'ar': 937, 'ur': 988},
+           {'en': 24240, 'fa': 23420, 'ar': 948, 'ur': 1000}]),       # in the order of the channel's own numbering: Blessed Names 63-71
     'lady-khadijah-in-the-fatimiyya-days': dict(
     pic=None, head='last',
     name={'en': 'Lady Khadijah (p) in the Days of Fatimiyya', 'ar': 'السيدة خديجة (ع) في الأيام الفاطمية', 'fa': 'حضرت خدیجه (س) در ایام فاطمیه', 'ur': 'ایامِ فاطمیہ میں حضرت خدیجہ (س)'},
@@ -107,6 +108,15 @@ SER = {
           'fa': 'مفاخره‌ی امیرالمؤمنین (ع) و حضرت فاطمه زهرا (س) که هر یک فضائل خود را با «أَنَا» بیان می‌کنند؛ فراز به فراز.',
           'ur': 'امیرالمؤمنین (ع) اور حضرت فاطمہ زہرا (س) کا مفاخرہ، جس میں دونوں «أَنَا» کہہ کر اپنے فضائل بیان کرتے ہیں؛ فقرہ بہ فقرہ۔'},
     parts=[{'en': 24164, 'fa': 23348, 'ar': 879, 'ur': 936}, {'en': 24202, 'fa': 23393, 'ar': 927, 'ur': 984}]),
+    'martyrdom-of-imam-al-hadi': dict(
+    pic='images/martyrdom-of-imam-al-hadi.jpg', head='first',
+    name={'en': 'The Martyrdom of Imam al-Hadi (p)', 'ar': 'شهادة الإمام الهادي (ع)', 'fa': 'شهادت حضرت امام هادی (ع)', 'ur': 'شہادت حضرت امام ہادی (ع)'},
+    desc={'en': 'The life of Imam Ali al-Hadi (p), his words on the scholars in the time of occultation, his noble mother, and his special salawat.',
+          'ar': 'حياة الإمام عليّ الهادي (ع)، وكلامه في علماء زمن الغيبة، وأمّه الجليلة، والصلاة الخاصّة عليه.',
+          'fa': 'نگاهی به زندگانی حضرت امام هادی (ع)، سخن ایشان درباره‌ی عالمان دوران غیبت، مادر بزرگوارشان و صلوات خاصه‌ی ایشان.',
+          'ur': 'حضرت امام ہادی (ع) کی حیاتِ طیبہ، زمانۂ غیبت کے علما کے بارے میں ان کا کلام، ان کی والدۂ ماجدہ اور ان کی صلواتِ خاصہ۔'},
+    parts=[{'en': (24237, 24236), 'fa': 23417, 'ar': 945, 'ur': (997, 996)}, {'en': 24239, 'fa': 23419, 'ar': 947, 'ur': 999},
+           {'en': 24247, 'fa': 23426, 'ar': 954, 'ur': 1006}, {'en': 24249, 'fa': 23428, 'ar': 956, 'ur': 1008}]),     # 13-14 Dec; the condolence post itself is left out
 }
 SCAN = {l: {p['n']: p for p in json.load(open(HERE + f'work/tg/scan-{l}.json', encoding='utf-8'))} for l in LANGS4}
 DIV = re.compile(r'^[\s✦━┈🥀🍂▫️▪️◾️➖─\-–—_•·❁﷽🌙🕋⭐️⚜️اﷺ]*$')
@@ -133,7 +143,7 @@ def parse(text, how):
     if how != 'none':
         while i < len(lines) and lines[i] and not DIV.match(lines[i]): head.append(lines[i]); i += 1
     if how == 'bar' and not any('|' in h for h in head) and len(head) < 2: head, i = [], start   # Part 1: "Series | Part 1 | heading"; from Part 2 a title block; else no header
-    clean = lambda s: LEAD.sub('', s).replace('🕯', '').replace('🏵', '').replace('▫️', '').replace('🏴', '').replace('🔖', '').replace('⭐️', '').strip()
+    clean = lambda s: LEAD.sub('', s).replace('🕯', '').replace('🏵', '').replace('▫️', '').replace('🏴', '').replace('🔖', '').replace('⭐️', '').strip(' 💎')
     heading = ''
     if head:
         if how == 'last': heading = clean(head[-1])
@@ -172,7 +182,7 @@ def body(a):
         elif k == 'tr': out.append(f'<p class="art-quote-tr">{ESC(t)}</p>')
         elif k == 'ref': out.append(f'<p class="tg-ref">{ESC(t)}</p>')
         else:
-            prose = sum(map(len, t)) / len(t) > 45                # hard-wrapped prose joins up; verse and short lines keep their breaks
+            prose = sum(map(len, t)) / len(t) > 45 and not any(x.startswith('➖') for x in t)                # hard-wrapped prose joins up; verse and short lines keep their breaks
             out.append('<p>' + (' ' if prose else '<br>').join(ESC(x) for x in t) + '</p>')
     return ['<div class="bio-ch">'] + out + ['</div>']
 
@@ -214,7 +224,11 @@ def build(slug, cfg, dry=False):
         for l, pid in ids.items():
             pids = pid if isinstance(pid, tuple) else (pid,)        # a post the channel split over two messages
             p = SCAN[l][pids[0]]
-            heading, blocks = parse('\n\n'.join(SCAN[l][x]['text'] for x in pids), cfg['head'])
+            texts = [SCAN[l][x]['text'] for x in pids]
+            if slug == 'martyrdom-of-imam-al-hadi':               # "Part 1 of 2" / "Part 2 of 2" of one post: one page, the title block once
+                texts = [re.sub(r'(?m)^▫️ (Part|حصہ) \S+ (of|از) \S+$', '', t) for t in texts]
+                texts[1:] = [re.sub(r'(?m)^🏴.*🏴$', '', t) for t in texts[1:]]
+            heading, blocks = parse('\n\n'.join(texts), cfg['head'])
             if not heading:                                       # no title line: the first citation names the verse
                 heading = next((t for k, t in blocks if k == 'ref'), '') or f"{cfg['name'][l]} — {S[l]['part'].format(n=num(n, l))}"
             first = ' '.join(' '.join(t) for k, t in blocks if k == 'p')

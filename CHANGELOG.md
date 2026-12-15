@@ -1,7 +1,11 @@
 # Changelog
 
 All notable changes to the Misbah Inc. website are recorded here.
-Format: `## 2026-12-13
+Format: `## 2026-12-15
+
+- Telegram, 13–15 Dec: new series The Martyrdom of Imam al-Hadi (p), four parts in four languages (his life, the scholars in the time of occultation, his noble mother, his special salawat), each with the picture posted with it; the life came in two messages in English and Urdu and is one page. New filter tag `imam-hadi`. Biography of Lady Khadijah Parts 25–26 and Baqiyyatullah Is Best for You Part 9 (Blessed Name 71, "Al-Aman"). Series name and description are my wording. Not built: the condolence post, the Rajab du'as, Dua Sanami Quraysh Part 4.
+
+## 2026-12-13
 
 - Telegram, 11–13 Dec: Biography of Lady Khadijah Parts 23–24, The Sermon of Mufakharah Part 2 now in Urdu, and Baqiyyatullah Is Best for You Part 8 (Blessed Name 70, "Al-Hadi"). Biography Parts 22–24 all continue one section ("Second Point … (continued)"): a heading that still repeats after the last-📖 rule is numbered ("— Part 2"). No pictures came with these posts. Not built: Rajab programme notice and Rajab du'as, the Imam al-Baqir birth post, Dua Sanami Quraysh. Note: in the 11 Dec Dua Sanami Quraysh posts (Part 3, Sections 8–9) the Arabic channel carries the Urdu text and the Urdu channel the Arabic.
 
